@@ -1,9 +1,65 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "title": "Korea Telco Advanced Technology Radar",
   "edition_time": "08:30 KST",
-  "editorial_note": "本期未确认过去24小时重大一手更新；补录11月26日BT/EE商用AI链路自适应调度、11月24日MTN云原生IMS及11月25日Anthropic Rust迁移。较11月29日新增商用软件部署证据。历史记录未逐条复核，16家企业及3GPP核验不完整。",
+  "editorial_note": "较11月30日新增Ericsson移动流量实测及6G预测、NVIDIA AI工厂计划，补录LG U+前传验证。两份11月30日公告及一份11月26日韩国稿；Top 5含一项历史跟踪。历史记录未逐条复核，16家企业及3GPP核验不完整。",
   "top5": [
+    {
+      "title": "Ericsson Mobility Report：GenAI流量占比增长约5倍",
+      "date": "2026-11-30",
+      "source_name": "Ericsson",
+      "source_url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing",
+      "source_type": "官方研究报告新闻稿",
+      "importance": "重大更新",
+      "summary": "单一运营商18个月GenAI流量占比从0.06%升至0.31%；上下行比例约70:30（下行:上行），普通流量约90:10。",
+      "technical_significance": "AI流量仍小，但上行占比更高；不能外推为全球平均。",
+      "impact_for_korean_telco": "按应用测量UL/DL、忙时负载和P99时延，避免仅凭增长率扩容。",
+      "topic": "AI-RAN / 移动AI业务",
+      "company_or_org": "Ericsson",
+      "tracking_status": "过去24小时新增"
+    },
+    {
+      "title": "LG U+与Ericsson验证分组前传及DU自动倒换",
+      "date": "2026-11-26",
+      "source_name": "Ericsson韩国",
+      "source_url": "https://www.ericsson.com/ko/press-releases/2/2026/lg-uplus-packet-fronthaul",
+      "source_type": "官方新闻稿/联合试验",
+      "importance": "重大更新",
+      "summary": "验证前传距离延伸、新旧射频设备互通、RAN与传输统一监控及故障DU自动切换至备用DU。",
+      "technical_significance": "为DU集中化和资源池化提供工程基础；未证明GPU共享或商用部署，未披露具体距离及倒换时延。",
+      "impact_for_korean_telco": "验证前传时延、抖动、同步、带宽及DU故障业务中断时间。",
+      "topic": "AI-RAN / 前传",
+      "company_or_org": "Ericsson / LG U+",
+      "tracking_status": "本期补录；韩国稿11月26日，全球新闻列表11月27日"
+    },
+    {
+      "title": "Ericsson预测2032年底6G用户5.9亿",
+      "date": "2026-11-30",
+      "source_name": "Ericsson",
+      "source_url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing",
+      "source_type": "官方研究报告/预测",
+      "importance": "值得关注",
+      "summary": "预测2032年底全球6G订阅5.9亿、人口覆盖20%。",
+      "technical_significance": "属于厂商预测，不是标准批准或部署承诺。",
+      "impact_for_korean_telco": "以频谱、终端成熟度和投资回报建立韩国6G分阶段情景。",
+      "topic": "6G",
+      "company_or_org": "Ericsson",
+      "tracking_status": "过去24小时新增；与GenAI数据同一报告"
+    },
+    {
+      "title": "NVIDIA与伙伴规划以色列AI基础设施",
+      "date": "2026-11-30",
+      "source_name": "NVIDIA",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "source_type": "官方新闻稿/建设计划",
+      "importance": "值得关注",
+      "summary": "Crusoe、Highrise AI、Nebius、SDS AI计划分阶段至2030年部署超过20万颗GPU，采用Blackwell/Rubin及高速互联。",
+      "technical_significance": "属于AI工厂建设规划，不是已交付算力或AI-RAN验证。",
+      "impact_for_korean_telco": "研究AIDC互联、供电与算力采购节奏。",
+      "topic": "Network for AI",
+      "company_or_org": "NVIDIA",
+      "tracking_status": "过去24小时新增"
+    },
     {
       "title": "BT/EE伦敦商用AI链路自适应调度",
       "date": "2026-11-26",
@@ -16,108 +72,42 @@
       "impact_for_korean_telco": "验证BLER、频效、吞吐及软件升级成本。",
       "topic": "AI-RAN",
       "company_or_org": "Ericsson / BT",
-      "tracking_status": "本期补录，非今日发布"
-    },
-    {
-      "title": "MTN南非选择云原生IMS",
-      "date": "2026-11-24",
-      "source_name": "Ericsson",
-      "source_url": "https://www.ericsson.com/en/press-releases/1/2026/mtn-south-africa-voice-core-transformation",
-      "source_type": "官方新闻稿/建设计划",
-      "importance": "值得关注",
-      "summary": "计划2026—2027年部署云原生IMS，为5G SA语音演进准备。",
-      "technical_significance": "核心网基础设施复用；不是6G商用。",
-      "impact_for_korean_telco": "评估VoNR迁移、资源复用与可靠性。",
-      "topic": "5G SA / Core",
-      "company_or_org": "Ericsson / MTN",
-      "tracking_status": "本期补录，非今日发布"
-    },
-    {
-      "title": "Anthropic Messages API迁移Rust",
-      "date": "2026-11-25",
-      "source_name": "Anthropic",
-      "source_url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "source_type": "官方工程博客",
-      "importance": "值得关注",
-      "summary": "公布API向Rust迁移及验证流程。",
-      "technical_significance": "为关键软件迁移的验证闭环提供参考，非RAN性能证据。",
-      "impact_for_korean_telco": "研究协议栈迁移的差分测试与回归验证。",
-      "topic": "AI / 软件工程",
-      "company_or_org": "Anthropic",
-      "tracking_status": "本期补录，非今日发布"
-    },
-    {
-      "title": "DNB与Ericsson获得TM Forum三类RAN故障管理L4自治验证",
-      "date": "2026-11-17",
-      "source_name": "Ericsson",
-      "source_url": "https://www.ericsson.com/en/news/2026/11/dnb-achieves-l4-autonomy",
-      "source_type": "官方新闻/第三方能力验证",
-      "importance": "重大更新",
-      "summary": "TM Forum验证设备、通信、环境三类故障的八项自治能力；评估期内覆盖98%故障事件，适用范围内事件成功处置，包含需要现场人员配合的情况。",
-      "technical_significance": "Agentic AI、意图驱动策略与故障诊断闭环在生产网络取得限定范围L4验证；不是全网全部故障L4，更不是98%完全无人修复。",
-      "impact_for_korean_telco": "SKT/KT/LG U+应要求按故障类别拆分自动修复率、MTTR、人工介入、误操作和回退，参考TM Forum评估方法。",
-      "topic": "AI-RAN / 自治运维",
-      "company_or_org": "Ericsson / DNB",
-      "tracking_status": "历史记录，本期未重新核验"
-    },
-    {
-      "title": "SKT公布AI-RAN无人车辆移送验证及2027年工厂实地部署计划",
-      "date": "2026-11-18",
-      "source_name": "SK Telecom",
-      "source_url": "https://news.sktelecom.com/233180",
-      "source_type": "运营商官方新闻稿/既有PoC及未来部署计划",
-      "importance": "值得关注",
-      "summary": "SKT的AI-RAN AVM方案由LiDAR采集点云，边缘侧构建数字孪生并计算路径，通过5G SA控制不具备自动驾驶功能的车辆；2026年板桥Physical AI Living Lab验证，计划2027年在KG Mobility平泽工厂使用Ericsson AI-RAN先导网络开展工业场景验证。11月18日获得韩国电波广播技术大奖部长奖。",
-      "technical_significance": "将AI-RAN定位为Physical AI的感知-推理-控制执行基础设施；已完成停车设施PoC，但2027年工厂项目仍是计划，未公布可复现的P99闭环时延、任务成功率或商业合同。",
-      "impact_for_korean_telco": "建议对SKT/KT/LG U+的机器人项目建立统一任务SLA：LiDAR上行带宽、感知-推理-控制P99、切换连续性、故障安全、推理功耗及工业客户付费意愿；重点跟踪2027年平泽工厂验收。",
-      "topic": "AI-RAN / Physical AI / 运营商",
-      "company_or_org": "SK Telecom / HFR / Seoul Robotics / Ericsson",
       "tracking_status": "历史记录，本期未重新核验"
     }
   ],
   "trends": {
     "AI-RAN": {
-      "direction": "↗ 从无线性能和故障自治延伸至工业Physical AI任务闭环",
-      "summary": "无线优化、自治运维和Physical AI并行；可信推理及后台Agent调度属于间接相关技术。",
-      "key_change": "新增EE伦敦商用AI链路自适应部署证据。",
+      "direction": "↗ 业务流量与前传架构验证并行",
+      "summary": "单一运营商GenAI流量上行占比更高；LG U+验证分组前传及DU冗余。",
+      "key_change": "新增移动AI实测及韩国前传试验证据，未确认新增无线算法KPI。",
       "sources": [
+        {
+          "name": "Ericsson",
+          "url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Ericsson韩国",
+          "url": "https://www.ericsson.com/ko/press-releases/2/2026/lg-uplus-packet-fronthaul",
+          "date": "2026-11-26"
+        },
         {
           "name": "Ericsson",
           "url": "https://www.ericsson.com/en/press-releases/3/2026/bt-and-ericsson-upgrade-london-network-with-ai-software-deployment",
           "date": "2026-11-26"
-        },
-        {
-          "name": "SK Telecom",
-          "url": "https://news.sktelecom.com/233180",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Ericsson/DNB",
-          "url": "https://www.ericsson.com/en/news/2026/11/dnb-achieves-l4-autonomy",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-shirudo/",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/private-intelligence/",
-          "date": "未标注（2026-11-28核对）"
-        },
-        {
-          "name": "Google Cloud",
-          "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
-          "date": "2026-11-20"
         }
       ]
     },
     "6G": {
-      "direction": "→ U6GHz预商用验证与AI-native Core研究并行",
-      "summary": "华为/Vodacom U6GHz实验室端到端验证、Ericsson AI Domain架构研究均为标准前准备；尚不等于6G已商用。",
-      "key_change": "较11月29日未确认新的规范里程碑；标准核验不完整。",
+      "direction": "→ 商用节奏预测与工程准备",
+      "summary": "2032年底5.9亿订阅、20%人口覆盖为厂商预测；U6GHz工程验证继续跟踪。",
+      "key_change": "新增预测，非规范里程碑。",
       "sources": [
+        {
+          "name": "Ericsson",
+          "url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing",
+          "date": "2026-11-30"
+        },
         {
           "name": "Huawei/Vodacom",
           "url": "https://www.huawei.com/en/news/2026/11/u6ghz-vitaaau-retinamimo",
@@ -133,7 +123,7 @@
     "Ambient IoT": {
       "direction": "→ 3GPP规范及互操作状态继续观察",
       "summary": "本轮未确认过去24小时新增批准CR；未完成3GPP门户所有TDoc/CR逐项审查，不能据此断言没有更新。",
-      "key_change": "较11月29日未确认新的规范里程碑；标准核验不完整。",
+      "key_change": "较11月30日未确认新增批准CR；SI、WI、单份TDoc、Approved CR及TS正文均未完成逐项核验。",
       "sources": [
         {
           "name": "3GPP TS 23.370",
@@ -162,11 +152,53 @@
         "impact_for_korean_telco": "韩国运营商应在实际候选频段、站址和终端条件下复算覆盖、射频功耗及CAPEX，要求提供1024-AE对照基线。",
         "topic": "6G / U6GHz / 5G-Advanced",
         "company_or_org": "Huawei / Vodacom",
-        "tracking_status": "历史跟踪，非今日新增"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
     "ZTE": [],
     "Ericsson": [
+      {
+        "title": "Ericsson Mobility Report：GenAI流量占比增长约5倍",
+        "date": "2026-11-30",
+        "source_name": "Ericsson",
+        "source_url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing",
+        "source_type": "官方研究报告新闻稿",
+        "importance": "重大更新",
+        "summary": "单一运营商18个月GenAI流量占比从0.06%升至0.31%；上下行比例约70:30（下行:上行），普通流量约90:10。",
+        "technical_significance": "AI流量仍小，但上行占比更高；不能外推为全球平均。",
+        "impact_for_korean_telco": "按应用测量UL/DL、忙时负载和P99时延，避免仅凭增长率扩容。",
+        "topic": "AI-RAN / 移动AI业务",
+        "company_or_org": "Ericsson",
+        "tracking_status": "过去24小时新增"
+      },
+      {
+        "title": "LG U+与Ericsson验证分组前传及DU自动倒换",
+        "date": "2026-11-26",
+        "source_name": "Ericsson韩国",
+        "source_url": "https://www.ericsson.com/ko/press-releases/2/2026/lg-uplus-packet-fronthaul",
+        "source_type": "官方新闻稿/联合试验",
+        "importance": "重大更新",
+        "summary": "验证前传距离延伸、新旧射频设备互通、RAN与传输统一监控及故障DU自动切换至备用DU。",
+        "technical_significance": "为DU集中化和资源池化提供工程基础；未证明GPU共享或商用部署，未披露具体距离及倒换时延。",
+        "impact_for_korean_telco": "验证前传时延、抖动、同步、带宽及DU故障业务中断时间。",
+        "topic": "AI-RAN / 前传",
+        "company_or_org": "Ericsson / LG U+",
+        "tracking_status": "本期补录；韩国稿11月26日，全球新闻列表11月27日"
+      },
+      {
+        "title": "Ericsson预测2032年底6G用户5.9亿",
+        "date": "2026-11-30",
+        "source_name": "Ericsson",
+        "source_url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing",
+        "source_type": "官方研究报告/预测",
+        "importance": "值得关注",
+        "summary": "预测2032年底全球6G订阅5.9亿、人口覆盖20%。",
+        "technical_significance": "属于厂商预测，不是标准批准或部署承诺。",
+        "impact_for_korean_telco": "以频谱、终端成熟度和投资回报建立韩国6G分阶段情景。",
+        "topic": "6G",
+        "company_or_org": "Ericsson",
+        "tracking_status": "过去24小时新增；与GenAI数据同一报告"
+      },
       {
         "title": "BT/EE伦敦商用AI链路自适应调度",
         "date": "2026-11-26",
@@ -179,7 +211,7 @@
         "impact_for_korean_telco": "验证BLER、频效、吞吐及软件升级成本。",
         "topic": "AI-RAN",
         "company_or_org": "Ericsson / BT",
-        "tracking_status": "本期补录，非今日发布"
+        "tracking_status": "历史记录，本期未重新核验"
       },
       {
         "title": "MTN南非选择云原生IMS",
@@ -193,7 +225,7 @@
         "impact_for_korean_telco": "评估VoNR迁移、资源复用与可靠性。",
         "topic": "5G SA / Core",
         "company_or_org": "Ericsson / MTN",
-        "tracking_status": "本期补录，非今日发布"
+        "tracking_status": "历史记录，本期未重新核验"
       },
       {
         "title": "DNB与Ericsson获得TM Forum三类RAN故障管理L4自治验证",
@@ -207,7 +239,7 @@
         "impact_for_korean_telco": "SKT/KT/LG U+应要求按故障类别拆分自动修复率、MTTR、人工介入、误操作和回退，参考TM Forum评估方法。",
         "topic": "AI-RAN / 自治运维",
         "company_or_org": "Ericsson / DNB",
-        "tracking_status": "历史跟踪，非今日新增"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
     "Nokia": [
@@ -223,14 +255,29 @@
         "impact_for_korean_telco": "韩国运营商可研究AIDC联邦组网、跨域调度、供电约束和主权AI服务，但不可按已建算力计入。",
         "topic": "Network for AI / AI基础设施",
         "company_or_org": "Nokia / Telia / 联盟",
-        "tracking_status": "历史跟踪，非今日新增"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
     "Samsung": []
   },
   "operators": {
     "China Mobile": [],
-    "LG U+": [],
+    "LG U+": [
+      {
+        "title": "LG U+与Ericsson验证分组前传及DU自动倒换",
+        "date": "2026-11-26",
+        "source_name": "Ericsson韩国",
+        "source_url": "https://www.ericsson.com/ko/press-releases/2/2026/lg-uplus-packet-fronthaul",
+        "source_type": "官方新闻稿/联合试验",
+        "importance": "重大更新",
+        "summary": "验证前传距离延伸、新旧射频设备互通、RAN与传输统一监控及故障DU自动切换至备用DU。",
+        "technical_significance": "为DU集中化和资源池化提供工程基础；未证明GPU共享或商用部署，未披露具体距离及倒换时延。",
+        "impact_for_korean_telco": "验证前传时延、抖动、同步、带宽及DU故障业务中断时间。",
+        "topic": "AI-RAN / 前传",
+        "company_or_org": "Ericsson / LG U+",
+        "tracking_status": "本期补录；韩国稿11月26日，全球新闻列表11月27日"
+      }
+    ],
     "SKT": [
       {
         "title": "SKT公布AI-RAN无人车辆移送验证及2027年工厂实地部署计划",
@@ -244,7 +291,7 @@
         "impact_for_korean_telco": "建议对SKT/KT/LG U+的机器人项目建立统一任务SLA：LiDAR上行带宽、感知-推理-控制P99、切换连续性、故障安全、推理功耗及工业客户付费意愿；重点跟踪2027年平泽工厂验收。",
         "topic": "AI-RAN / Physical AI / 运营商",
         "company_or_org": "SK Telecom / HFR / Seoul Robotics / Ericsson",
-        "tracking_status": "历史跟踪，非今日新增"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
     "KT": [],
@@ -264,7 +311,7 @@
         "impact_for_korean_telco": "SKT/KT/LG U+应要求按故障类别拆分自动修复率、MTTR、人工介入、误操作和回退，参考TM Forum评估方法。",
         "topic": "AI-RAN / 自治运维",
         "company_or_org": "Ericsson / DNB",
-        "tracking_status": "历史跟踪，非今日新增"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
     "Vodacom": [
@@ -280,7 +327,7 @@
         "impact_for_korean_telco": "韩国运营商应在实际候选频段、站址和终端条件下复算覆盖、射频功耗及CAPEX，要求提供1024-AE对照基线。",
         "topic": "6G / U6GHz / 5G-Advanced",
         "company_or_org": "Huawei / Vodacom",
-        "tracking_status": "历史跟踪，非今日新增"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
     "Telia": [
@@ -296,7 +343,7 @@
         "impact_for_korean_telco": "韩国运营商可研究AIDC联邦组网、跨域调度、供电约束和主权AI服务，但不可按已建算力计入。",
         "topic": "Network for AI / AI基础设施",
         "company_or_org": "Nokia / Telia / 联盟",
-        "tracking_status": "历史跟踪，非今日新增"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
     "One New Zealand": [],
@@ -316,7 +363,7 @@
         "impact_for_korean_telco": "研究协议栈迁移的差分测试与回归验证。",
         "topic": "AI / 软件工程",
         "company_or_org": "Anthropic",
-        "tracking_status": "本期补录，非今日发布"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
     "OpenAI": [
@@ -332,7 +379,7 @@
         "impact_for_korean_telco": "评估网络日志和配置的可信推理、证明机制、P99时延及数据驻留。",
         "topic": "AI / 可信推理",
         "company_or_org": "OpenAI",
-        "tracking_status": "本期新核对，发布日期未确认"
+        "tracking_status": "历史记录，本期未重新核验"
       },
       {
         "title": "OpenAI与Cisco发布Shirudo开源运行时安全方案",
@@ -346,7 +393,7 @@
         "impact_for_korean_telco": "在非生产vRAN/CNF环境评估防护开销、P99时延、内核兼容性、审批及回滚。",
         "topic": "AI-RAN / 云原生安全（间接相关）",
         "company_or_org": "OpenAI / Cisco",
-        "tracking_status": "历史跟踪，非今日新增"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
     "Google": [
@@ -362,7 +409,7 @@
         "impact_for_korean_telco": "将离线网络分析、研发Agent与实时闭环分开调度，比较成本与任务完成时间。",
         "topic": "AI / 算力调度",
         "company_or_org": "Google",
-        "tracking_status": "本期补录，非今日发布"
+        "tracking_status": "历史记录，本期未重新核验"
       },
       {
         "title": "Google发布Gemini 4 Neon",
@@ -376,12 +423,55 @@
         "impact_for_korean_telco": "以任务成功率、成本、时延和权限控制对比现有模型。",
         "topic": "AI / 网络研发辅助",
         "company_or_org": "Google",
-        "tracking_status": "历史跟踪，非今日新增"
+        "tracking_status": "历史记录，本期未重新核验"
       }
     ],
-    "NVIDIA": []
+    "NVIDIA": [
+      {
+        "title": "NVIDIA与伙伴规划以色列AI基础设施",
+        "date": "2026-11-30",
+        "source_name": "NVIDIA",
+        "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+        "source_type": "官方新闻稿/建设计划",
+        "importance": "值得关注",
+        "summary": "Crusoe、Highrise AI、Nebius、SDS AI计划分阶段至2030年部署超过20万颗GPU，采用Blackwell/Rubin及高速互联。",
+        "technical_significance": "属于AI工厂建设规划，不是已交付算力或AI-RAN验证。",
+        "impact_for_korean_telco": "研究AIDC互联、供电与算力采购节奏。",
+        "topic": "Network for AI",
+        "company_or_org": "NVIDIA",
+        "tracking_status": "过去24小时新增"
+      }
+    ]
   },
   "timeline15d": [
+    {
+      "title": "LG U+与Ericsson验证分组前传及DU自动倒换",
+      "date": "2026-11-26",
+      "source_name": "Ericsson韩国",
+      "source_url": "https://www.ericsson.com/ko/press-releases/2/2026/lg-uplus-packet-fronthaul",
+      "source_type": "官方新闻稿/联合试验",
+      "importance": "重大更新",
+      "summary": "验证前传距离延伸、新旧射频设备互通、RAN与传输统一监控及故障DU自动切换至备用DU。",
+      "technical_significance": "为DU集中化和资源池化提供工程基础；未证明GPU共享或商用部署，未披露具体距离及倒换时延。",
+      "impact_for_korean_telco": "验证前传时延、抖动、同步、带宽及DU故障业务中断时间。",
+      "topic": "AI-RAN / 前传",
+      "company_or_org": "Ericsson / LG U+",
+      "tracking_status": "本期补录；韩国稿11月26日，全球新闻列表11月27日"
+    },
+    {
+      "title": "Ericsson Mobility Report：GenAI流量占比增长约5倍",
+      "date": "2026-11-30",
+      "source_name": "Ericsson",
+      "source_url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing",
+      "source_type": "官方研究报告新闻稿",
+      "importance": "重大更新",
+      "summary": "单一运营商18个月GenAI流量占比从0.06%升至0.31%；上下行比例约70:30（下行:上行），普通流量约90:10。",
+      "technical_significance": "AI流量仍小，但上行占比更高；不能外推为全球平均。",
+      "impact_for_korean_telco": "按应用测量UL/DL、忙时负载和P99时延，避免仅凭增长率扩容。",
+      "topic": "AI-RAN / 移动AI业务",
+      "company_or_org": "Ericsson",
+      "tracking_status": "过去24小时新增"
+    },
     {
       "title": "BT/EE伦敦商用AI链路自适应调度",
       "date": "2026-11-26",
@@ -394,7 +484,7 @@
       "impact_for_korean_telco": "验证BLER、频效、吞吐及软件升级成本。",
       "topic": "AI-RAN",
       "company_or_org": "Ericsson / BT",
-      "tracking_status": "本期补录，非今日发布"
+      "tracking_status": "历史记录，本期未重新核验"
     },
     {
       "title": "DNB与Ericsson获得TM Forum三类RAN故障管理L4自治验证",
@@ -409,6 +499,34 @@
       "topic": "AI-RAN / 自治运维",
       "company_or_org": "Ericsson / DNB",
       "tracking_status": "历史记录，本期未重新核验"
+    },
+    {
+      "title": "Ericsson预测2032年底6G用户5.9亿",
+      "date": "2026-11-30",
+      "source_name": "Ericsson",
+      "source_url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing",
+      "source_type": "官方研究报告/预测",
+      "importance": "值得关注",
+      "summary": "预测2032年底全球6G订阅5.9亿、人口覆盖20%。",
+      "technical_significance": "属于厂商预测，不是标准批准或部署承诺。",
+      "impact_for_korean_telco": "以频谱、终端成熟度和投资回报建立韩国6G分阶段情景。",
+      "topic": "6G",
+      "company_or_org": "Ericsson",
+      "tracking_status": "过去24小时新增；与GenAI数据同一报告"
+    },
+    {
+      "title": "NVIDIA与伙伴规划以色列AI基础设施",
+      "date": "2026-11-30",
+      "source_name": "NVIDIA",
+      "source_url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "source_type": "官方新闻稿/建设计划",
+      "importance": "值得关注",
+      "summary": "Crusoe、Highrise AI、Nebius、SDS AI计划分阶段至2030年部署超过20万颗GPU，采用Blackwell/Rubin及高速互联。",
+      "technical_significance": "属于AI工厂建设规划，不是已交付算力或AI-RAN验证。",
+      "impact_for_korean_telco": "研究AIDC互联、供电与算力采购节奏。",
+      "topic": "Network for AI",
+      "company_or_org": "NVIDIA",
+      "tracking_status": "过去24小时新增"
     },
     {
       "title": "SKT公布AI-RAN无人车辆移送验证及2027年工厂实地部署计划",
@@ -453,20 +571,6 @@
       "tracking_status": "历史记录，本期未重新核验"
     },
     {
-      "title": "Nokia牵头参与北欧波罗的海联邦AI Gigafactory联盟",
-      "date": "2026-11-16",
-      "source_name": "Nokia",
-      "source_url": "https://www.nokia.com/newsroom/european-technology-leaders-form-ai-gigafactory-northern-consortium-to-build-trusted-sustainable-ai-infrastructure/",
-      "source_type": "官方新闻稿/联盟及拟投标",
-      "importance": "值得关注",
-      "summary": "Nokia、Telia、Nscale、Verda、Skeleton成立多站点AI Gigafactory Northern联盟，计划申请EuroHPC项目，尚非建成或中标。",
-      "technical_significance": "把跨境高容量连接、算力、主权云和能源统一设计，显示运营商从连接向AI基础设施协同延伸。",
-      "impact_for_korean_telco": "韩国运营商可研究AIDC联邦组网、跨域调度、供电约束和主权AI服务，但不可按已建算力计入。",
-      "topic": "Network for AI / AI基础设施",
-      "company_or_org": "Nokia / Telia / 联盟",
-      "tracking_status": "历史记录，本期未重新核验"
-    },
-    {
       "title": "OpenAI与Cisco发布Shirudo开源运行时安全方案",
       "date": "2026-11-23",
       "source_name": "OpenAI",
@@ -506,7 +610,7 @@
       "impact_for_korean_telco": "评估VoNR迁移、资源复用与可靠性。",
       "topic": "5G SA / Core",
       "company_or_org": "Ericsson / MTN",
-      "tracking_status": "本期补录，非今日发布"
+      "tracking_status": "历史记录，本期未重新核验"
     },
     {
       "title": "Anthropic Messages API迁移Rust",
@@ -520,14 +624,39 @@
       "impact_for_korean_telco": "研究协议栈迁移的差分测试与回归验证。",
       "topic": "AI / 软件工程",
       "company_or_org": "Anthropic",
-      "tracking_status": "本期补录，非今日发布"
+      "tracking_status": "历史记录，本期未重新核验"
     }
   ],
   "sources": [
     {
-      "name": "Ericsson/DNB",
+      "name": "Ericsson",
+      "url": "https://www.ericsson.com/en/press-releases/2026/11/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Ericsson韩国",
+      "url": "https://www.ericsson.com/ko/press-releases/2/2026/lg-uplus-packet-fronthaul",
+      "date": "2026-11-26"
+    },
+    {
+      "name": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Ericsson",
+      "url": "https://www.ericsson.com/en/press-releases/3/2026/bt-and-ericsson-upgrade-london-network-with-ai-software-deployment",
+      "date": "2026-11-26"
+    },
+    {
+      "name": "Ericsson",
       "url": "https://www.ericsson.com/en/news/2026/11/dnb-achieves-l4-autonomy",
       "date": "2026-11-17"
+    },
+    {
+      "name": "SK Telecom",
+      "url": "https://news.sktelecom.com/233180",
+      "date": "2026-11-18"
     },
     {
       "name": "Huawei/Vodacom",
@@ -535,43 +664,9 @@
       "date": "2026-11-18"
     },
     {
-      "name": "Nokia",
-      "url": "https://www.nokia.com/newsroom/european-technology-leaders-form-ai-gigafactory-northern-consortium-to-build-trusted-sustainable-ai-infrastructure/",
-      "date": "2026-11-16",
-      "source_type": "官方新闻稿/联盟及拟投标"
-    },
-    {
-      "name": "Ericsson",
-      "url": "https://www.ericsson.com/en/blog/2026/11/ai-domain-6g-core-network",
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Nokia",
-      "url": "https://www.nokia.com/newsroom/one-new-zealand-expands-nokia-partnership-to-accelerate-its-autonomous-networks-transformation/",
-      "date": "2026-11-11",
-      "source_type": "官方新闻稿/部署协议"
-    },
-    {
-      "name": "NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/",
-      "date": "2026-11-10",
-      "source_type": "官方技术博客/开源公告"
-    },
-    {
-      "name": "3GPP TS 23.370",
-      "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5530",
-      "date": "持续维护；本次版本未核实"
-    },
-    {
-      "name": "3GPP TS 29.568",
-      "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5537",
-      "date": "持续维护；本次版本未核实"
-    },
-    {
-      "name": "SK Telecom官方新闻",
-      "url": "https://news.sktelecom.com/233180",
-      "date": "2026-11-18",
-      "type": "运营商官方新闻稿"
+      "name": "Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
+      "date": "2026-11-20"
     },
     {
       "name": "OpenAI",
@@ -584,21 +679,6 @@
       "date": "2026-11-18"
     },
     {
-      "name": "OpenAI",
-      "url": "https://openai.com/business/private-intelligence/",
-      "date": "未标注（2026-11-28核对）"
-    },
-    {
-      "name": "Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "Ericsson",
-      "url": "https://www.ericsson.com/en/press-releases/3/2026/bt-and-ericsson-upgrade-london-network-with-ai-software-deployment",
-      "date": "2026-11-26"
-    },
-    {
       "name": "Ericsson",
       "url": "https://www.ericsson.com/en/press-releases/1/2026/mtn-south-africa-voice-core-transformation",
       "date": "2026-11-24"
@@ -607,6 +687,21 @@
       "name": "Anthropic",
       "url": "https://www.anthropic.com/research/migrating-api-to-rust",
       "date": "2026-11-25"
+    },
+    {
+      "name": "Ericsson",
+      "url": "https://www.ericsson.com/en/blog/2026/11/ai-domain-6g-core-network",
+      "date": "2026-11-13"
+    },
+    {
+      "name": "3GPP TS 23.370",
+      "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5530",
+      "date": "持续维护；本次版本未核实"
+    },
+    {
+      "name": "3GPP TS 29.568",
+      "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5537",
+      "date": "持续维护；本次版本未核实"
     }
   ]
 }
