@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-01",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -2572,11 +2572,14 @@
         "Yeongho Je (LG Electronics)",
         "Kyusoon Hwang (Wizcore)",
         "Jihong Park (SUTD)",
-        "Byungyong You (Autonomous A2Z)"
+        "Byungyong You (Autonomous A2Z)",
+        "Kyutae Park (HFR Mobile)",
+        "Andre Puschmann (Software Radio Systems)",
+        "Ilhwan Kim (Samsung SDS)"
       ],
       "startDate": "2026-12-11",
       "endDate": "2026-12-11",
-      "location": "Songdo Convensia M01, Incheon",
+      "location": "Songdo Convensia, Premier Ballroom A-B, 2F, Incheon",
       "language": "English / Korean (interpretation 暂未公布)",
       "status": "announced",
       "priority": "S",
@@ -2619,6 +2622,11 @@
           "speaker": "Jihye Lee (KT); Dongwook Kim (SKT); Kyusoon Hwang (Wizcore); Jihong Park (SUTD)"
         },
         {
+          "time": "2026-12-11 14:55–15:35",
+          "title": "Beyond Traditional RAN: AI-Native Innovation, Openness & New Market Frontiers",
+          "speaker": "Kyutae Park (HFR Mobile); Andre Puschmann (Software Radio Systems)"
+        },
+        {
           "time": "2026-12-11 15:50–16:10",
           "title": "A2Z’s E2E AI Strategy for Real-World Deployment",
           "speaker": "Byungyong You (Autonomous A2Z)"
@@ -2627,6 +2635,11 @@
           "time": "2026-12-11 16:10–16:30",
           "title": "Physical AI and Robotics over 6G Networks",
           "speaker": "Youngouk Kim (KETI)"
+        },
+        {
+          "time": "2026-12-11 16:30–16:50",
+          "title": "AI Beyond Connectivity: Battlefield Innovation Begins at the Tactical Edge",
+          "speaker": "Ilhwan Kim (Samsung SDS)"
         }
       ],
       "insights": []
@@ -4123,7 +4136,7 @@
       "endDate": "2026-12-03",
       "location": "Cheongju OSCO, 250 Osongsaengmyeong-ro, Osong-eup, Cheongju, Chungcheongbuk-do, Korea",
       "language": "Korean (other languages not announced)",
-      "status": "registration_closing",
+      "status": "ongoing",
       "registrationDeadline": "2026-11-30",
       "registrationUrl": "https://c-uas.ai.kr/registration/",
       "registrationEligibility": "Individual free visitor pre-registration until Nov 30; group pre-registration for 10+ people; military, public officials, veterans and partner staff may qualify for free entry with proof.",
@@ -5503,6 +5516,91 @@
       "officialUrl": "https://www.aisummit.co.kr/",
       "sourceType": "confirmed · organizer official",
       "summary": "官方公布2027展览日期与Physical AI、机器人、AI基础设施主题；具体议程及报名条件待核实。",
+      "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "kroc-2027",
+      "title": "Korea Robotics Conference (KRoC) 2027",
+      "titleKo": "제22회 한국로봇종합학술대회",
+      "titleZh": "第22届韩国机器人综合学术大会",
+      "topics": [
+        "Robotics",
+        "Physical AI",
+        "Manufacturing",
+        "Mobility"
+      ],
+      "organizer": [
+        "Korea Robotics Society"
+      ],
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-17",
+      "location": "Sono Belle Vivaldi Park Convention Center, Hongcheon, Gangwon, Korea",
+      "status": "announced",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "registrationOpen": "2027-01-07",
+      "registrationDeadline": "2027-01-20",
+      "registrationEligibility": "Advance registration Jan 7–20; sponsor/exhibitor application deadline Dec 10, 2026; visitor eligibility not announced.",
+      "officialUrl": "https://kros.org/Conference/ConferenceView.asp?AC=0&CODE=CC20260604",
+      "sourceType": "confirmed · official KROS schedule; welcome text separately mentions Feb 14–17, detailed schedule Feb 15–17",
+      "summary": "机器人研究、产业展示、Workshop、Tutorial、Demo及竞赛。官方详细日程为2月15–17日，欢迎词另称2月14–17日，14日安排待核实。",
+      "whyItMatters": "机器人感知、控制与工业部署需求研究；蜂窝连接及边缘推理必要性待验证。",
+      "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "kros-ai-robotics-winter-school-2026",
+      "title": "AI & Robotics Winter School 2026",
+      "titleKo": "제15회 인공지능 및 로보틱스 겨울학교",
+      "titleZh": "第15届人工智能与机器人冬季学校",
+      "topics": [
+        "Robotics",
+        "ROS2",
+        "MuJoCo",
+        "SLAM",
+        "Physical AI"
+      ],
+      "organizer": [
+        "Korea Robotics Society"
+      ],
+      "speakers": [
+        "민형기 (PinkLAB Corp.)"
+      ],
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-23",
+      "location": "Seoul National University, Building 301 Room 118, Seoul",
+      "status": "upcoming",
+      "priority": "B",
+      "operatorRelevance": "low",
+      "registrationEligibility": "On-site course registration closed; other formats not verified.",
+      "officialUrl": "https://kros.org/Conference/ConferenceView.asp?AC=2&CODE=CI20260901&CpPage=",
+      "sourceType": "confirmed · official KROS",
+      "summary": "MuJoCo与ROS2 Jazzy、SLAM/Nav2、MoveIt双臂操作、OpenAI API自然语言任务规划；现场报名已满。",
+      "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "robocup-korea-open-2027",
+      "title": "15th RoboCup Korea Open 2027",
+      "titleZh": "第15届韩国机器人世界杯公开赛",
+      "topics": [
+        "Robotics",
+        "Multi-robot Coordination",
+        "AI"
+      ],
+      "organizer": [
+        "RoboCup Korea Association"
+      ],
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-31",
+      "location": "Alpensia Resort Convention Center, Pyeongchang, Korea",
+      "status": "announced",
+      "priority": "C",
+      "operatorRelevance": "low",
+      "officialUrl": "https://www.robocupkorea.org/en",
+      "sourceType": "confirmed · official association",
+      "summary": "面向机器人学习者的竞赛，具体报名及产业技术议程暂未核实。",
       "agenda": [],
       "insights": []
     }
