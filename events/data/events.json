@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -3618,8 +3618,18 @@
       "organizer": [
         "Softwave Organizing Committee"
       ],
-      "participants": [],
-      "speakers": [],
+      "participants": [
+        "Huawei",
+        "MSIT",
+        "ElevenLabs",
+        "Douzone Bizon",
+        "Webcash"
+      ],
+      "speakers": [
+        "Augustine Chiew (Huawei Public Services CTO)",
+        "이진수 (MSIT)",
+        "홍상원 (ElevenLabs)"
+      ],
       "topics": [
         "AI",
         "Cloud",
@@ -3629,15 +3639,26 @@
       ],
       "location": "COEX Hall A, Seoul",
       "language": "Korean / English",
-      "status": "registration_open",
+      "status": "ongoing",
       "officialUrl": "https://k-softwave.com/about.cm",
       "registrationUrl": "https://k-softwave.com/eng/reg.cm",
       "fee": "Free",
       "sourceType": "confirmed · organizer official site",
       "operatorRelevance": "medium",
-      "summary": "官方确认12月2-4日COEX A馆、350家企业550展位，AI/云/机器人/通信软件领域，展览免费，具体AI-RAN议程暂未公布。",
+      "summary": "官方确认12月2-4日COEX A馆、350家企业550展位，AI/云/机器人/通信软件领域，展览免费，具体AI-RAN议程暂未公布。 官方附属峰会12月3日10:00–16:00，主舞台，200人；议程 https://k-softwave.com/program.cm 。",
       "whyItMatters": "官方确认12月2-4日COEX A馆、350家企业550展位，AI/云/机器人/通信软件领域，展览免费，具体AI-RAN议程暂未公布。",
-      "agenda": [],
+      "agenda": [
+        {
+          "time": "2026-12-03 10:30–11:00",
+          "title": "Korea AI transformation strategy",
+          "speaker": "이진수 (MSIT)"
+        },
+        {
+          "time": "2026-12-03 12:30–13:00",
+          "title": "Advancing the Agentic World, Leveraging Huawei AIDC Foundation",
+          "speaker": "Augustine Chiew (Huawei)"
+        }
+      ],
       "insights": []
     },
     {
@@ -5601,6 +5622,64 @@
       "officialUrl": "https://www.robocupkorea.org/en",
       "sourceType": "confirmed · official association",
       "summary": "面向机器人学习者的竞赛，具体报名及产业技术议程暂未核实。",
+      "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "imec-itf-korea-2027",
+      "title": "ITF Korea 2027",
+      "titleZh": "imec韩国技术论坛",
+      "topics": [
+        "Physical AI",
+        "Edge AI",
+        "AI Infrastructure",
+        "Semiconductors",
+        "Silicon Photonics"
+      ],
+      "organizer": [
+        "imec"
+      ],
+      "startDate": "2027-02-16",
+      "endDate": "2027-02-16",
+      "location": "Seoul, Korea",
+      "language": "English",
+      "status": "registration_open",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "officialUrl": "https://www.imecitf.com/korea/2027",
+      "registrationUrl": "https://www.imecitf.com/korea/2027",
+      "sourceType": "confirmed · official organizer website",
+      "summary": "Rethinking systems to scale AI；覆盖先进逻辑、存储、封装、互连、功耗散热、Physical AI与移动出行。官网提供报名入口，费用及截止暂未核实。",
+      "whyItMatters": "适合研究异构基带与边缘AI算力的能效、互连和系统架构；非已确认AI-RAN专项。",
+      "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "semicon-korea-2027",
+      "title": "SEMICON Korea 2027",
+      "titleZh": "韩国半导体产业展",
+      "topics": [
+        "AI Infrastructure",
+        "Semiconductors",
+        "Edge AI"
+      ],
+      "organizer": [
+        "SEMI"
+      ],
+      "startDate": "2027-02-17",
+      "endDate": "2027-02-19",
+      "location": "COEX, Grand InterContinental Seoul Parnas and Westin Seoul Parnas, Seoul",
+      "status": "registration_open",
+      "priority": "B",
+      "operatorRelevance": "medium",
+      "registrationOpen": "2026-12-02",
+      "registrationDeadline": "2027-02-05",
+      "registrationUrl": "https://www.semiconkorea.org/en/register",
+      "officialUrl": "https://www.semiconkorea.org/",
+      "fee": "Free exhibition with online preregistration; KRW 30000 onsite; conference fees vary",
+      "registrationEligibility": "B2B semiconductor and related industry professionals; relevant students permitted; conference registration separate",
+      "sourceType": "confirmed · official registration schedule",
+      "summary": "2月17–19日展览，官网预报名窗口12月2日至2月5日；具体技术分论坛待核实。",
       "agenda": [],
       "insights": []
     }
