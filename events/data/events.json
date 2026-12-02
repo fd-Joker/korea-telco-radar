@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -4361,7 +4361,7 @@
       "title": "Physical AI Era — AI Factory & Autonomous Manufacturing Seminar (Dec 8 Edition)",
       "titleKo": "[12.8] 피지컬 AI 시대를 여는 AI팩토리·자율제조 핵심 기술과 산업 적용 방안",
       "titleZh": "12月8日 Physical AI工厂与自主制造技术研讨会",
-      "summary": "SeminarHub当前官方活动页面显示12月8日09:50–16:55、首尔汝矣岛FKI Tower。包含Neuromeka CTO的Foundation Model/Sim2Real、KIRIA Humanoid实证、KITECH机器人流程、Nota AI VLM工业监控、数字孪生与制造Agent等。主办方复用原10月20日活动商品页面；是否改期或另开场次未明，故单独记录本次明确公布的12月日期并保留旧历史记录。",
+      "summary": "SeminarHub当前官方活动页面显示12月8日09:50–16:55、首尔汝矣岛FKI Tower。包含Neuromeka CTO的Foundation Model/Sim2Real、KIRIA Humanoid实证、KITECH机器人流程、Nota AI VLM工业监控、数字孪生与制造Agent等。主办方复用原10月20日活动商品页面；是否改期或另开场次未明，故单独记录本次明确公布的12月日期并保留旧历史记录。 2026-12-03 official page confirms main-room seats closed; online livestream and separate adjacent-room viewing offered.",
       "topics": [
         "Physical AI",
         "Robotics",
@@ -4404,7 +4404,7 @@
       "registrationDeadline": "2026-12-03T17:00:00+09:00",
       "registrationUrl": "https://seminarhub.co.kr/product/item.php?it_id=1786515415",
       "officialUrl": "https://seminarhub.co.kr/product/item.php?it_id=1786515415",
-      "registrationEligibility": "Manufacturing/automation, robotics, AI and digital-twin R&D professionals; online/offline options shown on organizer homepage. Early-registration discount through Dec 3 17:00. Seats limited, first come first served.",
+      "registrationEligibility": "Main-room in-person registration closed; original page accepts online livestream only. Separate adjacent-room livestream viewing registration: https://seminarhub.co.kr/product/item.php?it_id=1796194365&st=ing . Early discount through Dec 3 17:00 KST. Manufacturing/automation, robotics, AI and digital-twin professionals.",
       "fee": "KRW 396,000 early registration (VAT included); KRW 33,000 surcharge after early deadline; lunch/materials included.",
       "sourceType": "confirmed · organizer current Dec 8 agenda; legacy Oct 20 Event-us page remains and postponement vs repeat is not explicitly clarified",
       "priority": "A",
