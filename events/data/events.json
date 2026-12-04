@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -3466,7 +3466,7 @@
       "endDate": "2026-12-04",
       "location": "Microsoft Korea, The K Twin Towers, 13F, Jongno, Seoul",
       "language": "Korean",
-      "status": "registration_closing",
+      "status": "completed",
       "priority": "C",
       "operatorRelevance": "low",
       "officialUrl": "https://dddseoul.kr/",
@@ -3639,7 +3639,7 @@
       ],
       "location": "COEX Hall A, Seoul",
       "language": "Korean / English",
-      "status": "ongoing",
+      "status": "completed",
       "officialUrl": "https://k-softwave.com/about.cm",
       "registrationUrl": "https://k-softwave.com/eng/reg.cm",
       "fee": "Free",
@@ -4157,7 +4157,7 @@
       "endDate": "2026-12-03",
       "location": "Cheongju OSCO, 250 Osongsaengmyeong-ro, Osong-eup, Cheongju, Chungcheongbuk-do, Korea",
       "language": "Korean (other languages not announced)",
-      "status": "ongoing",
+      "status": "completed",
       "registrationDeadline": "2026-11-30",
       "registrationUrl": "https://c-uas.ai.kr/registration/",
       "registrationEligibility": "Individual free visitor pre-registration until Nov 30; group pre-registration for 10+ people; military, public officials, veterans and partner staff may qualify for free entry with proof.",
@@ -5681,6 +5681,70 @@
       "sourceType": "confirmed · official registration schedule",
       "summary": "2月17–19日展览，官网预报名窗口12月2日至2月5日；具体技术分论坛待核实。",
       "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "smart-factory-automation-world-2027",
+      "title": "Smart Factory + Automation World (AW 2027)",
+      "titleKo": "스마트공장·자동화산업전",
+      "titleZh": "智能工厂与自动化产业展",
+      "topics": [
+        "Physical AI",
+        "AI Factory",
+        "Robotics",
+        "Smart Logistics",
+        "Machine Vision"
+      ],
+      "organizer": [
+        "COEX",
+        "한국산업지능화협회",
+        "스마트제조혁신추진단",
+        "한국머신비전산업협회",
+        "첨단",
+        "한국무역협회"
+      ],
+      "startDate": "2027-03-03",
+      "endDate": "2027-03-05",
+      "location": "COEX, Seoul",
+      "status": "announced",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "officialUrl": "https://www.automationworld.co.kr/",
+      "registrationUrl": "https://www.automationworld.co.kr/sub-08?hl=ko",
+      "fee": "Online advance registration free; onsite KRW 20,000",
+      "registrationEligibility": "Advance registration period to be announced",
+      "sourceType": "confirmed · official",
+      "summary": "AI Factory Pavilion、机器视觉、智能物流及工业机器人；3月3–4日10:00–17:00，5日10:00–16:00。",
+      "whyItMatters": "可调研AMR、工业视觉和自主制造对专网、边缘推理及协同调度的需求；尚未确认运营商参与。",
+      "speakers": [],
+      "insights": []
+    },
+    {
+      "id": "icrai-2026-songdo",
+      "title": "12th International Conference on Robotics and Artificial Intelligence (ICRAI 2026)",
+      "titleZh": "第12届机器人与人工智能国际会议",
+      "topics": [
+        "Robotics",
+        "AI",
+        "Humanoid",
+        "Mobile Robots"
+      ],
+      "organizer": [
+        "Yonsei University",
+        "School of Integrated Technology"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "location": "Yonsei University, Songdo, Incheon",
+      "status": "registration_closing",
+      "registrationDeadline": "2026-12-05",
+      "priority": "B",
+      "operatorRelevance": "low",
+      "officialUrl": "https://www.icrai.org/",
+      "registrationUrl": "https://www.icrai.org/",
+      "sourceType": "confirmed · official",
+      "summary": "机器人与AI学术会议，覆盖人形和移动机器人；官网列报名截止12月5日，具体时间及剩余名额未核实。",
+      "speakers": [],
       "insights": []
     }
   ]
