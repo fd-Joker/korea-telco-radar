@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -4401,10 +4401,10 @@
       "location": "FKI Tower Conference Center 2F, Yeouido, Seoul (specific hall not announced on current page)",
       "language": "Korean",
       "status": "registration_closing",
-      "registrationDeadline": "2026-12-03T17:00:00+09:00",
+      "registrationDeadline": "2026-12-07T23:59:00+09:00",
       "registrationUrl": "https://seminarhub.co.kr/product/item.php?it_id=1786515415",
       "officialUrl": "https://seminarhub.co.kr/product/item.php?it_id=1786515415",
-      "registrationEligibility": "Main-room in-person registration closed; original page accepts online livestream only. Separate adjacent-room livestream viewing registration: https://seminarhub.co.kr/product/item.php?it_id=1796194365&st=ing . Early discount through Dec 3 17:00 KST. Manufacturing/automation, robotics, AI and digital-twin professionals.",
+      "registrationEligibility": "Main-room in-person registration closed; original page accepts online livestream only. Separate adjacent-room livestream viewing registration: https://seminarhub.co.kr/product/item.php?it_id=1796194365&st=ing . Early discount through Dec 3 17:00 KST. Manufacturing/automation, robotics, AI and digital-twin professionals. OnOffMix external registration listing shows Dec 7 23:59 KST application deadline (https://onoffmix.com/event/349299); actual remaining livestream capacity unverified.",
       "fee": "KRW 396,000 early registration (VAT included); KRW 33,000 surcharge after early deadline; lunch/materials included.",
       "sourceType": "confirmed · organizer current Dec 8 agenda; legacy Oct 20 Event-us page remains and postponement vs repeat is not explicitly clarified",
       "priority": "A",
@@ -4842,7 +4842,7 @@
       "endDate": "2026-12-05",
       "location": "Robot Vocational Education Center, Gyeonggi Techno Park Plant 2, 705 Haean-ro, Sangnok-gu, Ansan",
       "language": "Korean",
-      "status": "ongoing",
+      "status": "completed",
       "registrationDeadline": "2026-11-12T23:59:00+09:00",
       "registrationUrl": "https://www.onoffmix.com/event/351576",
       "registrationEligibility": "Only currently employed workers at companies paying employment insurance; excludes freelancers, jobseekers and students. 20 per session. Per-session registration dates may vary; this listing displays Nov 12.",
@@ -5736,7 +5736,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-20",
       "location": "Yonsei University, Songdo, Incheon",
-      "status": "registration_closing",
+      "status": "upcoming",
       "registrationDeadline": "2026-12-05",
       "priority": "B",
       "operatorRelevance": "low",
@@ -5745,6 +5745,41 @@
       "sourceType": "confirmed · official",
       "summary": "机器人与AI学术会议，覆盖人形和移动机器人；官网列报名截止12月5日，具体时间及剩余名额未核实。",
       "speakers": [],
+      "insights": []
+    },
+    {
+      "id": "tta-manufacturing-physical-ai-standards-2026-dec10",
+      "title": "Manufacturing Physical AI and the Evolution of Standards",
+      "titleKo": "제조 피지컬 AI와 표준의 진화",
+      "titleZh": "制造Physical AI与标准演进",
+      "summary": "TTA免费线上标准技术研讨会，12月10日14:00–16:30 KST，限400人，覆盖制造Physical AI框架、制造数据、数字孪生及机器人安全验证。",
+      "topics": [
+        "Physical AI",
+        "Robotics",
+        "Digital Twin",
+        "Standardization",
+        "Manufacturing"
+      ],
+      "organizer": [
+        "TTA Academy"
+      ],
+      "participants": [],
+      "speakers": [],
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "location": "Online (Zoom), Korea",
+      "status": "registration_closing",
+      "registrationOpen": "2026-11-24",
+      "registrationDeadline": "2026-12-09",
+      "registrationUrl": "https://edu.tta.or.kr/edu/educationWebView.do?category=CT00000009&key=26&prgNo=1436",
+      "officialUrl": "https://edu.tta.or.kr/edu/educationWebView.do?category=CT00000009&key=26&prgNo=1436",
+      "registrationEligibility": "Open to interested participants; capacity 400; attendance certificate for at least 80% attendance.",
+      "fee": "Free",
+      "sourceType": "confirmed · official TTA registration page",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "whyItMatters": "制造Physical AI标准、数据与安全验证有助于识别工业专网及边缘推理接口需求；未确认5G或6G专项议程。",
+      "agenda": [],
       "insights": []
     }
   ]
