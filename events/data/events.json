@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -4400,7 +4400,7 @@
       "endDate": "2026-12-08",
       "location": "FKI Tower Conference Center 2F, Yeouido, Seoul (specific hall not announced on current page)",
       "language": "Korean",
-      "status": "registration_closing",
+      "status": "upcoming",
       "registrationDeadline": "2026-12-07T23:59:00+09:00",
       "registrationUrl": "https://seminarhub.co.kr/product/item.php?it_id=1786515415",
       "officialUrl": "https://seminarhub.co.kr/product/item.php?it_id=1786515415",
@@ -5779,6 +5779,76 @@
       "priority": "A",
       "operatorRelevance": "medium",
       "whyItMatters": "制造Physical AI标准、数据与安全验证有助于识别工业专网及边缘推理接口需求；未确认5G或6G专项议程。",
+      "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "amws-2027",
+      "title": "Autonomous Manufacturing AI World Show 2027",
+      "titleKo": "2027 자율제조AI 월드쇼",
+      "titleZh": "2027自主制造AI世界展",
+      "summary": "官方公布自主制造解决方案展示、实证案例、买家咨询及六个主题的专业会议，计划20场演讲。",
+      "topics": [
+        "Physical AI",
+        "AI Factory",
+        "Robotics",
+        "Autonomous Manufacturing"
+      ],
+      "organizer": [
+        "Korea Institute for Robot Industry Advancement",
+        "Korea Autonomous Manufacturing Platform Association",
+        "Seoul Technopark",
+        "Busan Technopark",
+        "Daejeon Technopark",
+        "Gyeongnam Technopark",
+        "Jeonnam Technopark",
+        "Chungbuk Technopark",
+        "FA Journal",
+        "Industry News"
+      ],
+      "participants": [],
+      "speakers": [],
+      "startDate": "2027-04-13",
+      "endDate": "2027-04-13",
+      "location": "COEX Grand Ballroom (1F), Seoul, Korea",
+      "status": "registration_open",
+      "registrationUrl": "https://www.amws.co.kr/2027/kor/",
+      "fee": "Free advance registration; on-site KRW 30,000",
+      "officialUrl": "https://www.amws.co.kr/2027/eng/intro01.html",
+      "sourceType": "confirmed · official",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "whyItMatters": "自主制造实证可用于验证工业无线连接、边缘推理及机器人协同需求；尚未确认运营商参与。",
+      "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "smart-tech-korea-2027",
+      "title": "Smart Tech Korea 2027",
+      "titleKo": "스마트테크 코리아 2027",
+      "titleZh": "2027韩国智能科技展",
+      "summary": "官方公布机器人与Physical AI、AI Factory等专项展览，覆盖人形机器人、AMR、端侧芯片、工业数字孪生和AI基础设施。",
+      "topics": [
+        "Physical AI",
+        "Robotics",
+        "AI Factory",
+        "Edge AI",
+        "Autonomous Driving"
+      ],
+      "organizer": [
+        "Smart Tech Korea"
+      ],
+      "participants": [],
+      "speakers": [],
+      "startDate": "2027-06-02",
+      "endDate": "2027-06-04",
+      "location": "COEX Hall A, B, C & The Platz, Seoul, Korea",
+      "status": "announced",
+      "officialUrl": "https://en.smarttechkorea.com/Exhibition",
+      "sourceType": "confirmed · official",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "whyItMatters": "可比较端侧AI与边缘推理、移动机器人连接和工业AI基础设施需求；尚未确认运营商议程。",
       "agenda": [],
       "insights": []
     }
