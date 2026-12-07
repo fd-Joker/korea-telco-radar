@@ -1,118 +1,123 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "title": "Korea Telco Advanced Technology Radar",
-  "editorial_note": "周日低增量：未确认过去24小时重大新增一手技术成果。相比12月5日，更正Dell’Oro发布日期、更新LG U+赛事跟踪状态，核验下周3GPP及韩国6G展会日程。Top 5为跟踪事项，不是五项新成果。历史条目未逐条复核，16家企业及CR检索非穷尽。15日窗口11月22日至12月6日。",
+  "editorial_note": "截至12月8日早间，未确认过去24小时重大新增一手技术成果。相比12月7日，新增核验四大展区、AX专题及三星9月23日原始合同公告；Top 5为观察事项。企业检索非穷尽，历史条目未逐条复核。15日窗口11月24日至12月8日。",
   "top5": [
     {
-      "title": "LG U+全国SA及赛事切片",
-      "date": "2026-11-30",
-      "source_name": "LG U+",
-      "source_url": "https://news.lguplus.com/?p=23480",
-      "source_type": "官方新闻稿",
-      "importance": "重大更新",
-      "summary": "11月30日全国SA启动，12月5日计划赛事切片体验。",
-      "technical_significance": "不能确认赛事验证是否完成或性能增益。",
-      "impact_for_korean_telco": "跟踪直播上行保障及资源隔离。",
-      "topic": "5G SA",
-      "company_or_org": "LG U+",
-      "tracking_status": "12月5日计划日期已过；未取得结果"
+      "title": "Mobile Korea今日启动：设备商与测试仪表商专场",
+      "date": "未标注（12月8日核验）",
+      "source_name": "Mobile Korea",
+      "source_url": "https://www.mobilekorea.org/",
+      "source_type": "官方议程",
+      "importance": "值得关注",
+      "summary": "12月8日安排6G设备商及T&M厂商专题。",
+      "technical_significance": "设备商路线与测试能力可交叉验证。",
+      "impact_for_korean_telco": "重点获取频段、带宽、测试基线及产品化时间。",
+      "topic": "6G",
+      "company_or_org": "Mobile Korea",
+      "tracking_status": "本期核验，非新增技术成果"
     },
     {
-      "title": "3GPP RAN#114即将召开",
-      "date": "未标注（2026-12-06核验）",
-      "source_name": "3GPP",
-      "source_url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=1_50&q=1&releases=181&rgCrListChangePage=3033_200",
-      "source_type": "官方日程",
+      "title": "6G Vision Fest确认四大展区",
+      "date": "未标注（12月8日核验）",
+      "source_name": "6G Vision Fest",
+      "source_url": "https://www.6gvisionfest.org/press-releases/i-am-a-title-01",
+      "source_type": "官方议程",
       "importance": "值得关注",
-      "summary": "12月7—10日波士顿RAN全会，SA全会12月8—11日。",
-      "technical_significance": "会议日程不是批准CR或规范。",
-      "impact_for_korean_telco": "跟踪Rel-20 6G Radio、SBFD及Ambient IoT项目和批准记录。",
+      "summary": "展区分为6G Tech、韩国运营商与企业、全球运营商与企业、技术解决方案商；6G Tech覆盖Physical AI、AIDC及6G服务。",
+      "technical_significance": "国家研发成果与产业应用集中展示，尚非性能验证。",
+      "impact_for_korean_telco": "明日公开展览优先记录端到端样机、算力位置及联合UL/DL KPI。",
+      "topic": "6G",
+      "company_or_org": "MSIT / IITP",
+      "tracking_status": "本期核验，非新增技术成果"
+    },
+    {
+      "title": "3GPP RAN#114进行中，SA#114今日启动",
+      "date": "未标注（12月8日核验）",
+      "source_name": "3GPP",
+      "source_url": "https://portal.3gpp.org/Home/tbid/372/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=194&rgCrListChangePage=2928_200",
+      "source_type": "官方议程",
+      "importance": "值得关注",
+      "summary": "RAN全会12月7—10日，SA全会12月8—11日，波士顿。",
+      "technical_significance": "会议日程不等于批准CR；尚未核实本次批准结果。",
+      "impact_for_korean_telco": "跟踪6G Radio SI、SBFD WI、Ambient IoT及批准CR。",
       "topic": "6G",
       "company_or_org": "3GPP",
-      "tracking_status": "日程核验，非新增技术成果"
+      "tracking_status": "本期核验，非新增技术成果"
     },
     {
-      "title": "Dell’Oro发布5G-A标准贡献分析",
-      "date": "2026-12-02",
-      "source_name": "Dell’Oro",
-      "source_url": "https://www.delloro.com/white-paper/3gpp-5g-advanced-contributions/",
-      "source_type": "研究机构原始报告入口",
+      "title": "AX Network Summit明确AI-RAN与Agentic AI专场",
+      "date": "未标注（12月8日核验）",
+      "source_name": "Mobile Korea",
+      "source_url": "https://www.mobilekorea.org/",
+      "source_type": "官方议程",
       "importance": "值得关注",
-      "summary": "官方报告页确认12月2日发布；此前Ambient IoT排名为华为、爱立信、中兴，本文未复核PDF。",
-      "technical_significance": "贡献数量不等于批准CR、标准必要专利或商用成熟度。",
-      "impact_for_korean_telco": "按Reader架构、覆盖、能量预算追溯原始TDoc及批准CR。",
-      "topic": "Ambient IoT",
-      "company_or_org": "Dell’Oro / Huawei / Ericsson / ZTE",
-      "tracking_status": "本期更正发布日期；排名沿用上一期，未重新核验PDF"
+      "summary": "12月11日议程包括AI-RAN与Agentic AI Network、Network AX PoC及Vertical。",
+      "technical_significance": "可对比网络自治、验证与行业业务三个层次。",
+      "impact_for_korean_telco": "要求PoC披露实时性、资源隔离及成本，而非仅展示功能。",
+      "topic": "AI-RAN",
+      "company_or_org": "Mobile Korea",
+      "tracking_status": "本期核验，非新增技术成果"
     },
     {
-      "title": "韩国6G Vision Fest展前核验",
-      "date": "未标注（2026-12-06核验）",
-      "source_name": "MSIT / 6G Vision Fest",
-      "source_url": "https://www.6gvisionfest.org/en/overview",
-      "source_type": "官方日程",
-      "importance": "值得关注",
-      "summary": "12月8—11日活动，9—11日公开展览。",
-      "technical_significance": "展会计划不等于已完成样机验证。",
-      "impact_for_korean_telco": "现场记录频段、带宽、终端形态、UL/DL KPI及商用GAP。",
-      "topic": "6G",
-      "company_or_org": "MSIT / 6G Vision Fest",
-      "tracking_status": "日程核验，非新增技术成果"
-    },
-    {
-      "title": "Nokia/NVIDIA在T-Mobile体育场验证Physical AI",
-      "date": "2026-12-01",
-      "source_name": "Nokia",
-      "source_url": "https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/",
+      "title": "三星Hyper-AI合同原始发布日期复核",
+      "date": "2026-09-23",
+      "source_name": "Samsung",
+      "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/0923-samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom/",
       "source_type": "官方新闻稿",
-      "importance": "重大更新",
-      "summary": "Vaidio视频分析与Serve机器人在共享AI-RAN平台运行；机器人响应较云端快约两倍。",
-      "technical_significance": "真实场景验证，未披露共享GPU利用率、RAN性能损失或商业ROI。",
-      "impact_for_korean_telco": "对标Hyper-AI：测量P99时延、RAN实时性、GPU争抢和单位推理成本。",
-      "topic": "AI-RAN / Physical AI",
-      "company_or_org": "Nokia / NVIDIA / T-Mobile",
-      "tracking_status": "历史重点，未重新核验"
+      "importance": "值得关注",
+      "summary": "9月23日公告确认三星为KT唯一全球设备商、SKT主要设备商；项目计划10月开始。",
+      "technical_significance": "工业5G SA专网验证不等于共享GPU商业成功。",
+      "impact_for_korean_telco": "现场核实造船、石化项目验收及CPU/GPU分工。",
+      "topic": "AI-RAN",
+      "company_or_org": "Samsung / KT / SKT",
+      "tracking_status": "本期核验，非新增技术成果"
     }
   ],
   "trends": {
     "AI-RAN": {
-      "direction": "持续验证",
-      "summary": "共享算力与差异化连接仍需联合KPI和成本证据。",
-      "key_change": "LG U+赛事计划日期已过，未确认结果。",
+      "direction": "场景验证与自治",
+      "summary": "关注工业专网、共享算力及Agent闭环；尚无新增量化成果。",
+      "key_change": "核验AX专题及三星合同原始公告。",
       "sources": [
         {
-          "name": "LG U+",
-          "url": "https://news.lguplus.com/?p=23480",
-          "date": "2026-11-30"
+          "name": "Mobile Korea",
+          "url": "https://www.mobilekorea.org/",
+          "date": "未标注（12月8日核验）"
         },
         {
-          "name": "Nokia",
-          "url": "https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/",
-          "date": "2026-12-01"
+          "name": "Samsung",
+          "url": "https://www.samsung.com/global/business/networks/insights/press-release/0923-samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom/",
+          "date": "2026-09-23"
         }
       ]
     },
     "6G": {
-      "direction": "展前及标准会议跟踪",
-      "summary": "Rel-19 SBFD已有规范基础；Rel-20 6G Radio属于研究，SSFD不能视为已标准化。",
-      "key_change": "核验RAN#114及6G Vision Fest日程；WI、TDoc、批准CR及最新TS版本未逐项核验。",
+      "direction": "会议与展览",
+      "summary": "Rel-20 6G Radio为研究；Rel-19 SBFD已有规范基础，SSFD不能视为已标准化。",
+      "key_change": "核验四大展区及RAN/SA会议日期；WI、单份TDoc、批准CR和最新TS未逐项核验。",
       "sources": [
         {
-          "name": "3GPP",
-          "url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=1_50&q=1&releases=181&rgCrListChangePage=3033_200",
-          "date": "未标注（2026-12-06核验）"
+          "name": "Mobile Korea",
+          "url": "https://www.mobilekorea.org/",
+          "date": "未标注（12月8日核验）"
         },
         {
-          "name": "MSIT / 6G Vision Fest",
-          "url": "https://www.6gvisionfest.org/en/overview",
-          "date": "未标注（2026-12-06核验）"
+          "name": "6G Vision Fest",
+          "url": "https://www.6gvisionfest.org/press-releases/i-am-a-title-01",
+          "date": "未标注（12月8日核验）"
+        },
+        {
+          "name": "3GPP",
+          "url": "https://portal.3gpp.org/Home/tbid/372/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=194&rgCrListChangePage=2928_200",
+          "date": "未标注（12月8日核验）"
         }
       ]
     },
     "Ambient IoT": {
       "direction": "标准贡献研究",
       "summary": "贡献数量不等于批准CR、SEP或产品成熟度。",
-      "key_change": "Dell’Oro官方报告发布日期更正为12月2日，排名未重新核验。",
+      "key_change": "未确认新增SI、WI或批准CR；历史报告未复核。",
       "sources": [
         {
           "name": "Dell’Oro",
@@ -136,7 +141,7 @@
         "impact_for_korean_telco": "按Reader架构、覆盖、能量预算追溯原始TDoc及批准CR。",
         "topic": "Ambient IoT",
         "company_or_org": "Dell’Oro / Huawei / Ericsson / ZTE",
-        "tracking_status": "本期更正发布日期；排名沿用上一期，未重新核验PDF"
+        "tracking_status": "历史沿用，未重新核验"
       }
     ],
     "ZTE": [
@@ -152,7 +157,7 @@
         "impact_for_korean_telco": "按Reader架构、覆盖、能量预算追溯原始TDoc及批准CR。",
         "topic": "Ambient IoT",
         "company_or_org": "Dell’Oro / Huawei / Ericsson / ZTE",
-        "tracking_status": "本期更正发布日期；排名沿用上一期，未重新核验PDF"
+        "tracking_status": "历史沿用，未重新核验"
       }
     ],
     "Ericsson": [
@@ -182,7 +187,7 @@
         "impact_for_korean_telco": "按Reader架构、覆盖、能量预算追溯原始TDoc及批准CR。",
         "topic": "Ambient IoT",
         "company_or_org": "Dell’Oro / Huawei / Ericsson / ZTE",
-        "tracking_status": "本期更正发布日期；排名沿用上一期，未重新核验PDF"
+        "tracking_status": "历史沿用，未重新核验"
       }
     ],
     "Nokia": [
@@ -217,6 +222,20 @@
     ],
     "Samsung": [
       {
+        "title": "三星Hyper-AI合同原始发布日期复核",
+        "date": "2026-09-23",
+        "source_name": "Samsung",
+        "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/0923-samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom/",
+        "source_type": "官方新闻稿",
+        "importance": "值得关注",
+        "summary": "9月23日公告确认三星为KT唯一全球设备商、SKT主要设备商；项目计划10月开始。",
+        "technical_significance": "工业5G SA专网验证不等于共享GPU商业成功。",
+        "impact_for_korean_telco": "现场核实造船、石化项目验收及CPU/GPU分工。",
+        "topic": "AI-RAN",
+        "company_or_org": "Samsung / KT / SKT",
+        "tracking_status": "本期核验，非新增技术成果"
+      },
+      {
         "title": "SoftBank与Samsung跨厂商Agent协同",
         "date": "2026-12-02",
         "source_name": "SoftBank",
@@ -247,7 +266,7 @@
         "impact_for_korean_telco": "跟踪直播上行保障及资源隔离。",
         "topic": "5G SA",
         "company_or_org": "LG U+",
-        "tracking_status": "12月5日计划日期已过；未取得结果"
+        "tracking_status": "历史沿用，未重新核验"
       },
       {
         "title": "LG U+与Ericsson验证分组前传及DU倒换",
@@ -266,6 +285,20 @@
     ],
     "SKT": [
       {
+        "title": "三星Hyper-AI合同原始发布日期复核",
+        "date": "2026-09-23",
+        "source_name": "Samsung",
+        "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/0923-samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom/",
+        "source_type": "官方新闻稿",
+        "importance": "值得关注",
+        "summary": "9月23日公告确认三星为KT唯一全球设备商、SKT主要设备商；项目计划10月开始。",
+        "technical_significance": "工业5G SA专网验证不等于共享GPU商业成功。",
+        "impact_for_korean_telco": "现场核实造船、石化项目验收及CPU/GPU分工。",
+        "topic": "AI-RAN",
+        "company_or_org": "Samsung / KT / SKT",
+        "tracking_status": "本期核验，非新增技术成果"
+      },
+      {
         "title": "SKT消费者切片试验",
         "date": "2026-11-30",
         "source_name": "SKT",
@@ -281,6 +314,20 @@
       }
     ],
     "KT": [
+      {
+        "title": "三星Hyper-AI合同原始发布日期复核",
+        "date": "2026-09-23",
+        "source_name": "Samsung",
+        "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/0923-samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom/",
+        "source_type": "官方新闻稿",
+        "importance": "值得关注",
+        "summary": "9月23日公告确认三星为KT唯一全球设备商、SKT主要设备商；项目计划10月开始。",
+        "technical_significance": "工业5G SA专网验证不等于共享GPU商业成功。",
+        "impact_for_korean_telco": "现场核实造船、石化项目验收及CPU/GPU分工。",
+        "topic": "AI-RAN",
+        "company_or_org": "Samsung / KT / SKT",
+        "tracking_status": "本期核验，非新增技术成果"
+      },
       {
         "title": "KT/LGE验证SBFD与SSFD",
         "date": "2026-11-25",
@@ -478,7 +525,7 @@
       "impact_for_korean_telco": "跟踪直播上行保障及资源隔离。",
       "topic": "5G SA",
       "company_or_org": "LG U+",
-      "tracking_status": "12月5日计划日期已过；未取得结果"
+      "tracking_status": "历史沿用，未重新核验"
     },
     {
       "title": "KT/LGE验证SBFD与SSFD",
@@ -604,7 +651,7 @@
       "impact_for_korean_telco": "按Reader架构、覆盖、能量预算追溯原始TDoc及批准CR。",
       "topic": "Ambient IoT",
       "company_or_org": "Dell’Oro / Huawei / Ericsson / ZTE",
-      "tracking_status": "本期更正发布日期；排名沿用上一期，未重新核验PDF"
+      "tracking_status": "历史沿用，未重新核验"
     },
     {
       "title": "Gemini 4 Live实时多模态交互",
@@ -636,6 +683,26 @@
     }
   ],
   "sources": [
+    {
+      "name": "Mobile Korea",
+      "url": "https://www.mobilekorea.org/",
+      "date": "未标注（12月8日核验）"
+    },
+    {
+      "name": "6G Vision Fest",
+      "url": "https://www.6gvisionfest.org/press-releases/i-am-a-title-01",
+      "date": "未标注（12月8日核验）"
+    },
+    {
+      "name": "3GPP",
+      "url": "https://portal.3gpp.org/Home/tbid/372/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=194&rgCrListChangePage=2928_200",
+      "date": "未标注（12月8日核验）"
+    },
+    {
+      "name": "Samsung",
+      "url": "https://www.samsung.com/global/business/networks/insights/press-release/0923-samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom/",
+      "date": "2026-09-23"
+    },
     {
       "name": "SKT",
       "url": "https://news.sktelecom.com/233390",
@@ -700,16 +767,6 @@
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "date": "2026-12-02"
-    },
-    {
-      "name": "3GPP",
-      "url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=1_50&q=1&releases=181&rgCrListChangePage=3033_200",
-      "date": "未标注（2026-12-06核验）"
-    },
-    {
-      "name": "MSIT / 6G Vision Fest",
-      "url": "https://www.6gvisionfest.org/en/overview",
-      "date": "未标注（2026-12-06核验）"
     }
   ]
 }
