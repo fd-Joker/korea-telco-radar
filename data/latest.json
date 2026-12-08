@@ -1,116 +1,116 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "title": "Korea Telco Advanced Technology Radar",
-  "editorial_note": "截至12月8日早间，未确认过去24小时重大新增一手技术成果。相比12月7日，新增核验四大展区、AX专题及三星9月23日原始合同公告；Top 5为观察事项。企业检索非穷尽，历史条目未逐条复核。15日窗口11月24日至12月8日。",
+  "editorial_note": "相比12月8日，新增MSIT/NVIDIA合作MOU、KT/NVIDIA三方向合作、政府展会公告及NVIDIA现场采访。KT原稿待核验；企业检索非穷尽，历史条目未逐条复核。15日窗口11月25日至12月9日。",
   "top5": [
     {
-      "title": "Mobile Korea今日启动：设备商与测试仪表商专场",
-      "date": "未标注（12月8日核验）",
-      "source_name": "Mobile Korea",
-      "source_url": "https://www.mobilekorea.org/",
-      "source_type": "官方议程",
-      "importance": "值得关注",
-      "summary": "12月8日安排6G设备商及T&M厂商专题。",
-      "technical_significance": "设备商路线与测试能力可交叉验证。",
-      "impact_for_korean_telco": "重点获取频段、带宽、测试基线及产品化时间。",
-      "topic": "6G",
-      "company_or_org": "Mobile Korea",
-      "tracking_status": "本期核验，非新增技术成果"
+      "title": "MSIT与NVIDIA签署AI-RAN生态合作MOU",
+      "date": "2026-12-08",
+      "source_name": "MSIT",
+      "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792777",
+      "source_type": "政府原始新闻稿",
+      "importance": "重大更新",
+      "summary": "12月8日签署MOU，NVIDIA提供设备，韩国建设产学研共享研究与验证基地，政府衔接研发和实证项目。",
+      "technical_significance": "由单企业验证向开放测试基础设施演进；MOU不是建成或商用。",
+      "impact_for_korean_telco": "关注延世大学基地开放机制、设备清单、跨厂商测试及验收。",
+      "topic": "AI-RAN",
+      "company_or_org": "MSIT / NVIDIA",
+      "tracking_status": "本期新增核验"
     },
     {
-      "title": "6G Vision Fest确认四大展区",
-      "date": "未标注（12月8日核验）",
-      "source_name": "6G Vision Fest",
-      "source_url": "https://www.6gvisionfest.org/press-releases/i-am-a-title-01",
-      "source_type": "官方议程",
+      "title": "KT与NVIDIA合作：Micro AI Edge、语义通信、AI-RAN",
+      "date": "2026-12-08",
+      "source_name": "韩联社",
+      "source_url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
+      "source_type": "媒体转述KT公告，原稿待核验",
+      "importance": "重大更新",
+      "summary": "计划2027年起在部分通信局所引入GPU验证，合作覆盖三大技术方向。",
+      "technical_significance": "局所边缘推理不等于同一GPU共享RAN L1；语义通信尚非标准化成果。",
+      "impact_for_korean_telco": "比较独立Edge与共享GPU的时延、成本、数据压缩和RAN实时性。",
+      "topic": "AI-RAN / 6G",
+      "company_or_org": "KT / NVIDIA",
+      "tracking_status": "本期新增核验"
+    },
+    {
+      "title": "韩国6G Vision Fest开幕，公开展览今日开始",
+      "date": "2026-12-08",
+      "source_name": "MSIT",
+      "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792686",
+      "source_type": "政府原始新闻稿",
       "importance": "值得关注",
-      "summary": "展区分为6G Tech、韩国运营商与企业、全球运营商与企业、技术解决方案商；6G Tech覆盖Physical AI、AIDC及6G服务。",
-      "technical_significance": "国家研发成果与产业应用集中展示，尚非性能验证。",
-      "impact_for_korean_telco": "明日公开展览优先记录端到端样机、算力位置及联合UL/DL KPI。",
+      "summary": "12月8—11日举办，9日起公开展示国家6G研发中期成果及AI、低轨卫星等技术。",
+      "technical_significance": "系统展示是研发阶段证据，不等于商用性能。",
+      "impact_for_korean_telco": "现场记录端到端样机、频段、带宽、终端和测试基线。",
       "topic": "6G",
       "company_or_org": "MSIT / IITP",
-      "tracking_status": "本期核验，非新增技术成果"
+      "tracking_status": "本期新增核验"
     },
     {
-      "title": "3GPP RAN#114进行中，SA#114今日启动",
-      "date": "未标注（12月8日核验）",
-      "source_name": "3GPP",
-      "source_url": "https://portal.3gpp.org/Home/tbid/372/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=194&rgCrListChangePage=2928_200",
-      "source_type": "官方议程",
+      "title": "NVIDIA提出软件定义5G向6G演进观点",
+      "date": "2026-12-08",
+      "source_name": "韩联社",
+      "source_url": "https://www.yna.co.kr/view/AKR20261208150500017?section=industry%2Ftechnology-science",
+      "source_type": "现场一手采访",
       "importance": "值得关注",
-      "summary": "RAN全会12月7—10日，SA全会12月8—11日，波士顿。",
-      "technical_significance": "会议日程不等于批准CR；尚未核实本次批准结果。",
-      "impact_for_korean_telco": "跟踪6G Radio SI、SBFD WI、Ambient IoT及批准CR。",
+      "summary": "NVIDIA通信高级副总裁在12月8日媒体圆桌提出利用现有基础设施软件升级向6G演进。",
+      "technical_significance": "属于厂商路线主张，不保证现有AAU、射频或终端无需修改。",
+      "impact_for_korean_telco": "逐项核实频段、带宽、RF、基带算力及终端兼容性。",
       "topic": "6G",
+      "company_or_org": "NVIDIA",
+      "tracking_status": "本期新增核验"
+    },
+    {
+      "title": "3GPP RAN#114及SA#114持续跟踪",
+      "date": "未标注（历史日程）",
+      "source_name": "3GPP",
+      "source_url": "https://portal.3gpp.org/",
+      "source_type": "官方门户（历史日程沿用）",
+      "importance": "常规动态",
+      "summary": "会议周期内尚未核验批准结果。",
+      "technical_significance": "SI、WI、单份TDoc、批准CR及TS正文须分别确认。",
+      "impact_for_korean_telco": "追踪6G Radio、SBFD和Ambient IoT；不将提案当规范。",
+      "topic": "6G / Ambient IoT",
       "company_or_org": "3GPP",
-      "tracking_status": "本期核验，非新增技术成果"
-    },
-    {
-      "title": "AX Network Summit明确AI-RAN与Agentic AI专场",
-      "date": "未标注（12月8日核验）",
-      "source_name": "Mobile Korea",
-      "source_url": "https://www.mobilekorea.org/",
-      "source_type": "官方议程",
-      "importance": "值得关注",
-      "summary": "12月11日议程包括AI-RAN与Agentic AI Network、Network AX PoC及Vertical。",
-      "technical_significance": "可对比网络自治、验证与行业业务三个层次。",
-      "impact_for_korean_telco": "要求PoC披露实时性、资源隔离及成本，而非仅展示功能。",
-      "topic": "AI-RAN",
-      "company_or_org": "Mobile Korea",
-      "tracking_status": "本期核验，非新增技术成果"
-    },
-    {
-      "title": "三星Hyper-AI合同原始发布日期复核",
-      "date": "2026-09-23",
-      "source_name": "Samsung",
-      "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/0923-samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom/",
-      "source_type": "官方新闻稿",
-      "importance": "值得关注",
-      "summary": "9月23日公告确认三星为KT唯一全球设备商、SKT主要设备商；项目计划10月开始。",
-      "technical_significance": "工业5G SA专网验证不等于共享GPU商业成功。",
-      "impact_for_korean_telco": "现场核实造船、石化项目验收及CPU/GPU分工。",
-      "topic": "AI-RAN",
-      "company_or_org": "Samsung / KT / SKT",
-      "tracking_status": "本期核验，非新增技术成果"
+      "tracking_status": "历史跟踪，未重新核验"
     }
   ],
   "trends": {
     "AI-RAN": {
-      "direction": "场景验证与自治",
-      "summary": "关注工业专网、共享算力及Agent闭环；尚无新增量化成果。",
-      "key_change": "核验AX专题及三星合同原始公告。",
+      "direction": "开放验证基地与局所边缘算力",
+      "summary": "政府支持共享验证，KT计划局所GPU验证；尚非共享GPU商业成功。",
+      "key_change": "新增MOU与三方向合作。",
       "sources": [
         {
-          "name": "Mobile Korea",
-          "url": "https://www.mobilekorea.org/",
-          "date": "未标注（12月8日核验）"
+          "name": "MSIT",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792777",
+          "date": "2026-12-08"
         },
         {
-          "name": "Samsung",
-          "url": "https://www.samsung.com/global/business/networks/insights/press-release/0923-samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom/",
-          "date": "2026-09-23"
+          "name": "韩联社",
+          "url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
+          "date": "2026-12-08"
         }
       ]
     },
     "6G": {
-      "direction": "会议与展览",
+      "direction": "系统样机与软件定义演进",
       "summary": "Rel-20 6G Radio为研究；Rel-19 SBFD已有规范基础，SSFD不能视为已标准化。",
-      "key_change": "核验四大展区及RAN/SA会议日期；WI、单份TDoc、批准CR和最新TS未逐项核验。",
+      "key_change": "新增政府展会公告及NVIDIA采访；WI、TDoc、批准CR、最新TS未逐项核验。",
       "sources": [
         {
-          "name": "Mobile Korea",
-          "url": "https://www.mobilekorea.org/",
-          "date": "未标注（12月8日核验）"
+          "name": "MSIT",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792686",
+          "date": "2026-12-08"
         },
         {
-          "name": "6G Vision Fest",
-          "url": "https://www.6gvisionfest.org/press-releases/i-am-a-title-01",
-          "date": "未标注（12月8日核验）"
+          "name": "韩联社",
+          "url": "https://www.yna.co.kr/view/AKR20261208150500017?section=industry%2Ftechnology-science",
+          "date": "2026-12-08"
         },
         {
           "name": "3GPP",
-          "url": "https://portal.3gpp.org/Home/tbid/372/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=194&rgCrListChangePage=2928_200",
-          "date": "未标注（12月8日核验）"
+          "url": "https://portal.3gpp.org/",
+          "date": "未标注（历史日程）"
         }
       ]
     },
@@ -233,7 +233,7 @@
         "impact_for_korean_telco": "现场核实造船、石化项目验收及CPU/GPU分工。",
         "topic": "AI-RAN",
         "company_or_org": "Samsung / KT / SKT",
-        "tracking_status": "本期核验，非新增技术成果"
+        "tracking_status": "历史沿用，未重新核验"
       },
       {
         "title": "SoftBank与Samsung跨厂商Agent协同",
@@ -296,7 +296,7 @@
         "impact_for_korean_telco": "现场核实造船、石化项目验收及CPU/GPU分工。",
         "topic": "AI-RAN",
         "company_or_org": "Samsung / KT / SKT",
-        "tracking_status": "本期核验，非新增技术成果"
+        "tracking_status": "历史沿用，未重新核验"
       },
       {
         "title": "SKT消费者切片试验",
@@ -315,6 +315,20 @@
     ],
     "KT": [
       {
+        "title": "KT与NVIDIA合作：Micro AI Edge、语义通信、AI-RAN",
+        "date": "2026-12-08",
+        "source_name": "韩联社",
+        "source_url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
+        "source_type": "媒体转述KT公告，原稿待核验",
+        "importance": "重大更新",
+        "summary": "计划2027年起在部分通信局所引入GPU验证，合作覆盖三大技术方向。",
+        "technical_significance": "局所边缘推理不等于同一GPU共享RAN L1；语义通信尚非标准化成果。",
+        "impact_for_korean_telco": "比较独立Edge与共享GPU的时延、成本、数据压缩和RAN实时性。",
+        "topic": "AI-RAN / 6G",
+        "company_or_org": "KT / NVIDIA",
+        "tracking_status": "本期新增核验"
+      },
+      {
         "title": "三星Hyper-AI合同原始发布日期复核",
         "date": "2026-09-23",
         "source_name": "Samsung",
@@ -326,7 +340,7 @@
         "impact_for_korean_telco": "现场核实造船、石化项目验收及CPU/GPU分工。",
         "topic": "AI-RAN",
         "company_or_org": "Samsung / KT / SKT",
-        "tracking_status": "本期核验，非新增技术成果"
+        "tracking_status": "历史沿用，未重新核验"
       },
       {
         "title": "KT/LGE验证SBFD与SSFD",
@@ -469,6 +483,48 @@
     ],
     "NVIDIA": [
       {
+        "title": "MSIT与NVIDIA签署AI-RAN生态合作MOU",
+        "date": "2026-12-08",
+        "source_name": "MSIT",
+        "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792777",
+        "source_type": "政府原始新闻稿",
+        "importance": "重大更新",
+        "summary": "12月8日签署MOU，NVIDIA提供设备，韩国建设产学研共享研究与验证基地，政府衔接研发和实证项目。",
+        "technical_significance": "由单企业验证向开放测试基础设施演进；MOU不是建成或商用。",
+        "impact_for_korean_telco": "关注延世大学基地开放机制、设备清单、跨厂商测试及验收。",
+        "topic": "AI-RAN",
+        "company_or_org": "MSIT / NVIDIA",
+        "tracking_status": "本期新增核验"
+      },
+      {
+        "title": "KT与NVIDIA合作：Micro AI Edge、语义通信、AI-RAN",
+        "date": "2026-12-08",
+        "source_name": "韩联社",
+        "source_url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
+        "source_type": "媒体转述KT公告，原稿待核验",
+        "importance": "重大更新",
+        "summary": "计划2027年起在部分通信局所引入GPU验证，合作覆盖三大技术方向。",
+        "technical_significance": "局所边缘推理不等于同一GPU共享RAN L1；语义通信尚非标准化成果。",
+        "impact_for_korean_telco": "比较独立Edge与共享GPU的时延、成本、数据压缩和RAN实时性。",
+        "topic": "AI-RAN / 6G",
+        "company_or_org": "KT / NVIDIA",
+        "tracking_status": "本期新增核验"
+      },
+      {
+        "title": "NVIDIA提出软件定义5G向6G演进观点",
+        "date": "2026-12-08",
+        "source_name": "韩联社",
+        "source_url": "https://www.yna.co.kr/view/AKR20261208150500017?section=industry%2Ftechnology-science",
+        "source_type": "现场一手采访",
+        "importance": "值得关注",
+        "summary": "NVIDIA通信高级副总裁在12月8日媒体圆桌提出利用现有基础设施软件升级向6G演进。",
+        "technical_significance": "属于厂商路线主张，不保证现有AAU、射频或终端无需修改。",
+        "impact_for_korean_telco": "逐项核实频段、带宽、RF、基带算力及终端兼容性。",
+        "topic": "6G",
+        "company_or_org": "NVIDIA",
+        "tracking_status": "本期新增核验"
+      },
+      {
         "title": "Nokia/NVIDIA在T-Mobile体育场验证Physical AI",
         "date": "2026-12-01",
         "source_name": "Nokia",
@@ -499,6 +555,34 @@
     ]
   },
   "timeline15d": [
+    {
+      "title": "MSIT与NVIDIA签署AI-RAN生态合作MOU",
+      "date": "2026-12-08",
+      "source_name": "MSIT",
+      "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792777",
+      "source_type": "政府原始新闻稿",
+      "importance": "重大更新",
+      "summary": "12月8日签署MOU，NVIDIA提供设备，韩国建设产学研共享研究与验证基地，政府衔接研发和实证项目。",
+      "technical_significance": "由单企业验证向开放测试基础设施演进；MOU不是建成或商用。",
+      "impact_for_korean_telco": "关注延世大学基地开放机制、设备清单、跨厂商测试及验收。",
+      "topic": "AI-RAN",
+      "company_or_org": "MSIT / NVIDIA",
+      "tracking_status": "本期新增核验"
+    },
+    {
+      "title": "KT与NVIDIA合作：Micro AI Edge、语义通信、AI-RAN",
+      "date": "2026-12-08",
+      "source_name": "韩联社",
+      "source_url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
+      "source_type": "媒体转述KT公告，原稿待核验",
+      "importance": "重大更新",
+      "summary": "计划2027年起在部分通信局所引入GPU验证，合作覆盖三大技术方向。",
+      "technical_significance": "局所边缘推理不等于同一GPU共享RAN L1；语义通信尚非标准化成果。",
+      "impact_for_korean_telco": "比较独立Edge与共享GPU的时延、成本、数据压缩和RAN实时性。",
+      "topic": "AI-RAN / 6G",
+      "company_or_org": "KT / NVIDIA",
+      "tracking_status": "本期新增核验"
+    },
     {
       "title": "SKT消费者切片试验",
       "date": "2026-11-30",
@@ -582,6 +666,34 @@
       "topic": "AI-RAN / Physical AI",
       "company_or_org": "Nokia / NVIDIA / T-Mobile",
       "tracking_status": "历史沿用，未重新核验"
+    },
+    {
+      "title": "韩国6G Vision Fest开幕，公开展览今日开始",
+      "date": "2026-12-08",
+      "source_name": "MSIT",
+      "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792686",
+      "source_type": "政府原始新闻稿",
+      "importance": "值得关注",
+      "summary": "12月8—11日举办，9日起公开展示国家6G研发中期成果及AI、低轨卫星等技术。",
+      "technical_significance": "系统展示是研发阶段证据，不等于商用性能。",
+      "impact_for_korean_telco": "现场记录端到端样机、频段、带宽、终端和测试基线。",
+      "topic": "6G",
+      "company_or_org": "MSIT / IITP",
+      "tracking_status": "本期新增核验"
+    },
+    {
+      "title": "NVIDIA提出软件定义5G向6G演进观点",
+      "date": "2026-12-08",
+      "source_name": "韩联社",
+      "source_url": "https://www.yna.co.kr/view/AKR20261208150500017?section=industry%2Ftechnology-science",
+      "source_type": "现场一手采访",
+      "importance": "值得关注",
+      "summary": "NVIDIA通信高级副总裁在12月8日媒体圆桌提出利用现有基础设施软件升级向6G演进。",
+      "technical_significance": "属于厂商路线主张，不保证现有AAU、射频或终端无需修改。",
+      "impact_for_korean_telco": "逐项核实频段、带宽、RF、基带算力及终端兼容性。",
+      "topic": "6G",
+      "company_or_org": "NVIDIA",
+      "tracking_status": "本期新增核验"
     },
     {
       "title": "Gemini API支持会话中途更新指令",
@@ -684,24 +796,29 @@
   ],
   "sources": [
     {
-      "name": "Mobile Korea",
-      "url": "https://www.mobilekorea.org/",
-      "date": "未标注（12月8日核验）"
+      "name": "MSIT",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792777",
+      "date": "2026-12-08"
     },
     {
-      "name": "6G Vision Fest",
-      "url": "https://www.6gvisionfest.org/press-releases/i-am-a-title-01",
-      "date": "未标注（12月8日核验）"
+      "name": "韩联社",
+      "url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "MSIT",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792686",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "韩联社",
+      "url": "https://www.yna.co.kr/view/AKR20261208150500017?section=industry%2Ftechnology-science",
+      "date": "2026-12-08"
     },
     {
       "name": "3GPP",
-      "url": "https://portal.3gpp.org/Home/tbid/372/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=194&rgCrListChangePage=2928_200",
-      "date": "未标注（12月8日核验）"
-    },
-    {
-      "name": "Samsung",
-      "url": "https://www.samsung.com/global/business/networks/insights/press-release/0923-samsung-at-the-forefront-of-koreas-ai-ran-projects-with-kt-and-sk-telecom/",
-      "date": "2026-09-23"
+      "url": "https://portal.3gpp.org/",
+      "date": "未标注（历史日程）"
     },
     {
       "name": "SKT",
