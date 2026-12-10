@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-11",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -1631,7 +1631,7 @@
       "endDate": "2026-12-11",
       "location": "Songdo Convensia, Exhibition Halls 1 & 2 / Premier Ballroom, Incheon, Korea",
       "language": "Korean / English",
-      "status": "registration_open",
+      "status": "ongoing",
       "registrationUrl": "https://www.6gvisionfest.org/en/event-details/6g-vision-fest-2026-sajeon-deunglog-pre-registration",
       "registrationEligibility": "Public exhibition Dec 9–11: advance registration open, free one-day tickets by date; on-site admission also free per organizer FAQ. Entry with registration QR code. VIP/global conference admission separate; Mobile Korea conference paid.",
       "fee": "General public exhibition Dec 9–11: free for preregistered and on-site visitors; VIP/global conference fee not confirmed.",
@@ -1683,7 +1683,7 @@
       "endDate": "2026-12-10",
       "location": "Songdo Convensia, Incheon, Korea",
       "language": "Korean / English",
-      "status": "registration_open",
+      "status": "completed",
       "registrationUrl": "https://satcomforum.org/event3",
       "registrationEligibility": "Registration link available on official event page.",
       "fee": "暂未公布",
@@ -2799,7 +2799,7 @@
       "endDate": "2026-12-11",
       "location": "COEX Hall B, Seoul",
       "language": "Korean",
-      "status": "announced",
+      "status": "ongoing",
       "priority": "A",
       "operatorRelevance": "high",
       "registrationEligibility": "Public exhibition; visitor preregistration method and deadline 暂未公布.",
@@ -4400,7 +4400,7 @@
       "endDate": "2026-12-08",
       "location": "FKI Tower Conference Center 2F, Yeouido, Seoul (specific hall not announced on current page)",
       "language": "Korean",
-      "status": "upcoming",
+      "status": "completed",
       "registrationDeadline": "2026-12-07T23:59:00+09:00",
       "registrationUrl": "https://seminarhub.co.kr/product/item.php?it_id=1786515415",
       "officialUrl": "https://seminarhub.co.kr/product/item.php?it_id=1786515415",
@@ -5768,7 +5768,7 @@
       "startDate": "2026-12-10",
       "endDate": "2026-12-10",
       "location": "Online (Zoom), Korea",
-      "status": "registration_closing",
+      "status": "completed",
       "registrationOpen": "2026-11-24",
       "registrationDeadline": "2026-12-09",
       "registrationUrl": "https://edu.tta.or.kr/edu/educationWebView.do?category=CT00000009&key=26&prgNo=1436",
@@ -5850,6 +5850,73 @@
       "operatorRelevance": "medium",
       "whyItMatters": "可比较端侧AI与边缘推理、移动机器人连接和工业AI基础设施需求；尚未确认运营商议程。",
       "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "kecft-physical-ai-models-2027-jan27",
+      "title": "2027 Physical AI Model Development Technology Seminar",
+      "titleKo": "2027 피지컬 AI를 위한 최신 AI 모델 개발 기술 세미나",
+      "titleZh": "2027 Physical AI最新模型开发技术研讨会",
+      "topics": [
+        "Physical AI",
+        "VLA",
+        "WAM",
+        "RFM",
+        "Robotics",
+        "Agentic AI"
+      ],
+      "organizer": [
+        "한국미래기술교육연구원"
+      ],
+      "startDate": "2027-01-27",
+      "endDate": "2027-01-27",
+      "location": "FKI Conference Center 2F Sapphire Hall, Yeouido, Seoul / online",
+      "status": "registration_open",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "registrationOpen": "2026-12-09",
+      "registrationDeadline": "2027-01-27T10:00:00+09:00",
+      "registrationUrl": "https://www.onoffmix.com/event/354892",
+      "officialUrl": "https://www.all-con.co.kr/view/contest/546046",
+      "fee": "KRW 418000; Early Bird KRW 385000 through 2026-12-31 (organizer-supplied listing)",
+      "sourceType": "organizer-supplied listing · external registration; direct organizer page not verified",
+      "speakers": [
+        "고국원 (K&J Robotics)",
+        "최종현 (SNU)",
+        "남창주 (Sogang University)",
+        "박수한 (Kwangwoon University)",
+        "백승혁 (KIMM)",
+        "도학기 (KIMM)",
+        "신동인 (KETI)"
+      ],
+      "summary": "10:00–17:00；WAM、VLA、机器人基础模型、数据采集与工业应用。",
+      "whyItMatters": "评估机器人端边协同、训练数据上行与推理部署需求；未确认蜂窝网络专题。",
+      "insights": []
+    },
+    {
+      "id": "kspai-winter-joint-conference-2027",
+      "title": "KSPAI–KLife Winter Joint Conference 2027",
+      "titleKo": "2027년 동계 공동학술대회",
+      "titleZh": "韩国Physical AI学会冬季联合学术大会",
+      "topics": [
+        "Physical AI",
+        "Academic Conference"
+      ],
+      "organizer": [
+        "KSPAI",
+        "KLife",
+        "Jeonju National University of Education"
+      ],
+      "startDate": "2027-01-28",
+      "endDate": "2027-01-29",
+      "location": "Teacher Education Center, Jeonju National University of Education / online",
+      "status": "announced",
+      "priority": "B",
+      "operatorRelevance": "low",
+      "officialUrl": "https://kspai.org/",
+      "publishedAt": "2026-11-24",
+      "sourceType": "official announcement",
+      "summary": "论文征集12月1日至31日；普通参会报名暂未公布。",
       "insights": []
     }
   ]
