@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -1631,7 +1631,7 @@
       "endDate": "2026-12-11",
       "location": "Songdo Convensia, Exhibition Halls 1 & 2 / Premier Ballroom, Incheon, Korea",
       "language": "Korean / English",
-      "status": "ongoing",
+      "status": "completed",
       "registrationUrl": "https://www.6gvisionfest.org/en/event-details/6g-vision-fest-2026-sajeon-deunglog-pre-registration",
       "registrationEligibility": "Public exhibition Dec 9–11: advance registration open, free one-day tickets by date; on-site admission also free per organizer FAQ. Entry with registration QR code. VIP/global conference admission separate; Mobile Korea conference paid.",
       "fee": "General public exhibition Dec 9–11: free for preregistered and on-site visitors; VIP/global conference fee not confirmed.",
@@ -1653,7 +1653,20 @@
           "speaker": "6G Forum / international speakers"
         }
       ],
-      "insights": []
+      "insights": [
+        {
+          "title": "LG U+ 6G服务场景竞赛：ISAC居家安全与Ambient IoT",
+          "date": "2026-12-11",
+          "summary": "ISAC独居老人安全方案获大奖，计划与汉阳大学及中小企业合作并于2028年6G Vision Fest演示；Ambient IoT防走失方案获优秀奖。属于方案与计划，非已商用验证。",
+          "url": "https://www.lg.co.kr/media/release/30884"
+        },
+        {
+          "title": "LG U+ ISAC与AI-RAN展示",
+          "date": "2026-12-09",
+          "summary": "与三星、爱立信、汉阳大学展示感知与数字孪生；与延世大学在NVIDIA加速测试环境验证机器人从校园网到商用5G的连接连续性。未披露定量KPI。",
+          "url": "https://www.lguplus.com/about/ko/corporation/promotion/press-kit/detail?atclNo=2000001750&pageNo=1&srchCond=titCon"
+        }
+      ]
     },
     {
       "id": "k-leo-global-summit-2026",
@@ -2581,7 +2594,7 @@
       "endDate": "2026-12-11",
       "location": "Songdo Convensia, Premier Ballroom A-B, 2F, Incheon",
       "language": "English / Korean (interpretation 暂未公布)",
-      "status": "announced",
+      "status": "completed",
       "priority": "S",
       "operatorRelevance": "high",
       "registrationEligibility": "Official programme released; registration conditions and deadline 暂未公布.",
@@ -2679,7 +2692,7 @@
       "endDate": "2026-12-11",
       "location": "Songdo Convensia M01, Incheon",
       "language": "English / Korean (interpretation 暂未公布)",
-      "status": "announced",
+      "status": "completed",
       "priority": "A",
       "operatorRelevance": "high",
       "registrationEligibility": "Official programme released; registration conditions and deadline 暂未公布.",
@@ -2799,7 +2812,7 @@
       "endDate": "2026-12-11",
       "location": "COEX Hall B, Seoul",
       "language": "Korean",
-      "status": "ongoing",
+      "status": "completed",
       "priority": "A",
       "operatorRelevance": "high",
       "registrationEligibility": "Public exhibition; visitor preregistration method and deadline 暂未公布.",
@@ -5917,6 +5930,87 @@
       "publishedAt": "2026-11-24",
       "sourceType": "official announcement",
       "summary": "论文征集12月1日至31日；普通参会报名暂未公布。",
+      "insights": []
+    },
+    {
+      "id": "skai-kaist-manufacturing-physical-ai-2026",
+      "title": "2026 Manufacturing Physical AI Conference",
+      "titleZh": "制造Physical AI大会",
+      "topics": [
+        "Physical AI",
+        "Robotics",
+        "AI Factory",
+        "Digital Twin"
+      ],
+      "organizer": [
+        "SKAI Worldwide",
+        "SKAI Intelligence",
+        "KAIST Manufacturing Physical AI Institute"
+      ],
+      "participants": [
+        "ABB Robotics",
+        "AsiaInfo",
+        "Deloitte",
+        "DAIM Technology",
+        "MSIT"
+      ],
+      "speakers": [
+        "Young Jae Jang (KAIST)",
+        "Jay Lee (SKAI Intelligence)",
+        "Jaehyuk Shin (SKAI Worldwide)",
+        "Tae-Joon Song (ABB Robotics Korea)",
+        "Ilhoe Hwang (DAIM Technology CTO)",
+        "Seol Hwang (DAIM Technology)",
+        "Scott Sun (Deloitte)",
+        "Morgan Mao (SKAI Intelligence)",
+        "Wei Bi (AsiaInfo)"
+      ],
+      "startDate": "2026-12-15",
+      "endDate": "2026-12-15",
+      "location": "Grand InterContinental Seoul Parnas, 2F Orchid Room",
+      "language": "Korean / English / Chinese simultaneous interpretation",
+      "status": "upcoming",
+      "priority": "S",
+      "operatorRelevance": "medium",
+      "registrationEligibility": "Invitation Only; 200 seats; no public attendance registration found",
+      "officialUrl": "https://www.skaimpai.com/en",
+      "sourceType": "confirmed · official agenda and FAQ",
+      "summary": "09:30–16:00 KST；全厂机器人与设备统一控制、合成数据、暗工厂仿真；12月18日发布韩文报告，官网可订阅材料。",
+      "whyItMatters": "可评估工业专网、边缘推理、多机器人协同和确定性网络需求；未确认蜂窝网络专项议程。",
+      "insights": []
+    },
+    {
+      "id": "aisfc-2026",
+      "title": "Artificial Intelligence Semiconductor Future Technology Conference 2026",
+      "titleKo": "2026 인공지능반도체 미래기술 컨퍼런스",
+      "titleZh": "AI半导体未来技术大会",
+      "topics": [
+        "AI Semiconductor",
+        "Edge AI",
+        "AI Infrastructure"
+      ],
+      "organizer": [
+        "MSIT",
+        "IITP",
+        "NIPA",
+        "TTA"
+      ],
+      "participants": [
+        "DEEPX"
+      ],
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-16",
+      "location": "Lotte Hotel Seoul, 2F Crystal Ballroom",
+      "status": "registration_closing",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "registrationOpen": "2026-11-01",
+      "registrationDeadline": "2026-12-14",
+      "registrationUrl": "https://aisfc.org/2026/",
+      "officialUrl": "https://aisfc.org/2026/",
+      "sourceType": "confirmed · official event website, DEEPX and ITFIND; deadline per ITFIND",
+      "summary": "10:00–18:00 KST；韩国AI半导体研发成果与端侧AI芯片展示。报名截止日期来自ITFIND，具体时刻待核实。",
+      "whyItMatters": "关注端侧NPU与边缘算力的功耗、性能及模型部署，非AI-RAN专场。",
       "insights": []
     }
   ]
