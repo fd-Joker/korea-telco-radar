@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-15",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -6001,7 +6001,7 @@
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
       "location": "Lotte Hotel Seoul, 2F Crystal Ballroom",
-      "status": "registration_closing",
+      "status": "upcoming",
       "priority": "A",
       "operatorRelevance": "medium",
       "registrationOpen": "2026-11-01",
@@ -6011,6 +6011,36 @@
       "sourceType": "confirmed · official event website, DEEPX and ITFIND; deadline per ITFIND",
       "summary": "10:00–18:00 KST；韩国AI半导体研发成果与端侧AI芯片展示。报名截止日期来自ITFIND，具体时刻待核实。",
       "whyItMatters": "关注端侧NPU与边缘算力的功耗、性能及模型部署，非AI-RAN专场。",
+      "insights": []
+    },
+    {
+      "id": "soon-physical-ai-intelligent-devices-2027-jan14",
+      "title": "2027 Physical AI Intelligent Devices and Robotics Technology Seminar",
+      "titleKo": "2027 Physical AI 지능형 디바이스와 로봇의 인지·추론·학습·자율행동 구현 기술",
+      "titleZh": "2027 Physical AI智能设备与机器人技术研讨会",
+      "summary": "10:00–17:00 KST；AI眼镜、空间智能、人形机器人、可穿戴感知、机器人学习与智能机械手。",
+      "topics": [
+        "Physical AI",
+        "Robotics",
+        "Humanoid Robotics",
+        "Wearable AI",
+        "Edge AI"
+      ],
+      "organizer": [
+        "순커뮤니케이션 (OnOffMix listing publisher)"
+      ],
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-14",
+      "location": "FKI Conference Center 2F Topaz, Yeouido, Seoul",
+      "status": "registration_open",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "registrationDeadline": "2027-01-13T17:00:00+09:00",
+      "registrationUrl": "https://onoffmix.com/event/354845",
+      "officialUrl": "https://onoffmix.com/event/354845",
+      "sourceType": "organizer-posted platform listing · external registration; actual availability not independently verified",
+      "whyItMatters": "关注可穿戴多模态数据上行、空间感知和机器人端边协同；尚无明确蜂窝网络或时延指标。",
+      "speakers": [],
       "insights": []
     }
   ]
