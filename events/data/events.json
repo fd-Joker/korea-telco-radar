@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -5969,7 +5969,7 @@
       "endDate": "2026-12-15",
       "location": "Grand InterContinental Seoul Parnas, 2F Orchid Room",
       "language": "Korean / English / Chinese simultaneous interpretation",
-      "status": "upcoming",
+      "status": "completed",
       "priority": "S",
       "operatorRelevance": "medium",
       "registrationEligibility": "Invitation Only; 200 seats; no public attendance registration found",
@@ -6040,6 +6040,34 @@
       "officialUrl": "https://onoffmix.com/event/354845",
       "sourceType": "organizer-posted platform listing · external registration; actual availability not independently verified",
       "whyItMatters": "关注可穿戴多模态数据上行、空间感知和机器人端边协同；尚无明确蜂窝网络或时延指标。",
+      "speakers": [],
+      "insights": []
+    },
+    {
+      "id": "seoul-physical-ai-robotics-conference-2027",
+      "title": "Seoul Physical AI & Robotics Conference 2027",
+      "titleZh": "首尔Physical AI与机器人大会",
+      "topics": [
+        "Physical AI",
+        "Robotics"
+      ],
+      "organizer": [
+        "HackLab Robotics"
+      ],
+      "startDate": "2027-04-16",
+      "endDate": "2027-04-16",
+      "location": "Heyground Seoul Forest, Seongdong-gu, Seoul",
+      "status": "registration_open",
+      "priority": "B",
+      "operatorRelevance": "medium",
+      "registrationOpen": "2026-12-04T14:00:00+09:00",
+      "registrationDeadline": "2027-04-15T23:30:00+09:00",
+      "registrationUrl": "https://event-us.kr/hacklabrobotics/event/141768",
+      "officialUrl": "https://event-us.kr/hacklabrobotics/event/141768",
+      "fee": "KRW 130000–6900000 (ticket categories not verified)",
+      "sourceType": "organizer-posted Event-us listing",
+      "summary": "09:00–18:00 KST; speakers and exhibitors pending announcement.",
+      "whyItMatters": "Potential robotics industry networking and edge AI use cases; no confirmed telecom agenda.",
       "speakers": [],
       "insights": []
     }
