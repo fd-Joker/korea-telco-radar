@@ -1,119 +1,114 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "title": "Korea Telco Advanced Technology Radar",
-  "editorial_note": "过去24小时未检出重大新增一手成果；Top 5为过去7天补充核验。相比12月13日新增Ericsson商用规模及cmWave移动性、LG U+应用方案、OpenAI与Google官方材料。企业检索非穷尽，3GPP批准文件未核验。",
+  "editorial_note": "相比12月15日：新增OpenAI企业Agent数据及Anthropic研究索引，恢复TS 33.340数据库核验；未确认新增无线重大突破。过去24小时精确发布时间未全部核验；企业检索非穷尽，3GPP批准CR及正文未核验。",
   "top5": [
     {
-      "title": "Ericsson披露超过6万商用AI-RAN站点",
-      "date": "2026-12-11",
-      "source_name": "Ericsson",
-      "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
-      "source_type": "官方新闻稿",
-      "importance": "重大更新",
-      "summary": "现网软件激活；厂商披露不同试验中DL吞吐最高+25%、频谱效率最高+15%，额外能耗接近零。",
-      "technical_significance": "ASIC内置AI加速可支持实时推理；各峰值不代表同时实现或全网平均。",
-      "impact_for_korean_telco": "要求分算法、负载、硬件代际和功耗基线的对照测试。",
-      "topic": "AI-RAN",
-      "company_or_org": "Ericsson",
-      "tracking_status": "本期补充核验，非24小时新增"
-    },
-    {
-      "title": "Ericsson完成400 MHz cmWave移动性预标准试验",
-      "date": "2026-12-10",
-      "source_name": "Ericsson",
-      "source_url": "https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial",
-      "source_type": "官方技术新闻",
-      "importance": "重大更新",
-      "summary": "移动原型终端在两个传输点间保持连接，并测试竞争式上行。",
-      "technical_significance": "宽带移动性得到早期验证，非3GPP规范或商用终端；未披露速度及中断量化值。",
-      "impact_for_korean_telco": "验证U6G/cmWave覆盖、切换中断、UL冲突及链路预算。",
-      "topic": "6G",
-      "company_or_org": "Ericsson",
-      "tracking_status": "本期补充核验，非24小时新增"
-    },
-    {
-      "title": "LG U+提出Ambient IoT防走失及ISAC居家安全",
-      "date": "2026-12-11",
-      "source_name": "LG U+",
-      "source_url": "https://www.lg.co.kr/media/release/30884",
-      "source_type": "官方新闻稿",
-      "importance": "值得关注",
-      "summary": "Ambient IoT防走失方案获优秀奖；ISAC居家安全方案获大奖，计划2028年演示。",
-      "technical_significance": "应用构想而非商用验证；无源标签定位需验证Reader密度及能量预算。",
-      "impact_for_korean_telco": "评估覆盖、定位精度、隐私及误报率。",
-      "topic": "Ambient IoT / 6G",
-      "company_or_org": "LG U+",
-      "tracking_status": "本期补充核验，非24小时新增"
-    },
-    {
-      "title": "OpenAI API确认音视频及持续推理能力",
-      "date": "2026-12-11",
+      "title": "企业Agent使用量快速增长",
+      "date": "2026-12-15",
       "source_name": "OpenAI",
-      "source_url": "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2",
-      "source_type": "官方开发者更新",
+      "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "source_type": "官方企业使用研究",
       "importance": "值得关注",
-      "summary": "GPT-6.3 Astra支持直接音频、视频读取工具及最长24小时持续推理测试版。",
-      "technical_significance": "长任务不等于持续无线传输；视频工具可按需读取片段。",
-      "impact_for_korean_telco": "分离上传流量、云端推理时间与交互时延。",
-      "topic": "Mobile AI",
+      "summary": "Agent产品占企业输出token比例从38%升至76%；领先企业与典型企业人均输出差距从4.9倍扩大至8.1倍。",
+      "technical_significance": "输出token是计算负载代理指标，不等于无线流量。",
+      "impact_for_korean_telco": "分别建模云端推理、工具调用与终端流量，评估自治网络Agent。",
+      "topic": "Agentic AI",
       "company_or_org": "OpenAI",
-      "tracking_status": "本期补充核验，非24小时新增"
+      "tracking_status": "新增官方研究，发布日期12月15日，时刻未核验"
     },
     {
-      "title": "Google发布实时语音转写模型",
+      "title": "TS 33.340安全规范数据库恢复核验",
       "date": "2026-12-10",
-      "source_name": "Google",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "source_type": "官方技术博客",
+      "source_name": "3GPP",
+      "source_url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5555",
+      "source_type": "官方规范数据库",
       "importance": "值得关注",
-      "summary": "Gemini Transcribe Live 1支持88种语言实时转写，并针对噪声电话优化。",
-      "technical_significance": "语音Agent需求偏持续低码率和交互时延，不等同视频大上行。",
-      "impact_for_korean_telco": "测量语音端到端时延、抖动及弱覆盖体验。",
-      "topic": "Mobile AI",
-      "company_or_org": "Google",
-      "tracking_status": "本期补充核验，非24小时新增"
+      "summary": "Rel-20 TS仍为Draft；SA#114 V1.0.0上传日期12月1日，SA3#131 V0.3.0上传日期12月10日；关联WI 1120091。",
+      "technical_significance": "上传记录不是批准或冻结证据；S3-265359为关联TDoc。",
+      "impact_for_korean_telco": "核验认证信令、标签能耗及Reader功能。",
+      "topic": "Ambient IoT",
+      "company_or_org": "3GPP",
+      "tracking_status": "历史记录本期重新核验"
+    },
+    {
+      "title": "Anthropic披露多Agent规模化研究",
+      "date": "2026-12-15",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/research",
+      "source_type": "官方研究索引",
+      "importance": "值得关注",
+      "summary": "官方索引称内部Agent数量已超过员工，研究更大团队及更长任务。",
+      "technical_significance": "多Agent并行可能改变计算调度需求，未核验正文量化结果。",
+      "impact_for_korean_telco": "评估网络运维任务并发、权限隔离及审计。",
+      "topic": "Agentic AI",
+      "company_or_org": "Anthropic",
+      "tracking_status": "新增官方索引，正文未核验"
+    },
+    {
+      "title": "6G媒体研究会议进入后续讨论",
+      "date": "2026-12-14",
+      "source_name": "3GPP",
+      "source_url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=182&rgCrListChangePage=1_200",
+      "source_type": "官方会议日历",
+      "importance": "值得关注",
+      "summary": "SA4日历列出12月14日FS_6G_MED专题会议，RAN#114于12月10日结束。",
+      "technical_significance": "日历不证明研究结论或WI获批。",
+      "impact_for_korean_telco": "跟踪媒体业务需求及RAN批准文件。",
+      "topic": "6G",
+      "company_or_org": "3GPP",
+      "tracking_status": "会议日期，非成果发布日期"
+    },
+    {
+      "title": "Samsung工业5G SA机器人实证复核",
+      "date": "2026-12-09",
+      "source_name": "Samsung",
+      "source_url": "https://news.samsung.com/kr/삼성전자-ai-네트워크-활용해-피지컬-ai-실증",
+      "source_type": "官方新闻稿",
+      "importance": "值得关注",
+      "summary": "与SKT、KT在工业现场验证巡检视频和焊接机器人。",
+      "technical_significance": "现场实证不证明共享GPU经济性。",
+      "impact_for_korean_telco": "获取上行、尾部时延、算力配置及验收指标。",
+      "topic": "AI-RAN",
+      "company_or_org": "Samsung",
+      "tracking_status": "历史公告本期复核，非新增部署"
     }
   ],
   "trends": {
     "AI-RAN": {
-      "direction": "现网AI规模部署",
-      "summary": "Ericsson披露超过6万站点；Samsung工业实证仍缺共享GPU经济性证据。",
-      "key_change": "从可升级比例推进到实际开通规模披露。",
+      "direction": "现网AI与边缘算力并行",
+      "summary": "Samsung工业实证与Ericsson现网升级仍为主要证据；KT局所规划仍待正式文件。",
+      "key_change": "未确认新增部署；Agent使用研究提供算力需求线索。",
       "sources": [
         {
-          "name": "Ericsson",
-          "url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
-          "date": "2026-12-11"
+          "name": "Samsung",
+          "url": "https://news.samsung.com/kr/삼성전자-ai-네트워크-활용해-피지컬-ai-실증",
+          "date": "2026-12-09"
         },
         {
-          "name": "Samsung",
-          "url": "https://www.samsung.com/global/business/networks/insights/press-release/1209-samsung-advances-ai-ran-in-korea-on-the-road-to-6g/",
-          "date": "2026-12-10"
+          "name": "OpenAI",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/",
+          "date": "2026-12-15"
         }
       ]
     },
     "6G": {
-      "direction": "宽带移动性验证",
-      "summary": "400 MHz cmWave预标准试验；SI、WI、单份TDoc、批准CR与TS正文必须分别核验。",
-      "key_change": "新增移动性试验；RAN#114批准结果未核验。",
+      "direction": "标准研究与系统验证",
+      "summary": "SA4媒体研究会议日历可查；RAN#114批准结果未核验。",
+      "key_change": "补充会议日历，不认定标准突破。",
       "sources": [
         {
-          "name": "Ericsson",
-          "url": "https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial",
-          "date": "2026-12-10"
+          "name": "3GPP",
+          "url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=182&rgCrListChangePage=1_200",
+          "date": "2026-12-14"
         }
       ]
     },
     "Ambient IoT": {
-      "direction": "应用构想与安全规范",
-      "summary": "LG U+防走失方案获奖，非商用；TS 33.340本期无法复核。",
-      "key_change": "新增韩国运营商应用场景。",
+      "direction": "安全规范草案",
+      "summary": "Rel-20 TS仍为Draft；SA#114 V1.0.0上传日期12月1日，SA3#131 V0.3.0上传日期12月10日；关联WI 1120091。",
+      "key_change": "恢复数据库核验，未发现新版本或冻结证据。",
       "sources": [
-        {
-          "name": "LG U+",
-          "url": "https://www.lg.co.kr/media/release/30884",
-          "date": "2026-12-11"
-        },
         {
           "name": "3GPP",
           "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5555",
@@ -138,7 +133,7 @@
         "impact_for_korean_telco": "要求分算法、负载、硬件代际和功耗基线的对照测试。",
         "topic": "AI-RAN",
         "company_or_org": "Ericsson",
-        "tracking_status": "本期补充核验，非24小时新增"
+        "tracking_status": "历史沿用，未重新核验"
       },
       {
         "title": "Ericsson完成400 MHz cmWave移动性预标准试验",
@@ -152,39 +147,24 @@
         "impact_for_korean_telco": "验证U6G/cmWave覆盖、切换中断、UL冲突及链路预算。",
         "topic": "6G",
         "company_or_org": "Ericsson",
-        "tracking_status": "本期补充核验，非24小时新增"
-      }
-    ],
-    "Nokia": [
-      {
-        "title": "Nokia/NVIDIA在T-Mobile体育场验证Physical AI",
-        "date": "2026-12-01",
-        "source_name": "Nokia",
-        "source_url": "https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/",
-        "source_type": "官方新闻稿",
-        "importance": "重大更新",
-        "summary": "Vaidio视频分析与Serve机器人在共享AI-RAN平台运行；机器人响应较云端快约两倍。",
-        "technical_significance": "真实场景验证，未披露共享GPU利用率、RAN性能损失或商业ROI。",
-        "impact_for_korean_telco": "对标Hyper-AI：测量P99时延、RAN实时性、GPU争抢和单位推理成本。",
-        "topic": "AI-RAN / Physical AI",
-        "company_or_org": "Nokia / NVIDIA / T-Mobile",
         "tracking_status": "历史沿用，未重新核验"
       }
     ],
+    "Nokia": [],
     "Samsung": [
       {
-        "title": "Samsung Hyper-AI工业现场部署",
-        "date": "2026-12-10",
+        "title": "Samsung工业5G SA机器人实证复核",
+        "date": "2026-12-09",
         "source_name": "Samsung",
-        "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1209-samsung-advances-ai-ran-in-korea-on-the-road-to-6g/",
+        "source_url": "https://news.samsung.com/kr/삼성전자-ai-네트워크-활용해-피지컬-ai-실증",
         "source_type": "官方新闻稿",
-        "importance": "重大更新",
-        "summary": "KT及SKT工业现场网络部署与机器人集成验证。",
-        "technical_significance": "不证明共享GPU经济性。",
-        "impact_for_korean_telco": "核实L1实时性及CPU/GPU配置。",
+        "importance": "值得关注",
+        "summary": "与SKT、KT在工业现场验证巡检视频和焊接机器人。",
+        "technical_significance": "现场实证不证明共享GPU经济性。",
+        "impact_for_korean_telco": "获取上行、尾部时延、算力配置及验收指标。",
         "topic": "AI-RAN",
-        "company_or_org": "Samsung / KT / SKT",
-        "tracking_status": "本期补充核验，非24小时新增"
+        "company_or_org": "Samsung",
+        "tracking_status": "历史公告本期复核，非新增部署"
       }
     ]
   },
@@ -203,7 +183,7 @@
         "impact_for_korean_telco": "评估覆盖、定位精度、隐私及误报率。",
         "topic": "Ambient IoT / 6G",
         "company_or_org": "LG U+",
-        "tracking_status": "本期补充核验，非24小时新增"
+        "tracking_status": "历史沿用，未重新核验"
       }
     ],
     "SKT": [
@@ -219,7 +199,7 @@
         "impact_for_korean_telco": "核实L1实时性及CPU/GPU配置。",
         "topic": "AI-RAN",
         "company_or_org": "Samsung / KT / SKT",
-        "tracking_status": "本期补充核验，非24小时新增"
+        "tracking_status": "历史沿用，未重新核验"
       }
     ],
     "KT": [
@@ -235,7 +215,7 @@
         "impact_for_korean_telco": "核实L1实时性及CPU/GPU配置。",
         "topic": "AI-RAN",
         "company_or_org": "Samsung / KT / SKT",
-        "tracking_status": "本期补充核验，非24小时新增"
+        "tracking_status": "历史沿用，未重新核验"
       }
     ],
     "SoftBank": [
@@ -258,21 +238,36 @@
     "Rakuten": []
   },
   "ai_companies": {
-    "Anthropic": [],
+    "Anthropic": [
+      {
+        "title": "Anthropic披露多Agent规模化研究",
+        "date": "2026-12-15",
+        "source_name": "Anthropic",
+        "source_url": "https://www.anthropic.com/research",
+        "source_type": "官方研究索引",
+        "importance": "值得关注",
+        "summary": "官方索引称内部Agent数量已超过员工，研究更大团队及更长任务。",
+        "technical_significance": "多Agent并行可能改变计算调度需求，未核验正文量化结果。",
+        "impact_for_korean_telco": "评估网络运维任务并发、权限隔离及审计。",
+        "topic": "Agentic AI",
+        "company_or_org": "Anthropic",
+        "tracking_status": "新增官方索引，正文未核验"
+      }
+    ],
     "OpenAI": [
       {
-        "title": "OpenAI API确认音视频及持续推理能力",
-        "date": "2026-12-11",
+        "title": "企业Agent使用量快速增长",
+        "date": "2026-12-15",
         "source_name": "OpenAI",
-        "source_url": "https://developers.openai.com/api/docs/changelog?mw_entry=2026-09-29-6c7f4b1077236ab2",
-        "source_type": "官方开发者更新",
+        "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
+        "source_type": "官方企业使用研究",
         "importance": "值得关注",
-        "summary": "GPT-6.3 Astra支持直接音频、视频读取工具及最长24小时持续推理测试版。",
-        "technical_significance": "长任务不等于持续无线传输；视频工具可按需读取片段。",
-        "impact_for_korean_telco": "分离上传流量、云端推理时间与交互时延。",
-        "topic": "Mobile AI",
+        "summary": "Agent产品占企业输出token比例从38%升至76%；领先企业与典型企业人均输出差距从4.9倍扩大至8.1倍。",
+        "technical_significance": "输出token是计算负载代理指标，不等于无线流量。",
+        "impact_for_korean_telco": "分别建模云端推理、工具调用与终端流量，评估自治网络Agent。",
+        "topic": "Agentic AI",
         "company_or_org": "OpenAI",
-        "tracking_status": "本期补充核验，非24小时新增"
+        "tracking_status": "新增官方研究，发布日期12月15日，时刻未核验"
       }
     ],
     "Google": [
@@ -288,7 +283,7 @@
         "impact_for_korean_telco": "测量语音端到端时延、抖动及弱覆盖体验。",
         "topic": "Mobile AI",
         "company_or_org": "Google",
-        "tracking_status": "本期补充核验，非24小时新增"
+        "tracking_status": "历史沿用，未重新核验"
       }
     ],
     "NVIDIA": [
@@ -310,34 +305,6 @@
   },
   "timeline15d": [
     {
-      "title": "SKT消费者切片试验",
-      "date": "2026-11-30",
-      "source_name": "SKT",
-      "source_url": "https://news.sktelecom.com/233390",
-      "source_type": "官方新闻稿",
-      "importance": "重大更新",
-      "summary": "12月1日起计划招募1万名用户免费体验三个月。",
-      "technical_significance": "验证拥塞保障，非正式收费产品。",
-      "impact_for_korean_telco": "跟踪普通用户损失和付费转化。",
-      "topic": "5G SA",
-      "company_or_org": "SKT",
-      "tracking_status": "历史沿用，未重新核验"
-    },
-    {
-      "title": "LG U+全国SA及赛事切片",
-      "date": "2026-11-30",
-      "source_name": "LG U+",
-      "source_url": "https://news.lguplus.com/?p=23480",
-      "source_type": "官方新闻稿",
-      "importance": "重大更新",
-      "summary": "11月30日全国SA启动，12月5日计划赛事切片体验。",
-      "technical_significance": "不能确认赛事验证是否完成或性能增益。",
-      "impact_for_korean_telco": "跟踪直播上行保障及资源隔离。",
-      "topic": "5G SA",
-      "company_or_org": "LG U+",
-      "tracking_status": "历史沿用，未重新核验"
-    },
-    {
       "title": "Ericsson完成400 MHz cmWave移动性预标准试验",
       "date": "2026-12-10",
       "source_name": "Ericsson",
@@ -349,20 +316,6 @@
       "impact_for_korean_telco": "验证U6G/cmWave覆盖、切换中断、UL冲突及链路预算。",
       "topic": "6G",
       "company_or_org": "Ericsson",
-      "tracking_status": "本期补充核验，非24小时新增"
-    },
-    {
-      "title": "NVIDIA Aerial Sense开放蜂窝感知工具",
-      "date": "2026-12-01",
-      "source_name": "NVIDIA",
-      "source_url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
-      "source_type": "官方技术博客",
-      "importance": "重大更新",
-      "summary": "推出面向蜂窝ISAC的软件、工具及数据资源，利用无线反射检测和跟踪物体。",
-      "technical_significance": "感知可复用通信基础设施；不是6G标准或商用验收。",
-      "impact_for_korean_telco": "验证感知精度、虚警、通信PRB代价及GPU负载。",
-      "topic": "6G / ISAC",
-      "company_or_org": "NVIDIA",
       "tracking_status": "历史沿用，未重新核验"
     },
     {
@@ -377,7 +330,7 @@
       "impact_for_korean_telco": "要求分算法、负载、硬件代际和功耗基线的对照测试。",
       "topic": "AI-RAN",
       "company_or_org": "Ericsson",
-      "tracking_status": "本期补充核验，非24小时新增"
+      "tracking_status": "历史沿用，未重新核验"
     },
     {
       "title": "Samsung Hyper-AI工业现场部署",
@@ -391,7 +344,7 @@
       "impact_for_korean_telco": "核实L1实时性及CPU/GPU配置。",
       "topic": "AI-RAN",
       "company_or_org": "Samsung / KT / SKT",
-      "tracking_status": "本期补充核验，非24小时新增"
+      "tracking_status": "历史沿用，未重新核验"
     },
     {
       "title": "MSIT与NVIDIA签署AI-RAN生态合作MOU",
@@ -422,18 +375,18 @@
       "tracking_status": "历史沿用，未重新核验"
     },
     {
-      "title": "Nokia/NVIDIA在T-Mobile体育场验证Physical AI",
-      "date": "2026-12-01",
-      "source_name": "Nokia",
-      "source_url": "https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/",
-      "source_type": "官方新闻稿",
-      "importance": "重大更新",
-      "summary": "Vaidio视频分析与Serve机器人在共享AI-RAN平台运行；机器人响应较云端快约两倍。",
-      "technical_significance": "真实场景验证，未披露共享GPU利用率、RAN性能损失或商业ROI。",
-      "impact_for_korean_telco": "对标Hyper-AI：测量P99时延、RAN实时性、GPU争抢和单位推理成本。",
-      "topic": "AI-RAN / Physical AI",
-      "company_or_org": "Nokia / NVIDIA / T-Mobile",
-      "tracking_status": "历史沿用，未重新核验"
+      "title": "6G媒体研究会议进入后续讨论",
+      "date": "2026-12-14",
+      "source_name": "3GPP",
+      "source_url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=182&rgCrListChangePage=1_200",
+      "source_type": "官方会议日历",
+      "importance": "值得关注",
+      "summary": "SA4日历列出12月14日FS_6G_MED专题会议，RAN#114于12月10日结束。",
+      "technical_significance": "日历不证明研究结论或WI获批。",
+      "impact_for_korean_telco": "跟踪媒体业务需求及RAN批准文件。",
+      "topic": "6G",
+      "company_or_org": "3GPP",
+      "tracking_status": "会议日期，非成果发布日期"
     },
     {
       "title": "韩国6G Vision Fest开幕，公开展览今日开始",
@@ -462,6 +415,34 @@
       "topic": "6G",
       "company_or_org": "NVIDIA",
       "tracking_status": "历史沿用，未重新核验"
+    },
+    {
+      "title": "企业Agent使用量快速增长",
+      "date": "2026-12-15",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "source_type": "官方企业使用研究",
+      "importance": "值得关注",
+      "summary": "Agent产品占企业输出token比例从38%升至76%；领先企业与典型企业人均输出差距从4.9倍扩大至8.1倍。",
+      "technical_significance": "输出token是计算负载代理指标，不等于无线流量。",
+      "impact_for_korean_telco": "分别建模云端推理、工具调用与终端流量，评估自治网络Agent。",
+      "topic": "Agentic AI",
+      "company_or_org": "OpenAI",
+      "tracking_status": "新增官方研究，发布日期12月15日，时刻未核验"
+    },
+    {
+      "title": "Anthropic披露多Agent规模化研究",
+      "date": "2026-12-15",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/research",
+      "source_type": "官方研究索引",
+      "importance": "值得关注",
+      "summary": "官方索引称内部Agent数量已超过员工，研究更大团队及更长任务。",
+      "technical_significance": "多Agent并行可能改变计算调度需求，未核验正文量化结果。",
+      "impact_for_korean_telco": "评估网络运维任务并发、权限隔离及审计。",
+      "topic": "Agentic AI",
+      "company_or_org": "Anthropic",
+      "tracking_status": "新增官方索引，正文未核验"
     },
     {
       "title": "Gemini API支持会话中途更新指令",
@@ -520,18 +501,18 @@
       "tracking_status": "历史沿用，未重新核验"
     },
     {
-      "title": "TS 33.340安全规范历史记录",
+      "title": "TS 33.340安全规范数据库恢复核验",
       "date": "2026-12-10",
       "source_name": "3GPP",
       "source_url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5555",
-      "source_type": "官方数据库入口，本期访问失败",
+      "source_type": "官方规范数据库",
       "importance": "值得关注",
-      "summary": "此前日报记录Rel-20安全规范草案版本上传，本期无法复核。",
-      "technical_significance": "不能认定批准CR或冻结。",
-      "impact_for_korean_telco": "获取规范正文及认证流程。",
+      "summary": "Rel-20 TS仍为Draft；SA#114 V1.0.0上传日期12月1日，SA3#131 V0.3.0上传日期12月10日；关联WI 1120091。",
+      "technical_significance": "上传记录不是批准或冻结证据；S3-265359为关联TDoc。",
+      "impact_for_korean_telco": "核验认证信令、标签能耗及Reader功能。",
       "topic": "Ambient IoT",
       "company_or_org": "3GPP",
-      "tracking_status": "历史记录，未复核"
+      "tracking_status": "历史记录本期重新核验"
     },
     {
       "title": "Dell’Oro发布5G-A标准贡献分析",
@@ -559,7 +540,7 @@
       "impact_for_korean_telco": "评估覆盖、定位精度、隐私及误报率。",
       "topic": "Ambient IoT / 6G",
       "company_or_org": "LG U+",
-      "tracking_status": "本期补充核验，非24小时新增"
+      "tracking_status": "历史沿用，未重新核验"
     },
     {
       "title": "OpenAI API确认音视频及持续推理能力",
@@ -573,7 +554,7 @@
       "impact_for_korean_telco": "分离上传流量、云端推理时间与交互时延。",
       "topic": "Mobile AI",
       "company_or_org": "OpenAI",
-      "tracking_status": "本期补充核验，非24小时新增"
+      "tracking_status": "历史沿用，未重新核验"
     },
     {
       "title": "Google发布实时语音转写模型",
@@ -587,7 +568,7 @@
       "impact_for_korean_telco": "测量语音端到端时延、抖动及弱覆盖体验。",
       "topic": "Mobile AI",
       "company_or_org": "Google",
-      "tracking_status": "本期补充核验，非24小时新增"
+      "tracking_status": "历史沿用，未重新核验"
     },
     {
       "title": "Gemini 4 Live实时多模态交互",
@@ -620,24 +601,9 @@
   ],
   "sources": [
     {
-      "name": "SKT",
-      "url": "https://news.sktelecom.com/233390",
-      "date": "2026-11-30"
-    },
-    {
-      "name": "LG U+",
-      "url": "https://news.lguplus.com/?p=23480",
-      "date": "2026-11-30"
-    },
-    {
       "name": "Ericsson",
       "url": "https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial",
       "date": "2026-12-10"
-    },
-    {
-      "name": "NVIDIA",
-      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
-      "date": "2026-12-01"
     },
     {
       "name": "Ericsson",
@@ -660,9 +626,9 @@
       "date": "2026-12-08"
     },
     {
-      "name": "Nokia",
-      "url": "https://www.nokia.com/newsroom/nokia-and-nvidia-validate-ai-ran-for-real-world-physical-ai-applications-with-t-mobile/",
-      "date": "2026-12-01"
+      "name": "3GPP",
+      "url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=182&rgCrListChangePage=1_200",
+      "date": "2026-12-14"
     },
     {
       "name": "MSIT",
@@ -673,6 +639,16 @@
       "name": "韩联社",
       "url": "https://www.yna.co.kr/view/AKR20261208150500017?section=industry%2Ftechnology-science",
       "date": "2026-12-08"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/research",
+      "date": "2026-12-15"
     },
     {
       "name": "Google",
@@ -728,6 +704,11 @@
       "name": "Anthropic",
       "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
       "date": "2026-12-02"
+    },
+    {
+      "name": "Samsung",
+      "url": "https://news.samsung.com/kr/삼성전자-ai-네트워크-활용해-피지컬-ai-실증",
+      "date": "2026-12-09"
     }
   ]
 }
