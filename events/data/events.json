@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -5692,8 +5692,13 @@
       "fee": "Free exhibition with online preregistration; KRW 30000 onsite; conference fees vary",
       "registrationEligibility": "B2B semiconductor and related industry professionals; relevant students permitted; conference registration separate",
       "sourceType": "confirmed · official registration schedule",
-      "summary": "2月17–19日展览，官网预报名窗口12月2日至2月5日；具体技术分论坛待核实。",
-      "agenda": [],
+      "summary": "2月17–19日展览，官网预报名窗口12月2日至2月5日；具体技术分论坛待核实。 已确认2月18日自主制造论坛（COEX 327，韩英双语，无同传）；官网：https://www.semiconkorea.org/ko/conference/forum/Autonomous-Manufacturing-Forum。",
+      "agenda": [
+        {
+          "time": "2027-02-18 10:00–17:30 KST",
+          "title": "Autonomous Manufacturing Forum — AI-based Autonomous Fab; Physical AI, AI agents, digital twins, ontology, manufacturing LLM"
+        }
+      ],
       "insights": []
     },
     {
@@ -6001,7 +6006,7 @@
       "startDate": "2026-12-16",
       "endDate": "2026-12-16",
       "location": "Lotte Hotel Seoul, 2F Crystal Ballroom",
-      "status": "upcoming",
+      "status": "completed",
       "priority": "A",
       "operatorRelevance": "medium",
       "registrationOpen": "2026-11-01",
@@ -6069,6 +6074,30 @@
       "summary": "09:00–18:00 KST; speakers and exhibitors pending announcement.",
       "whyItMatters": "Potential robotics industry networking and edge AI use cases; no confirmed telecom agenda.",
       "speakers": [],
+      "insights": []
+    },
+    {
+      "id": "kics-winter-conference-2027",
+      "title": "KICS Winter Conference 2027",
+      "titleKo": "2027년도 KICS 동계종합학술발표회",
+      "titleZh": "韩国通信学会2027冬季综合学术大会",
+      "topics": [
+        "Telecommunications",
+        "ICT"
+      ],
+      "organizer": [
+        "KICS"
+      ],
+      "startDate": "2027-02-17",
+      "endDate": "2027-02-19",
+      "location": "Alpensia Convention Center, Pyeongchang, Korea",
+      "status": "announced",
+      "priority": "A",
+      "operatorRelevance": "high",
+      "officialUrl": "https://conf.kics.or.kr/2027w",
+      "publishedAt": "2026-12-09",
+      "sourceType": "official KICS announcement via KOFST: https://kofst.or.kr/portal/bbs/B0000042/view.do?menuSn=59&pageIndex=1&pstSn=7110",
+      "whyItMatters": "关注无线通信研究、产业技术交流；2027具体议程和参会厂商待确认。",
       "insights": []
     }
   ]
