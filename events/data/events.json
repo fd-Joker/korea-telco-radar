@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -5732,7 +5732,7 @@
       "fee": "Online advance registration free; onsite KRW 20,000",
       "registrationEligibility": "Advance registration period to be announced",
       "sourceType": "confirmed · official",
-      "summary": "AI Factory Pavilion、机器视觉、智能物流及工业机器人；3月3–4日10:00–17:00，5日10:00–16:00。",
+      "summary": "AI Factory Pavilion、机器视觉、智能物流及工业机器人；3月3–4日10:00–17:00，5日10:00–16:00。 官网确认 Global Physical AI 特别馆、制造创新测试认证特别馆及AI自主制造创新会议；约200场专业会议。",
       "whyItMatters": "可调研AMR、工业视觉和自主制造对专网、边缘推理及协同调度的需求；尚未确认运营商参与。",
       "speakers": [],
       "insights": []
@@ -5754,7 +5754,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-20",
       "location": "Yonsei University, Songdo, Incheon",
-      "status": "upcoming",
+      "status": "ongoing",
       "registrationDeadline": "2026-12-05",
       "priority": "B",
       "operatorRelevance": "low",
@@ -6098,6 +6098,45 @@
       "publishedAt": "2026-12-09",
       "sourceType": "official KICS announcement via KOFST: https://kofst.or.kr/portal/bbs/B0000042/view.do?menuSn=59&pageIndex=1&pstSn=7110",
       "whyItMatters": "关注无线通信研究、产业技术交流；2027具体议程和参会厂商待确认。",
+      "insights": []
+    },
+    {
+      "id": "mit-korea-conference-2027",
+      "title": "2027 MIT Korea Conference",
+      "titleZh": "MIT韩国技术产业大会",
+      "topics": [
+        "Physical AI",
+        "Robotics",
+        "AI",
+        "Semiconductors"
+      ],
+      "organizer": [
+        "MIT ILP / STEX",
+        "LG (host)"
+      ],
+      "startDate": "2027-01-26",
+      "endDate": "2027-01-26",
+      "location": "LG Sciencepark, ISC Building, Convergence Hall (5F), Seoul",
+      "language": "English/Korean simultaneous interpretation",
+      "status": "registration_open",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "officialUrl": "https://ilpstex.mit.edu/en/content/events/korea27",
+      "registrationUrl": "https://ilpstex.mit.edu/en/content/events/korea27",
+      "fee": "General public KRW 950000; eligible MIT/ILP/STEX members free; eligible alumni/education participants 70% discount",
+      "sourceType": "Official MIT event page",
+      "speakers": [
+        "Duane Boning",
+        "Samantha Coday",
+        "Mina Lukovic",
+        "John Carrier",
+        "Philip Isola",
+        "Jinane Abounadi",
+        "Haoning Tang",
+        "Carlo Ratti"
+      ],
+      "summary": "08:30–18:00 KST, in-person only; Physical AI, AI for semiconductor and photonic design/manufacturing, computer vision, generative models; 10 MIT-connected startups. Registration deadline not confirmed.",
+      "whyItMatters": "Spatial reasoning and Physical AI commercialization; potential edge inference and mobile robotics connectivity, no confirmed telecom deployment.",
       "insights": []
     }
   ]
