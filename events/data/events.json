@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -5982,7 +5982,20 @@
       "sourceType": "confirmed · official agenda and FAQ",
       "summary": "09:30–16:00 KST；全厂机器人与设备统一控制、合成数据、暗工厂仿真；12月18日发布韩文报告，官网可订阅材料。",
       "whyItMatters": "可评估工业专网、边缘推理、多机器人协同和确定性网络需求；未确认蜂窝网络专项议程。",
-      "insights": []
+      "insights": [
+        {
+          "title": "官方韩文会议报告开放下载，演讲视频12月21日上线",
+          "date": "2026-12-19",
+          "summary": "官网Report区显示填写简短表单即可下载韩文PDF；On-Demand区预告12月21日00:00 KST发布分场演讲视频。尚未读取报告正文。",
+          "url": "https://www.skaimpai.com/en"
+        },
+        {
+          "title": "制造Physical AI调查：数据准备是主要瓶颈",
+          "date": "2026-12-18",
+          "summary": "MTN报道会议相关调查：68.1%将数据强化列为首要事项，53.4%指出现场数据面向AI学习的整理与连接不足。样本规模和调查方法尚未核实；不代表已验证蜂窝网络需求。",
+          "url": "https://news.mtn.co.kr/article/2026121810021970099"
+        }
+      ]
     },
     {
       "id": "aisfc-2026",
@@ -6122,7 +6135,7 @@
       "priority": "A",
       "operatorRelevance": "medium",
       "officialUrl": "https://ilpstex.mit.edu/en/content/events/korea27",
-      "registrationUrl": "https://ilpstex.mit.edu/en/content/events/korea27",
+      "registrationUrl": "https://web.cvent.com/event/58d0df7e-9f61-47c1-b8b5-73a61984e6cc/register",
       "fee": "General public KRW 950000; eligible MIT/ILP/STEX members free; eligible alumni/education participants 70% discount",
       "sourceType": "Official MIT event page",
       "speakers": [
