@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -6150,6 +6150,72 @@
       ],
       "summary": "08:30–18:00 KST, in-person only; Physical AI, AI for semiconductor and photonic design/manufacturing, computer vision, generative models; 10 MIT-connected startups. Registration deadline not confirmed.",
       "whyItMatters": "Spatial reasoning and Physical AI commercialization; potential edge inference and mobile robotics connectivity, no confirmed telecom deployment.",
+      "insights": []
+    },
+    {
+      "id": "autorobocon-2027",
+      "title": "AUTOROBOCON 2027",
+      "titleKo": "2027 건설자동화&로보틱스산업전",
+      "titleZh": "2027韩国建筑自动化与机器人产业展",
+      "topics": [
+        "Physical AI",
+        "Robotics",
+        "Autonomous Driving",
+        "Remote Control",
+        "Digital Twin"
+      ],
+      "organizer": [
+        "한국건설자동화·로보틱스학회",
+        "메쎄이상"
+      ],
+      "startDate": "2027-02-17",
+      "endDate": "2027-02-20",
+      "location": "KINTEX Exhibition Center 1, Goyang, Korea",
+      "status": "registration_open",
+      "priority": "A",
+      "operatorRelevance": "high",
+      "officialUrl": "https://autorobocon.kr/infomation/about/",
+      "registrationUrl": "https://autorobocon.kr/visitor/guide/",
+      "registrationDeadline": "2027-02-16",
+      "fee": "Free with pre-registration; conflicting onsite prices on official guide, verify before payment.",
+      "registrationEligibility": "Individual registration; group registration for 10 or more.",
+      "sourceType": "Official exhibition and visitor guide; pages dated 2026-10-08",
+      "summary": "10:00–18:00 KST, last entry 17:30. Autonomous construction machinery, remote control, autonomous robots, drones, digital twins, SLAM, vision and integrated control. Exhibitors and speakers not yet confirmed.",
+      "whyItMatters": "Potential outdoor private 5G, remote operation, mobility, edge inference and industrial B2B; no confirmed cellular deployment.",
+      "insights": []
+    },
+    {
+      "id": "ai-expo-korea-2027",
+      "title": "AI EXPO KOREA 2027",
+      "titleKo": "2027 국제인공지능대전",
+      "titleZh": "2027韩国国际人工智能展",
+      "topics": [
+        "Edge AI",
+        "AI Infrastructure",
+        "Robotics",
+        "Mobility",
+        "IoT",
+        "Manufacturing"
+      ],
+      "organizer": [
+        "Korea Artificial Intelligence Association",
+        "Seoul Messe",
+        "AI Times"
+      ],
+      "startDate": "2027-04-14",
+      "endDate": "2027-04-16",
+      "location": "COEX Hall A, Seoul",
+      "status": "announced",
+      "priority": "B",
+      "operatorRelevance": "medium",
+      "officialUrl": "https://aiexpo.co.kr/en/exhibition-overview/",
+      "registrationUrl": "https://aiexpo.co.kr/en/visitor-info/",
+      "registrationOpen": "2027-01-04",
+      "registrationDeadline": "2027-04-13",
+      "fee": "Free Jan 4–31; KRW 10000 Feb 1–Apr 13; onsite KRW 20000.",
+      "sourceType": "Official exhibition overview and visitor information",
+      "summary": "10:00–17:00 KST, last entry 16:30. B2B exhibition covering Edge AI, cloud, hardware, mobility, robots and manufacturing. Separate seminar registration required.",
+      "whyItMatters": "Potential edge AI and enterprise ecosystem scouting; detailed telecom agenda unconfirmed.",
       "insights": []
     }
   ]
