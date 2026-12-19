@@ -1,323 +1,239 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-20",
   "title": "Korea Telco Advanced Technology Radar",
-  "editorial_note": "相比12月15日：新增OpenAI企业Agent数据及Anthropic研究索引，恢复TS 33.340数据库核验；未确认新增无线重大突破。过去24小时精确发布时间未全部核验；企业检索非穷尽，3GPP批准CR及正文未核验。",
+  "editorial_note": "相比12月19日：新增中国移动意图服务、RAN#114决策索引及Google全双工原文、Anthropic安全政策。过去24小时未核验重大新增无线成果；检索非穷尽，历史时间线沿用12月16日仓库数据，可能遗漏17—19日条目。SI、WI、单份TDoc、Approved CR、TS正文须区分；本期未取得官方批准CR或TS正文。",
   "top5": [
     {
-      "title": "企业Agent使用量快速增长",
-      "date": "2026-12-15",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
-      "source_type": "官方企业使用研究",
+      "title": "中国移动联合华为等发布6G端网意图服务计划",
+      "date": "2026-12-18",
+      "source_name": "C114",
+      "source_url": "https://www.c114.com.cn/news/118/a1322951.html",
+      "source_type": "行业媒体现场报道",
       "importance": "值得关注",
-      "summary": "Agent产品占企业输出token比例从38%升至76%；领先企业与典型企业人均输出差距从4.9倍扩大至8.1倍。",
-      "technical_significance": "输出token是计算负载代理指标，不等于无线流量。",
-      "impact_for_korean_telco": "分别建模云端推理、工具调用与终端流量，评估自治网络Agent。",
-      "topic": "Agentic AI",
-      "company_or_org": "OpenAI",
-      "tracking_status": "新增官方研究，发布日期12月15日，时刻未核验"
+      "summary": "中国移动研究院联合华为、终端及芯片伙伴推进意图服务、智能体通信和开放验证平台。",
+      "technical_significance": "端网协同从连接扩展到意图表达；非标准批准。",
+      "impact_for_korean_telco": "研究意图接口、授权及QoS映射。",
+      "topic": "6G",
+      "company_or_org": "China Mobile / Huawei",
+      "tracking_status": "新增线索，企业原稿未取得"
     },
     {
-      "title": "TS 33.340安全规范数据库恢复核验",
+      "title": "RAN#114索引列出6G迁移建议获认可",
       "date": "2026-12-10",
-      "source_name": "3GPP",
-      "source_url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5555",
-      "source_type": "官方规范数据库",
+      "source_name": "3GPP Scout",
+      "source_url": "https://3gppscout.com/meetings/ran-114/",
+      "source_type": "第三方会议索引",
       "importance": "值得关注",
-      "summary": "Rel-20 TS仍为Draft；SA#114 V1.0.0上传日期12月1日，SA3#131 V0.3.0上传日期12月10日；关联WI 1120091。",
-      "technical_significance": "上传记录不是批准或冻结证据；S3-265359为关联TDoc。",
-      "impact_for_korean_telco": "核验认证信令、标签能耗及Reader功能。",
-      "topic": "Ambient IoT",
-      "company_or_org": "3GPP",
-      "tracking_status": "历史记录本期重新核验"
-    },
-    {
-      "title": "Anthropic披露多Agent规模化研究",
-      "date": "2026-12-15",
-      "source_name": "Anthropic",
-      "source_url": "https://www.anthropic.com/research",
-      "source_type": "官方研究索引",
-      "importance": "值得关注",
-      "summary": "官方索引称内部Agent数量已超过员工，研究更大团队及更长任务。",
-      "technical_significance": "多Agent并行可能改变计算调度需求，未核验正文量化结果。",
-      "impact_for_korean_telco": "评估网络运维任务并发、权限隔离及审计。",
-      "topic": "Agentic AI",
-      "company_or_org": "Anthropic",
-      "tracking_status": "新增官方索引，正文未核验"
-    },
-    {
-      "title": "6G媒体研究会议进入后续讨论",
-      "date": "2026-12-14",
-      "source_name": "3GPP",
-      "source_url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=182&rgCrListChangePage=1_200",
-      "source_type": "官方会议日历",
-      "importance": "值得关注",
-      "summary": "SA4日历列出12月14日FS_6G_MED专题会议，RAN#114于12月10日结束。",
-      "technical_significance": "日历不证明研究结论或WI获批。",
-      "impact_for_korean_telco": "跟踪媒体业务需求及RAN批准文件。",
+      "summary": "RP-262922标记Endorsed，涉及RAN主席6G迁移建议。",
+      "technical_significance": "认可建议不等于批准WI或CR。",
+      "impact_for_korean_telco": "获取原始TDoc及会议报告，评估5G/6G共存。",
       "topic": "6G",
       "company_or_org": "3GPP",
-      "tracking_status": "会议日期，非成果发布日期"
+      "tracking_status": "本期补充发现；日期为会议结束日，非索引发布日期"
     },
     {
-      "title": "Samsung工业5G SA机器人实证复核",
-      "date": "2026-12-09",
-      "source_name": "Samsung",
-      "source_url": "https://news.samsung.com/kr/삼성전자-ai-네트워크-활용해-피지컬-ai-실증",
-      "source_type": "官方新闻稿",
+      "title": "Ambient IoT一致性测试WID修订获批线索",
+      "date": "2026-12-10",
+      "source_name": "3GPP Scout",
+      "source_url": "https://3gppscout.com/meetings/ran-114/",
+      "source_type": "第三方会议索引",
       "importance": "值得关注",
-      "summary": "与SKT、KT在工业现场验证巡检视频和焊接机器人。",
-      "technical_significance": "现场实证不证明共享GPU经济性。",
-      "impact_for_korean_telco": "获取上行、尾部时延、算力配置及验收指标。",
-      "topic": "AI-RAN",
-      "company_or_org": "Samsung",
-      "tracking_status": "历史公告本期复核，非新增部署"
+      "summary": "RP-262640标记Approved，涉及Ambient IoT一致性测试WID修订。",
+      "technical_significance": "WID批准不等于测试规范正文或CR批准。",
+      "impact_for_korean_telco": "跟踪标签与Reader测试范围、互操作性。",
+      "topic": "Ambient IoT",
+      "company_or_org": "3GPP / China Mobile",
+      "tracking_status": "本期补充发现；会议结束日，官方原件未核验"
+    },
+    {
+      "title": "Google与OpenAI全双工视频形成双厂商样本",
+      "date": "2026-12-16",
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source_type": "官方产品博客",
+      "importance": "重大更新",
+      "summary": "Google发布Gemini Live Duplex 1，可同时处理视觉、听取语音和回应；OpenAI于12月18日发布同类能力。",
+      "technical_significance": "应用层双工不等于空口全双工，实际码率待测。",
+      "impact_for_korean_telco": "对两款服务开展同条件抓包及弱覆盖测试。",
+      "topic": "Mobile AI",
+      "company_or_org": "Google / OpenAI",
+      "tracking_status": "Google历史发布本期补充；OpenAI原文见时间线"
+    },
+    {
+      "title": "Anthropic扩大AI研发安全限制",
+      "date": "2026-12-18",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/news?s=08",
+      "source_type": "官方新闻索引",
+      "importance": "值得关注",
+      "summary": "计划限制下一代Opus协助LLM预训练研究，并放缓相关研发能力提升。",
+      "technical_significance": "模型能力边界可能因安全政策而变化。",
+      "impact_for_korean_telco": "自治网络Agent应验证版本升级、权限和回退机制。",
+      "topic": "Agentic AI",
+      "company_or_org": "Anthropic",
+      "tracking_status": "新增官方索引，12月19日Reuters跟进"
     }
   ],
   "trends": {
     "AI-RAN": {
-      "direction": "现网AI与边缘算力并行",
-      "summary": "Samsung工业实证与Ericsson现网升级仍为主要证据；KT局所规划仍待正式文件。",
-      "key_change": "未确认新增部署；Agent使用研究提供算力需求线索。",
+      "direction": "架构并行、需求侧验证",
+      "summary": "未确认新增无线部署；双厂商实时视频样本支持业务侧研究。",
+      "key_change": "相比12月19日新增Google直接原文。",
       "sources": [
         {
-          "name": "Samsung",
-          "url": "https://news.samsung.com/kr/삼성전자-ai-네트워크-활용해-피지컬-ai-실증",
-          "date": "2026-12-09"
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "date": "2026-12-16"
         },
         {
           "name": "OpenAI",
-          "url": "https://openai.com/index/enterprise-ai-in-2027/",
-          "date": "2026-12-15"
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "date": "2026-12-18"
         }
       ]
     },
     "6G": {
-      "direction": "标准研究与系统验证",
-      "summary": "SA4媒体研究会议日历可查；RAN#114批准结果未核验。",
-      "key_change": "补充会议日历，不认定标准突破。",
+      "direction": "意图服务与迁移",
+      "summary": "中国移动端网意图计划及迁移建议认可线索。",
+      "key_change": "新增产业计划和会议决策线索。",
       "sources": [
         {
-          "name": "3GPP",
-          "url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=182&rgCrListChangePage=1_200",
-          "date": "2026-12-14"
+          "name": "C114",
+          "url": "https://www.c114.com.cn/news/118/a1322951.html",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "3GPP Scout",
+          "url": "https://3gppscout.com/meetings/ran-114/",
+          "date": "2026-12-10"
         }
       ]
     },
     "Ambient IoT": {
-      "direction": "安全规范草案",
-      "summary": "Rel-20 TS仍为Draft；SA#114 V1.0.0上传日期12月1日，SA3#131 V0.3.0上传日期12月10日；关联WI 1120091。",
-      "key_change": "恢复数据库核验，未发现新版本或冻结证据。",
+      "direction": "一致性测试与安全",
+      "summary": "一致性测试WID修订获批线索，非规范正文。",
+      "key_change": "相比上一期由议题统计推进至第三方决策记录。",
       "sources": [
         {
-          "name": "3GPP",
-          "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5555",
+          "name": "3GPP Scout",
+          "url": "https://3gppscout.com/meetings/ran-114/",
           "date": "2026-12-10"
         }
       ]
     }
   },
   "vendors": {
-    "Huawei": [],
-    "ZTE": [],
-    "Ericsson": [
+    "Huawei": [
       {
-        "title": "Ericsson披露超过6万商用AI-RAN站点",
-        "date": "2026-12-11",
-        "source_name": "Ericsson",
-        "source_url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
-        "source_type": "官方新闻稿",
-        "importance": "重大更新",
-        "summary": "现网软件激活；厂商披露不同试验中DL吞吐最高+25%、频谱效率最高+15%，额外能耗接近零。",
-        "technical_significance": "ASIC内置AI加速可支持实时推理；各峰值不代表同时实现或全网平均。",
-        "impact_for_korean_telco": "要求分算法、负载、硬件代际和功耗基线的对照测试。",
-        "topic": "AI-RAN",
-        "company_or_org": "Ericsson",
-        "tracking_status": "历史沿用，未重新核验"
-      },
-      {
-        "title": "Ericsson完成400 MHz cmWave移动性预标准试验",
-        "date": "2026-12-10",
-        "source_name": "Ericsson",
-        "source_url": "https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial",
-        "source_type": "官方技术新闻",
-        "importance": "重大更新",
-        "summary": "移动原型终端在两个传输点间保持连接，并测试竞争式上行。",
-        "technical_significance": "宽带移动性得到早期验证，非3GPP规范或商用终端；未披露速度及中断量化值。",
-        "impact_for_korean_telco": "验证U6G/cmWave覆盖、切换中断、UL冲突及链路预算。",
+        "title": "中国移动联合华为等发布6G端网意图服务计划",
+        "date": "2026-12-18",
+        "source_name": "C114",
+        "source_url": "https://www.c114.com.cn/news/118/a1322951.html",
+        "source_type": "行业媒体现场报道",
+        "importance": "值得关注",
+        "summary": "中国移动研究院联合华为、终端及芯片伙伴推进意图服务、智能体通信和开放验证平台。",
+        "technical_significance": "端网协同从连接扩展到意图表达；非标准批准。",
+        "impact_for_korean_telco": "研究意图接口、授权及QoS映射。",
         "topic": "6G",
-        "company_or_org": "Ericsson",
-        "tracking_status": "历史沿用，未重新核验"
+        "company_or_org": "China Mobile / Huawei",
+        "tracking_status": "新增线索，企业原稿未取得"
       }
     ],
+    "ZTE": [],
+    "Ericsson": [],
     "Nokia": [],
-    "Samsung": [
-      {
-        "title": "Samsung工业5G SA机器人实证复核",
-        "date": "2026-12-09",
-        "source_name": "Samsung",
-        "source_url": "https://news.samsung.com/kr/삼성전자-ai-네트워크-활용해-피지컬-ai-실증",
-        "source_type": "官方新闻稿",
-        "importance": "值得关注",
-        "summary": "与SKT、KT在工业现场验证巡检视频和焊接机器人。",
-        "technical_significance": "现场实证不证明共享GPU经济性。",
-        "impact_for_korean_telco": "获取上行、尾部时延、算力配置及验收指标。",
-        "topic": "AI-RAN",
-        "company_or_org": "Samsung",
-        "tracking_status": "历史公告本期复核，非新增部署"
-      }
-    ]
+    "Samsung": []
   },
   "operators": {
-    "China Mobile": [],
-    "LG U+": [
+    "China Mobile": [
       {
-        "title": "LG U+提出Ambient IoT防走失及ISAC居家安全",
-        "date": "2026-12-11",
-        "source_name": "LG U+",
-        "source_url": "https://www.lg.co.kr/media/release/30884",
-        "source_type": "官方新闻稿",
+        "title": "中国移动联合华为等发布6G端网意图服务计划",
+        "date": "2026-12-18",
+        "source_name": "C114",
+        "source_url": "https://www.c114.com.cn/news/118/a1322951.html",
+        "source_type": "行业媒体现场报道",
         "importance": "值得关注",
-        "summary": "Ambient IoT防走失方案获优秀奖；ISAC居家安全方案获大奖，计划2028年演示。",
-        "technical_significance": "应用构想而非商用验证；无源标签定位需验证Reader密度及能量预算。",
-        "impact_for_korean_telco": "评估覆盖、定位精度、隐私及误报率。",
-        "topic": "Ambient IoT / 6G",
-        "company_or_org": "LG U+",
-        "tracking_status": "历史沿用，未重新核验"
-      }
-    ],
-    "SKT": [
+        "summary": "中国移动研究院联合华为、终端及芯片伙伴推进意图服务、智能体通信和开放验证平台。",
+        "technical_significance": "端网协同从连接扩展到意图表达；非标准批准。",
+        "impact_for_korean_telco": "研究意图接口、授权及QoS映射。",
+        "topic": "6G",
+        "company_or_org": "China Mobile / Huawei",
+        "tracking_status": "新增线索，企业原稿未取得"
+      },
       {
-        "title": "Samsung Hyper-AI工业现场部署",
+        "title": "Ambient IoT一致性测试WID修订获批线索",
         "date": "2026-12-10",
-        "source_name": "Samsung",
-        "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1209-samsung-advances-ai-ran-in-korea-on-the-road-to-6g/",
-        "source_type": "官方新闻稿",
-        "importance": "重大更新",
-        "summary": "KT及SKT工业现场网络部署与机器人集成验证。",
-        "technical_significance": "不证明共享GPU经济性。",
-        "impact_for_korean_telco": "核实L1实时性及CPU/GPU配置。",
-        "topic": "AI-RAN",
-        "company_or_org": "Samsung / KT / SKT",
-        "tracking_status": "历史沿用，未重新核验"
-      }
-    ],
-    "KT": [
-      {
-        "title": "Samsung Hyper-AI工业现场部署",
-        "date": "2026-12-10",
-        "source_name": "Samsung",
-        "source_url": "https://www.samsung.com/global/business/networks/insights/press-release/1209-samsung-advances-ai-ran-in-korea-on-the-road-to-6g/",
-        "source_type": "官方新闻稿",
-        "importance": "重大更新",
-        "summary": "KT及SKT工业现场网络部署与机器人集成验证。",
-        "technical_significance": "不证明共享GPU经济性。",
-        "impact_for_korean_telco": "核实L1实时性及CPU/GPU配置。",
-        "topic": "AI-RAN",
-        "company_or_org": "Samsung / KT / SKT",
-        "tracking_status": "历史沿用，未重新核验"
-      }
-    ],
-    "SoftBank": [
-      {
-        "title": "SoftBank与Samsung跨厂商Agent协同",
-        "date": "2026-12-02",
-        "source_name": "SoftBank",
-        "source_url": "https://www.softbank.jp/en/sbnews/entry/20261202_01",
-        "source_type": "官方博客/历史研究再介绍",
+        "source_name": "3GPP Scout",
+        "source_url": "https://3gppscout.com/meetings/ran-114/",
+        "source_type": "第三方会议索引",
         "importance": "值得关注",
-        "summary": "双方独立Agent交换网络状态、需求和评估结果，联合解决体育场拥塞配置问题。原研究10月15日发布。",
-        "technical_significance": "跨厂商自治闭环，不是新商用部署。",
-        "impact_for_korean_telco": "验证Agent接口、权限、冲突仲裁、回退和KPI。",
-        "topic": "AI-RAN / 自治网络",
-        "company_or_org": "SoftBank / Samsung",
-        "tracking_status": "历史沿用，未重新核验"
+        "summary": "RP-262640标记Approved，涉及Ambient IoT一致性测试WID修订。",
+        "technical_significance": "WID批准不等于测试规范正文或CR批准。",
+        "impact_for_korean_telco": "跟踪标签与Reader测试范围、互操作性。",
+        "topic": "Ambient IoT",
+        "company_or_org": "3GPP / China Mobile",
+        "tracking_status": "本期补充发现；会议结束日，官方原件未核验"
       }
     ],
+    "LG U+": [],
+    "SKT": [],
+    "KT": [],
+    "SoftBank": [],
     "NTT DOCOMO": [],
     "Rakuten": []
   },
   "ai_companies": {
     "Anthropic": [
       {
-        "title": "Anthropic披露多Agent规模化研究",
-        "date": "2026-12-15",
+        "title": "Anthropic扩大AI研发安全限制",
+        "date": "2026-12-18",
         "source_name": "Anthropic",
-        "source_url": "https://www.anthropic.com/research",
-        "source_type": "官方研究索引",
+        "source_url": "https://www.anthropic.com/news?s=08",
+        "source_type": "官方新闻索引",
         "importance": "值得关注",
-        "summary": "官方索引称内部Agent数量已超过员工，研究更大团队及更长任务。",
-        "technical_significance": "多Agent并行可能改变计算调度需求，未核验正文量化结果。",
-        "impact_for_korean_telco": "评估网络运维任务并发、权限隔离及审计。",
+        "summary": "计划限制下一代Opus协助LLM预训练研究，并放缓相关研发能力提升。",
+        "technical_significance": "模型能力边界可能因安全政策而变化。",
+        "impact_for_korean_telco": "自治网络Agent应验证版本升级、权限和回退机制。",
         "topic": "Agentic AI",
         "company_or_org": "Anthropic",
-        "tracking_status": "新增官方索引，正文未核验"
+        "tracking_status": "新增官方索引，12月19日Reuters跟进"
       }
     ],
     "OpenAI": [
       {
-        "title": "企业Agent使用量快速增长",
-        "date": "2026-12-15",
+        "title": "GPT-Live-1.2全双工视频",
+        "date": "2026-12-18",
         "source_name": "OpenAI",
-        "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
-        "source_type": "官方企业使用研究",
-        "importance": "值得关注",
-        "summary": "Agent产品占企业输出token比例从38%升至76%；领先企业与典型企业人均输出差距从4.9倍扩大至8.1倍。",
-        "technical_significance": "输出token是计算负载代理指标，不等于无线流量。",
-        "impact_for_korean_telco": "分别建模云端推理、工具调用与终端流量，评估自治网络Agent。",
-        "topic": "Agentic AI",
+        "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "source_type": "官方产品发布",
+        "importance": "重大更新",
+        "summary": "支持同时看、听、说。",
+        "technical_significance": "实时交互可能提高持续上行需求，码率未实测。",
+        "impact_for_korean_telco": "与Gemini进行同条件流量测试。",
+        "topic": "Mobile AI",
         "company_or_org": "OpenAI",
-        "tracking_status": "新增官方研究，发布日期12月15日，时刻未核验"
+        "tracking_status": "上一期事件，本期取得直接原文"
       }
     ],
     "Google": [
       {
-        "title": "Google发布实时语音转写模型",
-        "date": "2026-12-10",
+        "title": "Google与OpenAI全双工视频形成双厂商样本",
+        "date": "2026-12-16",
         "source_name": "Google",
-        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-        "source_type": "官方技术博客",
-        "importance": "值得关注",
-        "summary": "Gemini Transcribe Live 1支持88种语言实时转写，并针对噪声电话优化。",
-        "technical_significance": "语音Agent需求偏持续低码率和交互时延，不等同视频大上行。",
-        "impact_for_korean_telco": "测量语音端到端时延、抖动及弱覆盖体验。",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "source_type": "官方产品博客",
+        "importance": "重大更新",
+        "summary": "Google发布Gemini Live Duplex 1，可同时处理视觉、听取语音和回应；OpenAI于12月18日发布同类能力。",
+        "technical_significance": "应用层双工不等于空口全双工，实际码率待测。",
+        "impact_for_korean_telco": "对两款服务开展同条件抓包及弱覆盖测试。",
         "topic": "Mobile AI",
-        "company_or_org": "Google",
-        "tracking_status": "历史沿用，未重新核验"
+        "company_or_org": "Google / OpenAI",
+        "tracking_status": "Google历史发布本期补充；OpenAI原文见时间线"
       }
     ],
-    "NVIDIA": [
-      {
-        "title": "MSIT与NVIDIA签署AI-RAN生态合作MOU",
-        "date": "2026-12-08",
-        "source_name": "MSIT",
-        "source_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792777",
-        "source_type": "政府原始新闻稿",
-        "importance": "重大更新",
-        "summary": "12月8日签署MOU，NVIDIA提供设备，韩国建设产学研共享研究与验证基地，政府衔接研发和实证项目。",
-        "technical_significance": "由单企业验证向开放测试基础设施演进；MOU不是建成或商用。",
-        "impact_for_korean_telco": "关注延世大学基地开放机制、设备清单、跨厂商测试及验收。",
-        "topic": "AI-RAN",
-        "company_or_org": "MSIT / NVIDIA",
-        "tracking_status": "历史沿用，未重新核验"
-      }
-    ]
+    "NVIDIA": []
   },
   "timeline15d": [
-    {
-      "title": "Ericsson完成400 MHz cmWave移动性预标准试验",
-      "date": "2026-12-10",
-      "source_name": "Ericsson",
-      "source_url": "https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial",
-      "source_type": "官方技术新闻",
-      "importance": "重大更新",
-      "summary": "移动原型终端在两个传输点间保持连接，并测试竞争式上行。",
-      "technical_significance": "宽带移动性得到早期验证，非3GPP规范或商用终端；未披露速度及中断量化值。",
-      "impact_for_korean_telco": "验证U6G/cmWave覆盖、切换中断、UL冲突及链路预算。",
-      "topic": "6G",
-      "company_or_org": "Ericsson",
-      "tracking_status": "历史沿用，未重新核验"
-    },
     {
       "title": "Ericsson披露超过6万商用AI-RAN站点",
       "date": "2026-12-11",
@@ -361,18 +277,32 @@
       "tracking_status": "历史沿用，未重新核验"
     },
     {
-      "title": "KT与NVIDIA合作：Micro AI Edge、语义通信、AI-RAN",
-      "date": "2026-12-08",
-      "source_name": "韩联社",
-      "source_url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
-      "source_type": "媒体转述KT公告，原稿待核验",
+      "title": "Ericsson完成400 MHz cmWave移动性预标准试验",
+      "date": "2026-12-10",
+      "source_name": "Ericsson",
+      "source_url": "https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial",
+      "source_type": "官方技术新闻",
       "importance": "重大更新",
-      "summary": "计划2027年起在部分通信局所引入GPU验证，合作覆盖三大技术方向。",
-      "technical_significance": "局所边缘推理不等于同一GPU共享RAN L1；语义通信尚非标准化成果。",
-      "impact_for_korean_telco": "比较独立Edge与共享GPU的时延、成本、数据压缩和RAN实时性。",
-      "topic": "AI-RAN / 6G",
-      "company_or_org": "KT / NVIDIA",
+      "summary": "移动原型终端在两个传输点间保持连接，并测试竞争式上行。",
+      "technical_significance": "宽带移动性得到早期验证，非3GPP规范或商用终端；未披露速度及中断量化值。",
+      "impact_for_korean_telco": "验证U6G/cmWave覆盖、切换中断、UL冲突及链路预算。",
+      "topic": "6G",
+      "company_or_org": "Ericsson",
       "tracking_status": "历史沿用，未重新核验"
+    },
+    {
+      "title": "中国移动联合华为等发布6G端网意图服务计划",
+      "date": "2026-12-18",
+      "source_name": "C114",
+      "source_url": "https://www.c114.com.cn/news/118/a1322951.html",
+      "source_type": "行业媒体现场报道",
+      "importance": "值得关注",
+      "summary": "中国移动研究院联合华为、终端及芯片伙伴推进意图服务、智能体通信和开放验证平台。",
+      "technical_significance": "端网协同从连接扩展到意图表达；非标准批准。",
+      "impact_for_korean_telco": "研究意图接口、授权及QoS映射。",
+      "topic": "6G",
+      "company_or_org": "China Mobile / Huawei",
+      "tracking_status": "新增线索，企业原稿未取得"
     },
     {
       "title": "6G媒体研究会议进入后续讨论",
@@ -386,7 +316,21 @@
       "impact_for_korean_telco": "跟踪媒体业务需求及RAN批准文件。",
       "topic": "6G",
       "company_or_org": "3GPP",
-      "tracking_status": "会议日期，非成果发布日期"
+      "tracking_status": "历史沿用，未重新核验"
+    },
+    {
+      "title": "RAN#114索引列出6G迁移建议获认可",
+      "date": "2026-12-10",
+      "source_name": "3GPP Scout",
+      "source_url": "https://3gppscout.com/meetings/ran-114/",
+      "source_type": "第三方会议索引",
+      "importance": "值得关注",
+      "summary": "RP-262922标记Endorsed，涉及RAN主席6G迁移建议。",
+      "technical_significance": "认可建议不等于批准WI或CR。",
+      "impact_for_korean_telco": "获取原始TDoc及会议报告，评估5G/6G共存。",
+      "topic": "6G",
+      "company_or_org": "3GPP",
+      "tracking_status": "本期补充发现；日期为会议结束日，非索引发布日期"
     },
     {
       "title": "韩国6G Vision Fest开幕，公开展览今日开始",
@@ -417,88 +361,18 @@
       "tracking_status": "历史沿用，未重新核验"
     },
     {
-      "title": "企业Agent使用量快速增长",
-      "date": "2026-12-15",
-      "source_name": "OpenAI",
-      "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
-      "source_type": "官方企业使用研究",
+      "title": "Ambient IoT一致性测试WID修订获批线索",
+      "date": "2026-12-10",
+      "source_name": "3GPP Scout",
+      "source_url": "https://3gppscout.com/meetings/ran-114/",
+      "source_type": "第三方会议索引",
       "importance": "值得关注",
-      "summary": "Agent产品占企业输出token比例从38%升至76%；领先企业与典型企业人均输出差距从4.9倍扩大至8.1倍。",
-      "technical_significance": "输出token是计算负载代理指标，不等于无线流量。",
-      "impact_for_korean_telco": "分别建模云端推理、工具调用与终端流量，评估自治网络Agent。",
-      "topic": "Agentic AI",
-      "company_or_org": "OpenAI",
-      "tracking_status": "新增官方研究，发布日期12月15日，时刻未核验"
-    },
-    {
-      "title": "Anthropic披露多Agent规模化研究",
-      "date": "2026-12-15",
-      "source_name": "Anthropic",
-      "source_url": "https://www.anthropic.com/research",
-      "source_type": "官方研究索引",
-      "importance": "值得关注",
-      "summary": "官方索引称内部Agent数量已超过员工，研究更大团队及更长任务。",
-      "technical_significance": "多Agent并行可能改变计算调度需求，未核验正文量化结果。",
-      "impact_for_korean_telco": "评估网络运维任务并发、权限隔离及审计。",
-      "topic": "Agentic AI",
-      "company_or_org": "Anthropic",
-      "tracking_status": "新增官方索引，正文未核验"
-    },
-    {
-      "title": "Gemini API支持会话中途更新指令",
-      "date": "2026-12-03",
-      "source_name": "Google",
-      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source_type": "官方开发者博客",
-      "importance": "值得关注",
-      "summary": "会话中更新系统指令或工具并保留提示缓存。",
-      "technical_significance": "有利于长周期Agent动态调整任务；未验证RAN实时性。",
-      "impact_for_korean_telco": "测试网络运维Agent策略更新、缓存成本和审计。",
-      "topic": "AI-RAN / Agent",
-      "company_or_org": "Google",
-      "tracking_status": "历史沿用，未重新核验"
-    },
-    {
-      "title": "Nokia研究提示AI Agent网络安全风险",
-      "date": "2026-12-03",
-      "source_name": "Nokia",
-      "source_url": "https://www.nokia.com/newsroom/",
-      "source_type": "官方新闻中心研究摘要",
-      "importance": "值得关注",
-      "summary": "58%的受访运营商最严重事件的遏制和恢复耗时至少一周。",
-      "technical_significance": "调查结果不是AI-RAN性能测试；独立报告全文未核验。",
-      "impact_for_korean_telco": "自治网络Agent应设置最小权限、审批、审计及回退。",
-      "topic": "AI-RAN / 自治安全",
-      "company_or_org": "Nokia",
-      "tracking_status": "历史沿用，未重新核验"
-    },
-    {
-      "title": "SoftBank与Samsung跨厂商Agent协同",
-      "date": "2026-12-02",
-      "source_name": "SoftBank",
-      "source_url": "https://www.softbank.jp/en/sbnews/entry/20261202_01",
-      "source_type": "官方博客/历史研究再介绍",
-      "importance": "值得关注",
-      "summary": "双方独立Agent交换网络状态、需求和评估结果，联合解决体育场拥塞配置问题。原研究10月15日发布。",
-      "technical_significance": "跨厂商自治闭环，不是新商用部署。",
-      "impact_for_korean_telco": "验证Agent接口、权限、冲突仲裁、回退和KPI。",
-      "topic": "AI-RAN / 自治网络",
-      "company_or_org": "SoftBank / Samsung",
-      "tracking_status": "历史沿用，未重新核验"
-    },
-    {
-      "title": "AWS AI Factories引入本地部署前沿模型",
-      "date": "2026-12-02",
-      "source_name": "AWS",
-      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-      "source_type": "官方产品公告",
-      "importance": "值得关注",
-      "summary": "将Anthropic及OpenAI模型带到客户自己的数据中心。",
-      "technical_significance": "本地推理和数据驻留成为竞争方向，不是基站级部署。",
-      "impact_for_korean_telco": "比较运营商Edge DC与云厂商本地方案的成本、时延及数据治理。",
-      "topic": "AI基础设施",
-      "company_or_org": "Anthropic / OpenAI / AWS",
-      "tracking_status": "历史沿用，未重新核验"
+      "summary": "RP-262640标记Approved，涉及Ambient IoT一致性测试WID修订。",
+      "technical_significance": "WID批准不等于测试规范正文或CR批准。",
+      "impact_for_korean_telco": "跟踪标签与Reader测试范围、互操作性。",
+      "topic": "Ambient IoT",
+      "company_or_org": "3GPP / China Mobile",
+      "tracking_status": "本期补充发现；会议结束日，官方原件未核验"
     },
     {
       "title": "TS 33.340安全规范数据库恢复核验",
@@ -512,35 +386,35 @@
       "impact_for_korean_telco": "核验认证信令、标签能耗及Reader功能。",
       "topic": "Ambient IoT",
       "company_or_org": "3GPP",
-      "tracking_status": "历史记录本期重新核验"
-    },
-    {
-      "title": "Dell’Oro发布5G-A标准贡献分析",
-      "date": "2026-12-02",
-      "source_name": "Dell’Oro",
-      "source_url": "https://www.delloro.com/white-paper/3gpp-5g-advanced-contributions/",
-      "source_type": "研究机构原始报告入口",
-      "importance": "值得关注",
-      "summary": "官方报告页确认12月2日发布；此前Ambient IoT排名为华为、爱立信、中兴，本文未复核PDF。",
-      "technical_significance": "贡献数量不等于批准CR、标准必要专利或商用成熟度。",
-      "impact_for_korean_telco": "按Reader架构、覆盖、能量预算追溯原始TDoc及批准CR。",
-      "topic": "Ambient IoT",
-      "company_or_org": "Dell’Oro / Huawei / Ericsson / ZTE",
       "tracking_status": "历史沿用，未重新核验"
     },
     {
-      "title": "LG U+提出Ambient IoT防走失及ISAC居家安全",
-      "date": "2026-12-11",
-      "source_name": "LG U+",
-      "source_url": "https://www.lg.co.kr/media/release/30884",
-      "source_type": "官方新闻稿",
-      "importance": "值得关注",
-      "summary": "Ambient IoT防走失方案获优秀奖；ISAC居家安全方案获大奖，计划2028年演示。",
-      "technical_significance": "应用构想而非商用验证；无源标签定位需验证Reader密度及能量预算。",
-      "impact_for_korean_telco": "评估覆盖、定位精度、隐私及误报率。",
-      "topic": "Ambient IoT / 6G",
-      "company_or_org": "LG U+",
-      "tracking_status": "历史沿用，未重新核验"
+      "title": "GPT-Live-1.2全双工视频",
+      "date": "2026-12-18",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source_type": "官方产品发布",
+      "importance": "重大更新",
+      "summary": "支持同时看、听、说。",
+      "technical_significance": "实时交互可能提高持续上行需求，码率未实测。",
+      "impact_for_korean_telco": "与Gemini进行同条件流量测试。",
+      "topic": "Mobile AI",
+      "company_or_org": "OpenAI",
+      "tracking_status": "上一期事件，本期取得直接原文"
+    },
+    {
+      "title": "Google与OpenAI全双工视频形成双厂商样本",
+      "date": "2026-12-16",
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source_type": "官方产品博客",
+      "importance": "重大更新",
+      "summary": "Google发布Gemini Live Duplex 1，可同时处理视觉、听取语音和回应；OpenAI于12月18日发布同类能力。",
+      "technical_significance": "应用层双工不等于空口全双工，实际码率待测。",
+      "impact_for_korean_telco": "对两款服务开展同条件抓包及弱覆盖测试。",
+      "topic": "Mobile AI",
+      "company_or_org": "Google / OpenAI",
+      "tracking_status": "Google历史发布本期补充；OpenAI原文见时间线"
     },
     {
       "title": "OpenAI API确认音视频及持续推理能力",
@@ -571,40 +445,77 @@
       "tracking_status": "历史沿用，未重新核验"
     },
     {
-      "title": "Gemini 4 Live实时多模态交互",
-      "date": "2026-12-02",
-      "source_name": "Google",
-      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "source_type": "官方产品博客",
+      "title": "Anthropic扩大AI研发安全限制",
+      "date": "2026-12-18",
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/news?s=08",
+      "source_type": "官方新闻索引",
       "importance": "值得关注",
-      "summary": "首音频等待时间较上一代缩短超过3倍，支持主动视频和实时翻译。",
-      "technical_significance": "模型响应加快不等于网络时延下降。",
-      "impact_for_korean_telco": "测量持续视频上行、端到端P99时延及切片需求。",
-      "topic": "Network for AI",
-      "company_or_org": "Google",
+      "summary": "计划限制下一代Opus协助LLM预训练研究，并放缓相关研发能力提升。",
+      "technical_significance": "模型能力边界可能因安全政策而变化。",
+      "impact_for_korean_telco": "自治网络Agent应验证版本升级、权限和回退机制。",
+      "topic": "Agentic AI",
+      "company_or_org": "Anthropic",
+      "tracking_status": "新增官方索引，12月19日Reuters跟进"
+    },
+    {
+      "title": "企业Agent使用量快速增长",
+      "date": "2026-12-15",
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "source_type": "官方企业使用研究",
+      "importance": "值得关注",
+      "summary": "Agent产品占企业输出token比例从38%升至76%；领先企业与典型企业人均输出差距从4.9倍扩大至8.1倍。",
+      "technical_significance": "输出token是计算负载代理指标，不等于无线流量。",
+      "impact_for_korean_telco": "分别建模云端推理、工具调用与终端流量，评估自治网络Agent。",
+      "topic": "Agentic AI",
+      "company_or_org": "OpenAI",
       "tracking_status": "历史沿用，未重新核验"
     },
     {
-      "title": "AI企业联合支持后量子密码迁移",
-      "date": "2026-12-02",
+      "title": "Anthropic披露多Agent规模化研究",
+      "date": "2026-12-15",
       "source_name": "Anthropic",
-      "source_url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "source_type": "官方联合声明",
+      "source_url": "https://www.anthropic.com/research",
+      "source_type": "官方研究索引",
       "importance": "值得关注",
-      "summary": "Anthropic、OpenAI、Google等支持加速采用NIST后量子密码标准。",
-      "technical_significance": "不是现有蜂窝加密已被破解的证据。",
-      "impact_for_korean_telco": "盘点核心网、传输、管理面密码依赖及迁移成本。",
-      "topic": "网络安全",
-      "company_or_org": "Anthropic / OpenAI / Google",
+      "summary": "官方索引称内部Agent数量已超过员工，研究更大团队及更长任务。",
+      "technical_significance": "多Agent并行可能改变计算调度需求，未核验正文量化结果。",
+      "impact_for_korean_telco": "评估网络运维任务并发、权限隔离及审计。",
+      "topic": "Agentic AI",
+      "company_or_org": "Anthropic",
+      "tracking_status": "历史沿用，未重新核验"
+    },
+    {
+      "title": "KT与NVIDIA合作：Micro AI Edge、语义通信、AI-RAN",
+      "date": "2026-12-08",
+      "source_name": "韩联社",
+      "source_url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
+      "source_type": "媒体转述KT公告，原稿待核验",
+      "importance": "重大更新",
+      "summary": "计划2027年起在部分通信局所引入GPU验证，合作覆盖三大技术方向。",
+      "technical_significance": "局所边缘推理不等于同一GPU共享RAN L1；语义通信尚非标准化成果。",
+      "impact_for_korean_telco": "比较独立Edge与共享GPU的时延、成本、数据压缩和RAN实时性。",
+      "topic": "AI-RAN / 6G",
+      "company_or_org": "KT / NVIDIA",
+      "tracking_status": "历史沿用，未重新核验"
+    },
+    {
+      "title": "LG U+提出Ambient IoT防走失及ISAC居家安全",
+      "date": "2026-12-11",
+      "source_name": "LG U+",
+      "source_url": "https://www.lg.co.kr/media/release/30884",
+      "source_type": "官方新闻稿",
+      "importance": "值得关注",
+      "summary": "Ambient IoT防走失方案获优秀奖；ISAC居家安全方案获大奖，计划2028年演示。",
+      "technical_significance": "应用构想而非商用验证；无源标签定位需验证Reader密度及能量预算。",
+      "impact_for_korean_telco": "评估覆盖、定位精度、隐私及误报率。",
+      "topic": "Ambient IoT / 6G",
+      "company_or_org": "LG U+",
       "tracking_status": "历史沿用，未重新核验"
     }
   ],
   "sources": [
-    {
-      "name": "Ericsson",
-      "url": "https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial",
-      "date": "2026-12-10"
-    },
     {
       "name": "Ericsson",
       "url": "https://www.ericsson.com/en/press-releases/2026/12/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
@@ -621,14 +532,24 @@
       "date": "2026-12-08"
     },
     {
-      "name": "韩联社",
-      "url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
-      "date": "2026-12-08"
+      "name": "Ericsson",
+      "url": "https://www.ericsson.com/en/news/2026/12/ericsson-marks-6g-mobility-milestone-in-pre-standard-trial",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "C114",
+      "url": "https://www.c114.com.cn/news/118/a1322951.html",
+      "date": "2026-12-18"
     },
     {
       "name": "3GPP",
       "url": "https://portal.3gpp.org/Home/tbid/379/SubTB/Specifications.aspx?dnn_ctr559_View_ctl00_ctl06_ctr593_SpecificationsList_rgSpecificationListChangePage=8_50&q=1&releases=182&rgCrListChangePage=1_200",
       "date": "2026-12-14"
+    },
+    {
+      "name": "3GPP Scout",
+      "url": "https://3gppscout.com/meetings/ran-114/",
+      "date": "2026-12-10"
     },
     {
       "name": "MSIT",
@@ -641,49 +562,19 @@
       "date": "2026-12-08"
     },
     {
-      "name": "OpenAI",
-      "url": "https://openai.com/index/enterprise-ai-in-2027/",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "Anthropic",
-      "url": "https://www.anthropic.com/research",
-      "date": "2026-12-15"
-    },
-    {
-      "name": "Google",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "Nokia",
-      "url": "https://www.nokia.com/newsroom/",
-      "date": "2026-12-03"
-    },
-    {
-      "name": "SoftBank",
-      "url": "https://www.softbank.jp/en/sbnews/entry/20261202_01",
-      "date": "2026-12-02"
-    },
-    {
-      "name": "AWS",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-      "date": "2026-12-02"
-    },
-    {
       "name": "3GPP",
       "url": "https://portal.3gpp.org/desktopmodules/Specifications/SpecificationDetails.aspx?specificationId=5555",
       "date": "2026-12-10"
     },
     {
-      "name": "Dell’Oro",
-      "url": "https://www.delloro.com/white-paper/3gpp-5g-advanced-contributions/",
-      "date": "2026-12-02"
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "date": "2026-12-18"
     },
     {
-      "name": "LG U+",
-      "url": "https://www.lg.co.kr/media/release/30884",
-      "date": "2026-12-11"
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "date": "2026-12-16"
     },
     {
       "name": "OpenAI",
@@ -696,19 +587,29 @@
       "date": "2026-12-10"
     },
     {
-      "name": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "date": "2026-12-02"
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/news?s=08",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/",
+      "date": "2026-12-15"
     },
     {
       "name": "Anthropic",
-      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-      "date": "2026-12-02"
+      "url": "https://www.anthropic.com/research",
+      "date": "2026-12-15"
     },
     {
-      "name": "Samsung",
-      "url": "https://news.samsung.com/kr/삼성전자-ai-네트워크-활용해-피지컬-ai-실증",
-      "date": "2026-12-09"
+      "name": "韩联社",
+      "url": "https://www.yna.co.kr/view/AKR20261208098200017?section=industry%2Felectronics",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "LG U+",
+      "url": "https://www.lg.co.kr/media/release/30884",
+      "date": "2026-12-11"
     }
   ]
 }
