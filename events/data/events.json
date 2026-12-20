@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -5754,7 +5754,7 @@
       "startDate": "2026-12-18",
       "endDate": "2026-12-20",
       "location": "Yonsei University, Songdo, Incheon",
-      "status": "ongoing",
+      "status": "completed",
       "registrationDeadline": "2026-12-05",
       "priority": "B",
       "operatorRelevance": "low",
@@ -5994,6 +5994,12 @@
           "date": "2026-12-18",
           "summary": "MTN报道会议相关调查：68.1%将数据强化列为首要事项，53.4%指出现场数据面向AI学习的整理与连接不足。样本规模和调查方法尚未核实；不代表已验证蜂窝网络需求。",
           "url": "https://news.mtn.co.kr/article/2026121810021970099"
+        },
+        {
+          "title": "官方On-Demand回放专区开放",
+          "date": "2026-12-21",
+          "summary": "官网已展示Session Replays及SKAI YouTube频道入口；尚未逐一验证视频播放或获取演讲正文。",
+          "url": "https://www.skaimpai.com/en"
         }
       ]
     },
