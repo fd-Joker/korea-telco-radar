@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -5604,7 +5604,7 @@
       "startDate": "2026-12-22",
       "endDate": "2026-12-23",
       "location": "Seoul National University, Building 301 Room 118, Seoul",
-      "status": "upcoming",
+      "status": "ongoing",
       "priority": "B",
       "operatorRelevance": "low",
       "registrationEligibility": "On-site course registration closed; other formats not verified.",
@@ -5696,7 +5696,7 @@
       "agenda": [
         {
           "time": "2027-02-18 10:00–17:30 KST",
-          "title": "Autonomous Manufacturing Forum — AI-based Autonomous Fab; Physical AI, AI agents, digital twins, ontology, manufacturing LLM"
+          "title": "Autonomous Manufacturing Forum — AI-based Autonomous Fab; Physical AI, AI agents, digital twins, ontology, manufacturing LLM; Early Bird KRW 198000 (member), 275000 (non-member), 132000 (student); onsite 330000; separate registration."
         }
       ],
       "insights": []
@@ -5999,6 +5999,12 @@
           "title": "官方On-Demand回放专区开放",
           "date": "2026-12-21",
           "summary": "官网已展示Session Replays及SKAI YouTube频道入口；尚未逐一验证视频播放或获取演讲正文。",
+          "url": "https://www.skaimpai.com/en"
+        },
+        {
+          "title": "官方回放清单已列出三个具体分场",
+          "date": "2026-12-22",
+          "summary": "官网列出Jay Lee合成数据、Jaehyuk Shin制造知识及Lighthouse Project三个分场；未验证播放或其他分场上线。",
           "url": "https://www.skaimpai.com/en"
         }
       ]
