@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -1665,6 +1665,12 @@
           "date": "2026-12-09",
           "summary": "与三星、爱立信、汉阳大学展示感知与数字孪生；与延世大学在NVIDIA加速测试环境验证机器人从校园网到商用5G的连接连续性。未披露定量KPI。",
           "url": "https://www.lguplus.com/about/ko/corporation/promotion/press-kit/detail?atclNo=2000001750&pageNo=1&srchCond=titCon"
+        },
+        {
+          "title": "NVIDIA官方会后材料：KT Micro AI Edge验证计划",
+          "date": "2026-12-23",
+          "summary": "NVIDIA官方博客披露KT计划自2027年起在部分通信局所验证GPU加速Micro AI Edge，用于机器人及工业设备数据处理。属于计划，非已完成验证。",
+          "url": "https://blogs.nvidia.co.kr/blog/6g-vision-fest-2026/"
         }
       ]
     },
@@ -6229,6 +6235,65 @@
       "summary": "10:00–17:00 KST, last entry 16:30. B2B exhibition covering Edge AI, cloud, hardware, mobility, robots and manufacturing. Separate seminar registration required.",
       "whyItMatters": "Potential edge AI and enterprise ecosystem scouting; detailed telecom agenda unconfirmed.",
       "insights": []
+    },
+    {
+      "organizer": [
+        "ITS Korea"
+      ],
+      "status": "registration_open",
+      "priority": "B",
+      "operatorRelevance": "medium",
+      "registrationOpen": "2026-12-22",
+      "registrationUrl": "https://hrd.itskorea.kr/",
+      "publishedAt": "2026-12-22",
+      "sourceType": "confirmed · ITS Korea official",
+      "agenda": [],
+      "insights": [],
+      "id": "its-korea-world-model-physical-ai-mobility-2027-jan19",
+      "title": "Future Mobility with World Models and Physical AI (Session 1)",
+      "titleKo": "월드모델·피지컬 AI로 설계하는 미래 모빌리티(1회차)",
+      "titleZh": "世界模型与Physical AI未来出行培训",
+      "topics": [
+        "Physical AI",
+        "World Model",
+        "Mobility"
+      ],
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-19",
+      "registrationDeadline": "2027-01-18",
+      "officialUrl": "https://itskorea.kr/educationDetail.do?idx=223&searchText=&searchType=",
+      "summary": "线下培训10:00–17:00，13席；具体教室、费用、资格及讲师待核实。",
+      "whyItMatters": "研究车端与路侧、边缘推理的功能划分；尚无通信专项议程。"
+    },
+    {
+      "organizer": [
+        "ITS Korea"
+      ],
+      "status": "registration_open",
+      "priority": "B",
+      "operatorRelevance": "medium",
+      "registrationOpen": "2026-12-22",
+      "registrationUrl": "https://hrd.itskorea.kr/",
+      "publishedAt": "2026-12-22",
+      "sourceType": "confirmed · ITS Korea official",
+      "agenda": [],
+      "insights": [],
+      "id": "its-korea-npu-sdk-2027-jan26",
+      "title": "Korean AI Semiconductor NPU SDK Training (Session 1)",
+      "titleKo": "국산 AI 반도체 NPU SDK 교육(1회차)",
+      "titleZh": "韩国国产AI芯片NPU SDK培训",
+      "topics": [
+        "Edge AI",
+        "NPU",
+        "Mobility"
+      ],
+      "startDate": "2027-01-26",
+      "endDate": "2027-01-28",
+      "location": "ITS Korea training center, Anyang, Room 604",
+      "registrationDeadline": "2027-01-25",
+      "officialUrl": "https://itskorea.kr/educationDetail.do?idx=224&searchText=&searchType=",
+      "summary": "线下三天18小时，每日10:00–17:00，10席；具体芯片厂商、费用、资格及讲师待核实。",
+      "whyItMatters": "研究交通边缘AI的模型移植、算力成本与能效；不预设蜂窝网络为必要条件。"
     }
   ]
 }
