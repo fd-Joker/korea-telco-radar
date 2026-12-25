@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-26",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -5610,7 +5610,7 @@
       "startDate": "2026-12-22",
       "endDate": "2026-12-23",
       "location": "Seoul National University, Building 301 Room 118, Seoul",
-      "status": "ongoing",
+      "status": "completed",
       "priority": "B",
       "operatorRelevance": "low",
       "registrationEligibility": "On-site course registration closed; other formats not verified.",
@@ -6294,6 +6294,127 @@
       "officialUrl": "https://itskorea.kr/educationDetail.do?idx=224&searchText=&searchType=",
       "summary": "线下三天18小时，每日10:00–17:00，10席；具体芯片厂商、费用、资格及讲师待核实。",
       "whyItMatters": "研究交通边缘AI的模型移植、算力成本与能效；不预设蜂窝网络为必要条件。"
+    },
+    {
+      "id": "ksme-physical-ai-winter-bootcamp-2027",
+      "title": "KSME Physical AI Winter Bootcamp 2027",
+      "titleKo": "2027년 기계인공지능 피지컬AI 동계 강습회",
+      "titleZh": "韩国机械学会Physical AI冬季训练营",
+      "topics": [
+        "Physical AI",
+        "Robotics",
+        "VLA",
+        "World Models",
+        "Sim-to-Real"
+      ],
+      "organizer": [
+        "KSME",
+        "Kumoh National Institute of Technology"
+      ],
+      "startDate": "2027-02-01",
+      "endDate": "2027-02-03",
+      "location": "Kumoh National Institute of Technology, Techno Hall 101, Gumi",
+      "status": "registration_open",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "registrationDeadline": "2027-01-05",
+      "registrationUrl": "https://ksme.or.kr/",
+      "officialUrl": "https://sites.google.com/view/aiksme/ai-bootcamp",
+      "registrationEligibility": "First 100 paid registrations; no onsite registration",
+      "speakers": [
+        "이세진",
+        "김대겸",
+        "손정우",
+        "심주용",
+        "이용석",
+        "안혜민",
+        "김기섭"
+      ],
+      "summary": "机器人模仿学习、强化学习、VLA、世界模型、Sim-to-Real；提供PDF及实习代码。",
+      "sourceType": "Official organizer agenda",
+      "whyItMatters": "研究机器人本体与边缘推理分工；未确认蜂窝网络议程。",
+      "insights": []
+    },
+    {
+      "id": "kie-i-self-driving-lab-2027-jan14",
+      "title": "AI Self-Driving Lab Seminar 5",
+      "titleZh": "AI自主实验室第五期研讨会",
+      "topics": [
+        "Physical AI",
+        "Autonomous Laboratory",
+        "AI Factory"
+      ],
+      "organizer": [
+        "KIEI"
+      ],
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-14",
+      "location": "KIEI seminar room, Guro, Seoul / online",
+      "status": "registration_open",
+      "priority": "B",
+      "operatorRelevance": "low",
+      "registrationDeadline": "2027-01-13T17:00:00+09:00",
+      "registrationUrl": "https://www.kiei.com/education/schedule_view?t=schedule_01&num=&esn=1202&tab=2",
+      "officialUrl": "https://www.kiei.com/education/schedule_view?t=schedule_01&num=&esn=1202&tab=2",
+      "fee": "KRW 363000",
+      "speakers": [
+        "홍승범 (KAIST)"
+      ],
+      "publishedAt": "2026-12-22",
+      "sourceType": "BioIN event notice",
+      "summary": "10:00–15:30；材料AI、实验推荐、闭环优化和数据基础设施。",
+      "insights": []
+    },
+    {
+      "id": "kie-i-humanoid-training-data-2027-jan19",
+      "title": "Humanoid Robot Training Data Seminar",
+      "titleKo": "휴머노이드 대전환을 위한 로봇용 학습데이터 구축과 활용 세미나",
+      "titleZh": "人形机器人训练数据构建与应用研讨会",
+      "topics": [
+        "Physical AI",
+        "Robotics",
+        "Training Data"
+      ],
+      "organizer": [
+        "KIEI"
+      ],
+      "startDate": "2027-01-19",
+      "endDate": "2027-01-19",
+      "location": "KIEI seminar room, Guro, Seoul / online",
+      "status": "registration_open",
+      "priority": "A",
+      "operatorRelevance": "high",
+      "registrationUrl": "https://www.kiei.com/",
+      "officialUrl": "https://events.kr/event.php?id=388",
+      "sourceType": "Event listing with organizer registration instructions",
+      "summary": "10:00–16:50；机器人训练数据、RFM、触觉及制造物流。",
+      "insights": []
+    },
+    {
+      "id": "semicon-korea-autonomous-manufacturing-forum-2027",
+      "title": "Autonomous Manufacturing Forum",
+      "titleZh": "SEMICON Korea自主制造论坛",
+      "topics": [
+        "Physical AI",
+        "Agentic AI",
+        "Digital Twin",
+        "AI Factory"
+      ],
+      "organizer": [
+        "SEMI"
+      ],
+      "startDate": "2027-02-18",
+      "endDate": "2027-02-18",
+      "location": "COEX 3F South Conference Room 327, Seoul",
+      "language": "English / Korean; no simultaneous interpretation",
+      "status": "announced",
+      "priority": "A",
+      "operatorRelevance": "high",
+      "officialUrl": "https://www.semiconkorea.org/en/conference/forum/Autonomous-Manufacturing-Forum",
+      "fee": "Early Bird KRW 242000 members / 308000 nonmembers / 165000 students; onsite 363000",
+      "sourceType": "Official forum agenda",
+      "summary": "10:00–17:30；自主晶圆厂、Physical AI、数字孪生及制造LLM。",
+      "insights": []
     }
   ]
 }
