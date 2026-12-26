@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -6414,6 +6414,42 @@
       "fee": "Early Bird KRW 242000 members / 308000 nonmembers / 165000 students; onsite 363000",
       "sourceType": "Official forum agenda",
       "summary": "10:00–17:30；自主晶圆厂、Physical AI、数字孪生及制造LLM。",
+      "insights": []
+    },
+    {
+      "id": "deepx-npu-physical-ai-challenge-2027",
+      "title": "DEEPX NPU Physical AI Challenge 2027",
+      "titleKo": "딥엑스 NPU 피지컬 AI 반도체 활용 경진대회",
+      "titleZh": "DEEPX NPU Physical AI开发竞赛",
+      "summary": "大学生端侧AI开发竞赛，3月18日最终实机展示与颁奖。",
+      "topics": [
+        "Physical AI",
+        "Edge AI",
+        "NPU",
+        "Vision",
+        "LLM",
+        "VLM"
+      ],
+      "organizer": [
+        "DEEPX",
+        "한국AI반도체팹리스산업협회",
+        "서울대학교 AI반도체대학원사업단"
+      ],
+      "participants": [],
+      "speakers": [],
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-18",
+      "status": "announced",
+      "registrationOpen": "2026-12-28",
+      "registrationDeadline": "2027-01-08T18:00:00+09:00",
+      "registrationEligibility": "Undergraduate and graduate students worldwide; teams of up to five.",
+      "officialUrl": "https://challenge.deepx.ai/2027/en/about/",
+      "registrationUrl": "https://challenge.deepx.ai/2027/en/about/",
+      "sourceType": "confirmed · official",
+      "priority": "B",
+      "operatorRelevance": "medium",
+      "whyItMatters": "端侧NPU推理与边缘算力分工；无已确认蜂窝网络PoC。",
+      "agenda": [],
       "insights": []
     }
   ]
