@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2027-01-01",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -6314,7 +6314,7 @@
       "startDate": "2027-02-01",
       "endDate": "2027-02-03",
       "location": "Kumoh National Institute of Technology, Techno Hall 101, Gumi",
-      "status": "registration_open",
+      "status": "registration_closing",
       "priority": "A",
       "operatorRelevance": "medium",
       "registrationDeadline": "2027-01-05",
@@ -6439,7 +6439,7 @@
       "speakers": [],
       "startDate": "2027-03-18",
       "endDate": "2027-03-18",
-      "status": "registration_open",
+      "status": "registration_closing",
       "registrationOpen": "2026-12-28",
       "registrationDeadline": "2027-01-08T18:00:00+09:00",
       "registrationEligibility": "Undergraduate and graduate students worldwide; teams of up to five.",
@@ -6450,6 +6450,60 @@
       "operatorRelevance": "medium",
       "whyItMatters": "端侧NPU推理与边缘算力分工；无已确认蜂窝网络PoC。",
       "agenda": [],
+      "insights": []
+    },
+    {
+      "id": "robotis-oh-seminar-2027-jan14",
+      "title": "ROBOTIS OH! Seminar!",
+      "titleKo": "OH! GYM! 제2기 트레이너 연구개발 성과 공유회",
+      "titleZh": "ROBOTIS 开放人形机器人研发成果交流会",
+      "topics": [
+        "Physical AI",
+        "Humanoid Robotics"
+      ],
+      "organizer": [
+        "ROBOTIS"
+      ],
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-14",
+      "location": "ROBOTIS HQ, 37 Magokjungang 5-ro 1-gil, Gangseo-gu, Seoul",
+      "status": "registration_open",
+      "priority": "A",
+      "operatorRelevance": "medium",
+      "registrationDeadline": "2027-01-11T16:00:00+09:00",
+      "registrationUrl": "https://www.robotis.com/ko/project/ohgym#oh-seminar",
+      "officialUrl": "https://robotis.com/ko/library/193",
+      "publishedAt": "2026-12-29",
+      "sourceType": "confirmed · official organizer announcement",
+      "summary": "10:00–12:00；开放人形机器人项目第二期研发成果交流；可能提前截止。",
+      "whyItMatters": "机器人研发成果与端侧控制、边缘协同的潜在研究机会；未确认蜂窝网络议程。",
+      "insights": []
+    },
+    {
+      "id": "kofas-2027",
+      "title": "Korea Factory Automation System Show 2027",
+      "titleKo": "2027 제조자동화기술전",
+      "titleZh": "韩国制造自动化技术展",
+      "topics": [
+        "Factory Automation",
+        "Physical AI"
+      ],
+      "organizer": [
+        "KOFAS"
+      ],
+      "startDate": "2027-04-21",
+      "endDate": "2027-04-23",
+      "location": "Changwon Exhibition Convention Center (CECO), Changwon",
+      "status": "registration_open",
+      "priority": "A",
+      "operatorRelevance": "high",
+      "registrationDeadline": "2027-04-16",
+      "registrationUrl": "https://en.kofas.org/registration",
+      "officialUrl": "https://en.kofas.org/registration",
+      "fee": "Free online pre-registration; onsite USD 10 per English page",
+      "registrationEligibility": "B2B industry professionals; English registration available",
+      "sourceType": "confirmed · official registration page; Korean deadline placeholder",
+      "summary": "英文官方页面列出4月16日预登记截止；韩文页面日期尚为占位符。",
       "insights": []
     }
   ]
