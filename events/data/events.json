@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "events": [
     {
       "id": "eu-korea-digital-partnership-2026",
@@ -6504,6 +6504,40 @@
       "registrationEligibility": "B2B industry professionals; English registration available",
       "sourceType": "confirmed · official registration page; Korean deadline placeholder",
       "summary": "英文官方页面列出4月16日预登记截止；韩文页面日期尚为占位符。",
+      "insights": []
+    },
+    {
+      "id": "hyundai-pleos-27",
+      "title": "Hyundai Motor Group Pleos 27 Developer Conference",
+      "titleZh": "现代汽车集团 Pleos 27 开发者大会",
+      "summary": "现代汽车集团 AVP 与 42dot 展示 SDV、自动驾驶、机器人及 Data Flywheel 技术战略；包括主题演讲、技术分论坛、展览与 SDK 实操。",
+      "topics": [
+        "Physical AI",
+        "Autonomous Driving",
+        "SDV",
+        "Robotics",
+        "Data Flywheel"
+      ],
+      "organizer": [
+        "Hyundai Motor Group"
+      ],
+      "participants": [
+        "Advanced Vehicle Platform Division",
+        "42dot"
+      ],
+      "speakers": [],
+      "startDate": "2027-02-04",
+      "endDate": "2027-02-04",
+      "location": "COEX 1F–3F, Seoul, Korea",
+      "status": "registration_open",
+      "registrationUrl": "https://pleos.ai/pleos27?locale=en-US",
+      "officialUrl": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001326",
+      "publishedAt": "2026-12-23",
+      "sourceType": "confirmed · official",
+      "priority": "A",
+      "operatorRelevance": "high",
+      "whyItMatters": "广域移动数据闭环、车云协同及机器人平台可作为5G-A上行、边缘推理与运营商B2B合作研究方向；网络需求尚未由主办方确认。",
+      "agenda": [],
       "insights": []
     }
   ]
